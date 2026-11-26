@@ -1,0 +1,2869 @@
+--- PAGE 1 ---
+Sreedhar's CCE
+REASONING-I
+1
+ ANALYTICAL REASONING
+ EXERCISE
+ Direction (1-5): Study the following information carefully and answer the given
+questions. Seven people - A, B, C, D, E, F and G are going to vacation on different
+days from Monday to Sunday of the same week. E is going to vacation on one of the
+days after Friday. As many people going to vacation before E as after G. Only one
+person is going to vacation between D and B, where D is going before B. There are
+only two people are going to vacation between C and F, who is going before D.
+Neither F nor C is going to vacation on Monday.
+ 1.  (A). How many people are going to vacation after C?
+ 1) Two     2) Three     3) Six     4) Five     5) Four
+2.  (A). Who amongst the following people is going to vacation on Saturday?
+ 1) F     2) G     3) E     4) B     5) D
+3.  (A). A is going to vacation on __.
+ 1) Thursday     2) Friday     3) Sunday     4) Tuesday     5) Wednesday
+4.  (A). How many people are going to vacation between F and B?
+ 1) Two     2) Three     3) Four     4) None     5) One
+5.  (A). Four of the following five pairs are alike in a certain way and hence form a
+ group. Which of the following one does not belong to that group?
+1) C - E     2) D - B     3) G - A     4) F - D     5) B - F
+Direction (1-5): Study the following information carefully and answer the given
+questions. Seven people - M, N, O, P, Q, R and S were born on different days from
+Monday to Sunday of the same week. N was born on one of the days before
+Wednesday. Only three people were born between N and S. As many people were
+born after R as before P. R was born immediately after N. Only one person was born
+between P and O. At least two people were born between P and Q. S does not born
+before M.
+ 1.  (B). How many people were born before P?
+ 1) Two     2) Six     3) Three     4) Five     5) Four
+2.  (B). Who amongst the following people was born on Thursday?
+ 1) S     2) O     3) Q     4) M     5) P
+3.  (B). O was born on __.
+ 1) Sunday     2) Friday     3) Thursday     4) Tuesday     5) Wednesday
+4.  (B). How many people were born between Q and R?
+ 1) Two     2) Three     3) One     4) None     5) Four
+5.  (B). Four of the following five pairs are alike in a certain way and hence form a
+ group. Which of the following one does not belong to that group?
+1) R - P     2) O - M     3) N - M     4) O - R     5) P - O
+Direction (1-5): Study the following information carefully and answer the given
+questions. Seven people - T, U, V, W, X, Y and Z has exam on different days from
+Wednesday to Tuesday. T has the exam on Friday. Only one person has an exam
+between T and V. Only three people have an exam between V and W. As many people
+has an exam after W as before U. More than two people have an exam between Y and
+Z. Y has an exam after T.
+
+--- PAGE 2 ---
+Sreedhar's CCE
+REASONING-I
+2
+1.  (C). How many people have an exam after Y?
+ 1) Two     2) One     3) Three     4) Five     5) Four
+2.  (C). Who amongst the following people has an exam on Saturday?
+ 1) Z     2) U     3) W     4) X     5) V
+3.  (C). Z has an exam on __.
+ 1) Sunday     2) Friday     3) Thursday     4) Tuesday     5) Wednesday
+4.  (C). How many people have an exam between Z and V?
+ 1) Two     2) Three     3) One     4) None     5) Four
+5.  (C). Four of the following five pairs are alike in a certain way and hence form a
+ group. Which of the following one does not belong to that group?
+1) U - X     2) Z - V     3) Y - T     4) W - X     5) T - V
+Direction (1-5): Study the following information carefully and answer the given
+questions. Seven people - D, E, F, G, H, I and J are taking science classes on different
+days from Sunday to Saturday. E is a taking class on one of the days after Thursday.
+Only two people are taking classes between E and J. As many people taking classes
+after I as before D. H is taking class immediately after D. I is taking class after J. Only
+three people are taking classes between D and G.
+ 1.  (D). How many people are taking classes before G?
+ 1) Two     2) Four     3) Three     4) Five     5) Six
+3.  (D). H is taking class on __. .
+ 1) Sunday     2) Friday     3) Thursday =     4) Monday =     5) Wednesday
+4.  (D). How many people are taking classes between I and F?
+ 1) Three     2) Two     3) One     4) None     5) Four
+5.  (D). Four of the following five pairs are alike in a certain way and hence form a
+ group. Which of the following one does not belong to that group?
+1) G-E     2) H -J     3) F-G     4) E-I     5) D-J
+Direction (6-10): Study the given information carefully and answer the given
+questions: Seven people - A, B, E, H, L, N and S are qualified the exams in seven
+different months JANUARY, MARCH, APRIL, JULY, AUGUST, SEPTEMBER,
+OCTOBER. Only one person qualified the exam in each month. No person other than
+the given people is qualified the exam in given months. Assume _ all the people
+qualified the exam in a same year. S qualified the exam in the month having only 30
+days. L qualified the exam immediately after N. N qualified the exam in the month
+having less than 31 days. Only two people qualified the exam between E and B. B
+qualified the exam after E. E is not qualified the exam immediate month to S. H is not
+qualified the exam at
+ 6.  (A). Who amongst the following person qualified the exam on August month?
+ 1) B     2) L     3) E     4) S
+7.  (A). How many people qualified the exam between N and A as per the given
+ arrangement? ; _. 1) One 2) Two 3) Three 4) Four 5) Five
+8.  (A). As many people qualified the exam before E as after ;
+ 1) S     2) L     3) H     4) B     5) A
+9.  (A). Four of the following five are alike in a certain way based on their arrangement
+ as per the given arrangement and hence form a group, which one of the
+following does not belong to that group?
+1) H-N -     2) B-A     3) N-B     4) L-B     5) E-L
+
+--- PAGE 3 ---
+Sreedhar's CCE
+REASONING-I
+3
+10.  (A). Which of the following statement is correct as per the given arrangement?
+ 1) L and S qualified the exam in the month having 30 days
+2) Only two people qualified the exam between H and B
+3) H is qualified the exam after N
+4) As manv people qualified the exam before N as after B
+Direction (6-10): Study the given information carefully and answer the given
+questions: Seven people - N, O, P, Q, R, S and T were born in seven different months
+MARCH, APRIL, JULY, AUGUST, SEPTEMBER, OCTOBER, DECEMBER. Only one
+person was born in each month. No person other than the given people was born in
+given months. Assume all the people was born in a same year. T was born in a month
+having only 30 days. Only three people were born between T and O. R was born
+immediately after O. Only two people were born between N and S. As many people
+were born between R and N as between P and T. S was born after T. P was not born in
+August.
+ 6.  (B). Who amongst the following person was born in October month?
+ 1) N     2) 0     3) $     4) Q     5) P
+(. (B). How many people were born between S and P as per the given
+arrangement?
+1) Three     2) Two     3) One     4) Four     5) Five
+o. (B). As many people were born before T as after __.
+~ YR 8s, AR 4,0 5)N
+10.  (B). Which of the following statement is correct as per the given arrangement?
+ 1) R was born in the month having only 30 days
+2) Only two people were born between P and O
+3) T was born after P
+4) N was born in July     5) Both the statements 1 and 3 are true
+Direction (6-10): Study the given information carefully and answer the given
+questions: Seven people - X, Y, Z, A, B, C and D graduated in seven different months
+JUNE, JULY, AUGUST, SEPTEMBER, OCTOBER, NOVEMBER, DECEMBER. Only one
+person graduated in each month. No person other than the given people graduated in
+given months. Assume all the people graduated in a Same year. D graduated in a
+month having only 30 days. X graduated immediately before D. Only two people
+graduated between C and X. B graduated immediately after Z. Only one person
+graduated between Z and
+ 6.  (C). Who amongst the following person graduated in December month?
+ 1) Z     2) X 3B fe NY
+7.  (C). How many people graduated between C and D as per the given arrangement?
+ 1) Three     2) Five     3) One _     4) Four     5) Two .
+8.  (C). As many people were born after Das before __.
+ 1) A     2) B     3) Z     4) C     5) X
+9.  (C). Four of the following five are alike in a certain way based on their arrangement
+ as per the given arrangement and hence form a group, which one of the
+following does not belong to that group?
+1) D-B     2) Z-A     3) X-B     4) Y-X     5) 2-X
+10.  (C). Which of the following statement is correct as per the given arrangement?
+ 1) C was born in the month having only 30 days
+2) Only two people were born between Y and Z
+3) Z was born after D
+
+--- PAGE 4 ---
+Sreedhar's CCE
+REASONING-I
+4
+Direction (6-10): Study the given information carefully and answer the given
+questions: Seven people - K, L, M, N, O, P and Q were born in seven different months
+viz., APRIL, MAY, JUNE, JULY, AUGUST, SEPTEMBER and OCTOBER. Only one
+person was born in each month. No person other than the given people was born in
+given months. Assume all the people were born in a same year. Q was born in August.
+Only one person was born between Q and N. P was born before Q. AS many people
+were born after P as before M. L was bom immediately before P. More than two
+people were born between O and N. 0 was born after M.
+ 6.  (D). Who amongst the following person was born in July month?
+ 1) O     2) P     3) M     4) K 5S) L
+7.  (D). How many people were born between N and M as per the given arrangement?
+ 1) Three     2) Two     3) One     4) Four     5) Five
+8.  (D). As many people were born before O as after ;
+ 1) P     2) Q     3) M a) N jl
+9.  (D). Four of the following five are alike in a certain way based on their arrangement
+ as per the given arrangement and hence form a group, which one of the
+following does not belong to that group?
+1) K-Q     2) N-P     3) O-M     4) L-N     5) K-N
+10.  (D). Which of the following statement is correct as per the given arrangement?
+ 1) M was born in the month having 31 days
+2) Only three people were born between P and O
+3) P was born after K
+Direction (11-15): Study the following information carefully and answer the given
+questions. Eight people viz. A, B, C, D, E, F, G and H were graduated in either of the
+four months viz. March, April, May and June of the same year. In each month the
+given people were graduated on either 9th or 26th of that month. Thus only one
+person was graduated on each date and only two people graduated in each month. It
+is assumed that no other person graduated in the given year. A was-graduated on an
+odd numbered date in a month having only 30 days. Only two people were graduated
+between A and C. More than two people were graduated between C and H. H was not
+graduated first. As many people were graduated before H as after D. Only one person
+was graduated between B and G. E was graduated immediately before G.
+ 11.  (A). How many people were graduated between C and E?
+ 1) None     2) More than three     3) One     4) Two     5) Three
+12.  (A). B was graduated on __.
+ 1) 26th May     2) 26th April     3) 26th March     4) 9th April     5) 9th May
+13.  (A). Who was graduated immediately after F?
+ 1) D     2) C     3) E-     4) A 3B.
+14.  (A). Four of the following five are alike in a certain way based on the dates on
+ which they graduated as per the given arrangement and thus form a group.
+Identify the one which does not belong to the group.
+15.  (A). As many people were graduated before E as after ___.
+ Direction (11-15): Study the following information carefully and answer the given
+questions. Eight people viz. H, I, J, K, L, M, N and O were born in either of the four
+months viz. April, May, June, July of the same year. In each month the given people
+were born on either 8th or 15th of that month. Thus only one person was born on each
+date and only two people born in each month. It is assumed that no other person born
+
+--- PAGE 5 ---
+Sreedhar's CCE
+REASONING-I
+5
+in the given year. J was born on an odd numbered date in a month having only 30
+days. Only two people were born between J and L. N was born immediately before L.
+As many people were born after N as before M. O was born immediately after H. More
+than two people were born between H and K.
+ 11.  (B). How many people were born between M and H?
+ 1) None     2) More than three     3) One     4) Two     5) Three
+12.  (B). O was born on __.
+ 1) 15th June     2) 8th May     3) 15th July     4) 8th April     5) 8th June
+13.  (B). Who was born immediately before N?
+ 1) L     2) H     3) K     4) I     5) J
+14.  (B). Four of the following five are alike in a certain way based on the dates on
+ which they graduated as per the given arrangement and thus form a group.
+Identify the one which does not belong to the group.
+1) N     2) K     3) L     4) J     5) H
+15.  (B). As many people were born before L as after ___.
+ 1) M     2) J     3) N     4) K 5S) H
+Direction (11-15): Study the following information carefully and answer th RIVen
+questions. Eight people viz. S, T, U, V, W, X, Y and Z were graduated in either of the
+four months viz. September, October, November and December of the same year. In
+each month the given people were graduated on either 12th or 25th of that month.
+Thus only one person was graduated on each date and only two people graduated in
+each month. It is assumed that no other person graduated in the given year. W was
+graduated on an even numbered date in a month having 31 days. Only three people
+were graduated between W and X. U was graduated immediately before X. More
+three people were graduated between X and Z. Only two people were graduated
+between Z and Y. S was graduated ; immediately before Y. Only one person graduated
+between S and V. ll. (C). How many people were graduated between Y and U?
+ 1) Two     2) More than three     3) One     4) None     5) Three
+12.  (C). V was graduated on __, .
+ 1) 25th October     2) 12th December
+3) 25th November     4) 12th September     5) 25th December
+13.  (C). Who was graduated immediately before U?
+ 1) W     2) Z     3) T     4) Ss
+14.  (C). Four of the following five are alike in a certain way based on the dates on
+ which they graduated as per the given arrangement and thus form a group.
+Identify the one which does not belong to the group.
+1) U     2) Z     3) X     4) S     5) V
+15.  (C). As many people were graduated before U as after ___.
+ 1) V     2) Y     3) T     4) S     5) W
+Direction (11-15): Study the following information carefully and answer the given
+questions. Eight people viz. P, Q, R, S, T, U, V and W are going to vacation in either of
+the four months viz. March, April, May and June of the same year. In each month the
+given people are going to vacation on either 4th or 21st of that month. Thus only one
+person is going to vacation on each date and only two people going to vacation in
+each month. It is assumed that no other person going to vacation in the given year. R
+is going to vacation on an odd numbered date in a month having 31 days. Only two
+people are going to vacation between R and T. V is going to vacation immediately
+
+--- PAGE 6 ---
+Sreedhar's CCE
+REASONING-I
+6
+before T. As many people are going to vacation between V and P as between R and S.
+U is going to vacation immediately before S. Only one person is going to vacation
+between W and U.
+ 11.  (D). How many people are going to vacation between U and P?
+ 1) None     2) More than three     3) One     4) Three     5) Two
+12.  (D). W is going to vacation on __.
+ 1) 4th May     2) 21st June     3) 4th March     4) 4th April     5) 21st April
+13.  (D). Who is going to vacation immediately after Q?
+ 1) P     2) W     3) S     4) V     5) T
+14.  (D). Four of the following five are alike in a certain way based on the dates on
+ which they graduated as per the given arrangement and thus form a group:
+Identify the one which does not belong to the group.
+1) V     2) s     3) U     4) P     5) R
+15.  (D). As many people are going to vacation before T as after __.
+ 1) P     2) U     3) R     4) s     5) Q
+Direction (16-20): Study the following information carefully and answer the
+questions given below. Seven people - N, O, P, Q, R, S and T were born in different
+years viz.,1985, 1987, 1992, 1995, 1999, 2003 and 2008 but not necessarily in the
+same order. R was born in a leap year. Only two people were born between R and Q.
+The age difference between T and S is 12 years. Neither T nor S was born
+ 16.  (A). S was born in which of the following years?
+ 1) 1999     2) 1992     3) 2003     4) 1987     5) 2008
+17.  (A). How many people were born between T and Q?
+ 1) One     2) None     3) Three     4) Two 5S) More than three
+18.  (A). Who amongst the following people was born in 1995?
+ 1) N     2) R     3) P     4) Ss     5) Q
+19.  (A). Which of the following statement is TRUE as per the given arrangement?
+ 1) The age difference between N and R is 7 years.
+2) Only one person was born between O and P
+cy T is older than O an
+20.  (A). Four of the following five are alike in a certain way and hence form a group.
+ Which one doesn't belong to that group?
+1) 1985-T     2) 2003-O     3) 1992-P     4) 1995-S     5) 1987-N
+Direction (16-20): Study the following information carefully and answer the
+questions given below. Seven people - A, B, C, D, E, F and G graduated in different
+years 1983, 1985, 1991, 1996, 1999, 2004 and 2009 but not necessarily in the same
+order. C graduated in a leap year. Only three people graduated between C and G. The
+age difference between F and B is 16 years. Only one person graduated between F
+and E. More than three people graduated between E
+ 16.  (B). F graduated in which of the following year?
+ 1) 1983     2) 1999     3) 2004     4) 1985     5) 2009
+17.  (B). How many people graduated between D and C?
+ 1) One     2) Two     3) Three     4) None     5) More than three
+18.  (B). Who amongst the following people graduated in 1996?
+ 
+--- PAGE 7 ---
+Sreedhar's CCE
+REASONING-I
+7
+19.  (B). Which of the following statement is TRUE?
+ 1) The age difference between A and C is 9 years.
+2) Only one person graduated between D and F.     3) C is older than A.
+20.  (B). Four of the following five are alike in a certain way and hence form a group.
+ Which one doesn't belong to that group?
+Direction (16-20): Study the following information carefully and answer the
+questions given below. Seven people - T, U, V, W, X, Y and Z were born in different
+years viz.,1981, 1985, 1989, 1994, 1997, 2005 and 2012 but not necessarily in the
+same order. T was born on an even numbered year. Only two people were born
+between T and U. As many people were born after U as before X. The age difference
+between Y and Z is 12 years. More than three people were born between X and Y. W
+was born before Z.
+ 16.  (C). W was born in which of the following year?
+ 1) 1989     2) 1997     3) 2012     4) 1985     5) 2005
+17.  (C). How many people were born between X and Z?
+ 1) Three     2) None ~     3) One _4) Two     4) More than three
+18.  (C). Who amongst the following people was born in 2005?
+ 1) Y     2) U ©     3) Z     4) V     5) X
+19.  (C). Which of the following statement is TRUE as per the given arrangement?
+ 1) The age difference between T and V is 11 years.
+2) Only one person was born between W and U.     3) T is older than Y.
+4) Both 1 and 2 are true.     5) All the Statements are true ~
+20.  (C). Four of the following five are alike in a certain way and hence form a group
+ Which one doesn't belong to that group?
+1) 2005-X     2) 1989-T     3) 1997 -V     4) 1981 -Y     5) 1994 -w
+Direction (16-20): Study the following information carefully and answer the
+questions given below. Seven people - G, H, I, J, K, L and M had joined a company in
+different year, viz., 1984, 1988, 1991, 1994, 1998, 2004 and 2009 but not necessarily
+in the Same order. J had joined the company on an odd numbered year. Only two
+people had joined the company between J and I. The age difference between H and L
+is 14 years. Only one person had joined the company between L ang
+ 16.  (D). M had joined the company in which of the following year?
+ 1) 1998     2) 1988     3) 2009     4) 1984     5) 2004
+21.  (B). How many people had joined the company between I and H?
+ 1) Three     2) None     3) One     4) Two     5) More than three
+18.  (D). Who amongst the following people had joined the company in 1994? ; _ UK 2)
+ H 3) G 4)L 5)I
+19.  (D). Which of the following statement is TRUE as per the given arrangement?' '
+ 1) The age difference between M and G is more than 9 years.
+2) Only three people had joined the company between J and K.
+3) L is vounger than .J.     4) Both 2 and 3 are true
+20.  (D). Four of the following five are alike in a certain way and hence form a group.
+ Which one doesn't belong to that group?
+1) 1984-H     2) 2004 -I     3) 1998 - L     4) 1991-J     5) 1994-K
+Direction (21-25): Study the following information carefully and answer the given
+questions. Eight people - P, Q, R, S, T, U, V and W work in the same office but at a
+
+--- PAGE 8 ---
+Sreedhar's CCE
+REASONING-I
+8
+different posts - Sub-staff(SS), Clerk (CL), Probationary Officer (PO), Assistant
+Manager (AM), Manager (MG), Senior Manager (SM), Executive Director (ED) and
+Chief Executive Officer (CEO). It is assumed that only the given posts exist in the said
+office and only one person works on each post. (Note: The posts have been given in
+increasing order of seniority with Sub- staff (SS) being the junior most post while the
+Chief Executive Officer (CEO) being the senior most post). S is senior to MG but
+junior to V. As many people are senior to S as junior to R. U is junior to R. Neither U
+nor W is the junior most persons. T is senior to
+ 21.  (A). Who amongst the following persons is just junior to P?
+ 1) V     2) T     3) R     4) S     5) Q
+22.  (A). Based on the given arrangement, which of the following statement/s is/are
+ TRUE as per the given arrangement? I. Only one person is senior to S.
+1) . T works as MG.
+III. No one works between the posts on which U and Q work.
+1) Only II and II     2) OnlylandII     3) Onlv I
+23.  (A). The number of posts between the posts on which W and S work is one less :
+ than the number of posts junior than the post on which ___ works.
+24.  (A). Q works as tne __.
+ 1) MG     2) AM     3) PO     4) SS     5) CL '
+25.  (A). Four of the following five are alike in a certain way based on the give
+ arrangement and thus form a group. Which one of the following does ® belong
+to the group.
+1) W-SS     2) V-MG     3) S-PO     4) T-CL     5) U-AM
+97)
+Direction : -~_-s Direction (21-25): Study the following information carefully and
+answer the given questions. Eignt people - A, B, C, D, E, F, G and H work in the same
+office but at a different post - Commissioner, Deputy Commissioner (DC), Inspector,
+Deputy Inspector (Dl), Superintendent, Deputy Superintendent (DS), Assistant Chief
+(AC) and Agent. It is assumed that only the given posts exist in the said office and only
+one person works on each post. a ; (Note: The posts have been given in decreasing
+order of seniority with oot nest being the senior most post while the Agent being the
+junior most post). . H is junior to the Deputy Superintendent. Only three people are in
+hierarchy between H and F. As many people are junior to F as senior to C. E is just
+senior to C. A is senior to D but junior to B. Neither A nor D is Deputy
+ 21.  (B). Who amongst the following is just senior to E? eed 2) A 3) C 4) D 5G
+ 22.  (B). pao the given arrangement, which of the following statements is/are I. Only
+ two people are in hierarchy between E and A. Ili. C is senior to D but junior to B.
+1) Only I and II     2) Only I and II     3) Only II
+23.  (B). The number of posts between the posts on which A and G work is one less than
+ the number of posts senior to the post on which __ works.
+1) E     2) F     3) A     4) H
+24.  (B). E works asthe.
+ 1) Assistant Chief     2) Insnector     3) Agent
+25.  (B). Four of the following five are alike in a certain way based on the given
+ arrangement and thus form a group: Which one of the following does not belong
+to the group.
+1) B-F     2) H-E     3) A-G     4) D-c     5) E-A
+
+--- PAGE 9 ---
+Sreedhar's CCE
+REASONING-I
+9
+Direction (21-25): Study the following information carefully and answer the given
+questions. Eight people - K, L, M, N, O, P, Q and R work in the same office but at a
+different post - Clerk, AM (Assistant Manager), MG (Manager), DGM (Deputy General
+Manager), GM (General Manager), CGM (Chief General Manager), ED (Executive
+Director) and CEO (Chief Executive Officer). It is assumed that only the given posts
+exist in the said office and only one person works on each post. . (Note: The posts
+have been given in increasing order of seniority with Clerk being the junior most post
+while the Chief Executive Officer (CEO) being the senior most post). K is the General
+Manager. Only two people are hierarchy between K and M. As many people are senior
+to M as junior to R. Q is senior to P and junior to O. O is senior to K. L is senior to O.
+Only two people are hierarchy between
+ 21.  (C). Who amongst the following is just junior to N?
+ 1) M     2) L     3) Q 4H) RO     4) P
+22.  (C). Based on the given arrangement, which of the following statements is/are
+ TRUE? I. Only one person is hierarchy between R and K. II. P is the Clerk. Ill. K
+is senior to N but junior to M.
+1) Only [ and II     2) Only I and Il     3) Only II
+23.  (C). The number of posts between the posts on which O and Q work is one more
+ than the number of posts junior to the post on which ___ works.
+1) R     2) N     3) L     4) M     5) Q
+1) Manager     2) Chief General Manager     3) Clerk
++9. (C). Four of the following five are alike in a certain way based on the give,
+arrangement and thus form a group. Which one of the following does Not
+belong to the group.
+1) Q-MG     2) R-ED     3) P-Clerk     4) N-DGM __     5) O-CEO
+Direction (21-25): Study the following information carefully and answer the given
+questions. Fight people - S, T, U, V, W, X, Y and Z work in the same school but at
+different post - Director, Principal, Vice Principal. (VP), Senior Teacher (STj, Teacher,
+Assistant Teacher (AT), Librarian and Assistant Libranan (AL). It ig assumed that only
+the given posts exist in the said office and only one person works on each post. (Note:
+The posts have been given in decreasing order of seniority with Director being the
+yemtor most post while the Assistant Librarian (AL) being the junior most post). U is
+junior to the Assistant Teacher. Only two people are hierarchy between U and X. S is
+just senior to X. As many people are senior to T as junior to Y. Z is just junior to T. W
+is senior to S. At most one person is hierarchy between W and Z.
+ 21.  (D). Who amongst the following is just junior to X? ; 1) Y 2) T 3) W 4,V S)U
+ 22.  (D). Based on the given arrangement, which of the following statements is/are
+ TRUE? I. Only three people are hierarchy between Z and Y. Il. X is the Senior
+Teacher. Ill. T is junior to V.
+1) Onlv I and II     2) Only Ill     3) Only I
+23.  (D). The number of posts between the posts on which V and Z work is one more
+ than the number of posts senior to the post on which __ works.
+1) Y     2) T     3) Z     4) S$     5) X
+24.  (D). X works as the __.
+ 1) Librarian 2\ Teacher     2) Assistant Teacher
+
+--- PAGE 10 ---
+Sreedhar's CCE
+REASONING-I
+10
+25.  (D). Four of the following five are alike in a certain way based on the given
+ arrangement and thus form a group. Which one of the following does not belong
+to the group.
+1) W-Z     2) Y-X     3) S-W     4) U-V _ SS) XZ
+Direction (26-30): Study the following information carefully and answer the given
+questions. Eight people live in either of the three cities viz. Chennai, Delhi and
+Mumbai with at least two and not more than three people living in a city. A lives with
+H but not in Delhi. B lives with G. Number of people who live with G is one more than
+the number of people who live with D. C neither lives with D nor in Chennai. E lives in
+Mumbai. Even number of peonle live
+ 26.  (A). Four of the following five are alike in a certain way based on the given
+ arrangement and thus form a group. Which one of the following does not belong
+to that group?
+1) CB     2) HD     3) AC     4) FG     5) BE
+27.  (A). Which of the following statements is TRUE as per the given arrangement?
+ 1) B doesn't not live in Chennai
+2) None of the given statements is true     3) Only two people live in Dell!
+4) As many people live with E as with A.     5) G live with E.
+28.  (A). Who amongst the following persons live in Mumbai?
+ 1) C     2) D     3) G     4) H     5) A
+29.  (A). F lives in __ with __. .
+ 1) Mumbai; A     2) Chennai; G     3) Delhi; C     4) Delhi; B     5) Chennai,
+30.  (A). Who lives with G?
+ 1) H     2) D     3) C     4) A     5) E
+Direction (26-30): Study the following information carefully and answer the given
+questions. Fight people work in either of the three departments viz. HR, Finance and
+Technical with at least two and not more than three people work in a department. U
+does not work in HR department. Q works with V. T and S work in different
+departments. R works with W. P and V work in different departments. U and R work
+in different departments. Q work in Technical department. Neither S nor W works
+with P. T works with W. +6. (B). Four of the following five are alike in a certain way
+based on the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+ 1) TQ     2) SR     3) UV     4) WS     5) VS -
+26.  (B). Which of the following statements is TRUE as per the given arrangement?
+ 1) Q work with P     2) None of the given statements is true
+3) Only two people work in Finance
+4) Both V and R work in same department
+28.  (B). Who amongst the following people work in HR?
+ 1) Q     2) T     3) S     4) P     5) V
+29.  (B). Pworksin_ with __.
+ 1) Finance;U     2) HR;Q     3) Technical;Q     4) HR;V     5) Finance;R
+30.  (B). Who works with Q?
+ 1) U     2) T     3) S     4) R     5) W
+Direction (26-30): Study the following information carefully and answer the given
+questions. Fight people studying in either of the three universities viz. KLU, ANU and
+SRK with at least two and not more than three people study in a university. Only two
+
+--- PAGE 11 ---
+Sreedhar's CCE
+REASONING-I
+11
+people study with U. T does not study with Y. W study in KLU. X and Z study in same
+universities. W and X study in different universities. Both S and Y study in same
+universities. Neither Z nor W study with U. V study in ANU. S does not study in KLU.
+ 26.  (C). Four of the following five are alike in a certain way based on the given
+ arrangement and thus form a group. Which one of the following does not belong
+to that group?
+1) VT     2) US     3) WZ     4) SX     5) TS
+27.  (C). Which of the following statements is TRUE as per the given arrangement?
+ 1) Z study with V     2) None of the given statements is true
+3) Only two people study in SRK
+4) Both X and T work in same university
+28.  (C). Who amongst the following people study in KLU?
+ 1) Z     2) T     3) S     4) X     5) Y
+29.  (C). Z studies in __ with ___.
+ 1) KLU;U     2) ANU;V     3) SRK;T     4) ANU;S     5) KLU;Y
+30.  (C). Who is studying with X?
+ 1) W     2) U or) i Se ie f     3) T
+Direction (26-30): Study the following information carefully and answer the given
+questions. Eight people work in either of the three departments viz. HR, Finance and
+Marketing with at least two and not more than three people work in a department.
+Only one person works with D. G work with A. E is working in the Marketing
+department. H and C work in different departments. E and D work in different
+departments. Both B and H work in the same department. H does not work with G. F
+does not work with A and B. C does not work in Finance.
+ 26.  (D). Four of the following five are alike in a certain way based on the given
+ arrangement and thus form a group. Which one of the following does not belong
+to that group?
+1) HB     2) DF     3) CG     4) HE     5) AB
+27.  (D). Which of the following statements is TRUE as per the given arrangements
+ 1) G does not work with C     2) None of the given statements is true
+3) Only three people work in Marketing
+4) Both D and B work in same department
+(D). Who amongst the following people work in Finance?
+ann LC 2) B 3) D 4) H 5) G
+29.  (D). B works in __ with an am, wt) Finance;C 2) HR;G 3) Marketing.E 4) HR;F 9)
+ Marketing:4
+Direction (31-35): Study the given information carefully to answer the question:
+Seven people viz. P, Q, R, S, T, U and V are bought seven different things
+consecutively one after the other on different occasions. No person other than the
+given people bought a thing on the given occasions or on any other occasions. Only
+three people bought a thing between S and Q. V bought a thing immediately after Q. P
+bought a thing on one of the occasions after U. Only one person bought a thing
+between U and R. R bought a thing immediately before S. Only one person bought a
+thing between P and V.
+ 31.  (A). Who amongst the following persons bought a thing immediately after U?
+ 1) P     2) T     3) Q     4) V
+
+--- PAGE 12 ---
+Sreedhar's CCE
+REASONING-I
+12
+32.  (A). How many people bought a thing between S and P? ~ | 1) One 2) Three 3) Four
+ 4) Two 5) More than four
+33.  (A). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) V-T     2) U-Q     3) P-S     4) T-R     5) U-V
+34.  (A). Which of the following statement is true as per the given arrangement? I. Only
+ one person bought a thing after Q. II. Only two people bought a thing between R
+and P. III. T bought a thing on one of the occasions before P.
+1) Only I     2) Both Iand III     3) Only III     4) Both I and II     5) All are true
+35.  (A). As many people bought a thing before V as after ;
+ 1) S     2) T     3) Q 4,R     4) U
+Direction (31-35): Study the given information carefully to answer the question:
+Seven people viz. A, B, C, D, E, F and G bought seven different things consecutively
+one after the other on different occastons. No person other than the given people
+bought a thing on the given occasions or on any other occasion. Only two people
+bought a thing between F and G. C bought a thing immediately after G. D bought a
+thing on one of the occasions after B. Only one person bought a thing between A and
+B. E bought a thing immediately after C. Only . one person bought a thing between D
+and C. At least two people bought a thing between B and G. :
+ 31.  (B). Who amongst the following person bought a thing immediately after F?
+ 1) B     2) A     3) E     4) C     5) D
+32.  (B). How many people bought a thing between D and B?
+ 1) One     2) Three     3) Four     4) Two     5) More than four _
+33.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+34.  (B). Which of the following statement is true as per the given arrangement? I. Only
+ one person bought a thing before F.
+1) . Only two people bought a thing between C and F.
+II. G bought a thing on one of the occasions before A.
+1) Only I     2) Both I and III     3) Only II     4) Both I and II     5) All are te
+35.  (B). As many people bought a thing before A as after , :
+ 1) E     2) C     3) B     4) D     5) G
+Direction (31-35): Study the given information carcfully to answer the deven people
+viz. T, U, V, W, X, Y and Z bought seven different things consecutively one after the
+other on different occasions. No person other than the given people bought a thing on
+the given occasions or on any other occasion. Only three people bought a thing
+between Y and V. Z bought a thing immediately before V. X Bought a thing on one of
+the occasions after T. Only two people bought a thing between X and T. W bought a
+thing immediately after Y. Only one person bought a thing between W and U. ;
+ 31.  (C). Who amongst the following person bought a thing immediately before Z?
+ 1) W     2) X     3) T     4) ¥
+32.  (C). How many peopie bought a thing between V and W?
+ 1) Two,     2) Three     3) Four     4) One     5) More than four _
+
+--- PAGE 13 ---
+Sreedhar's CCE
+REASONING-I
+13
+33.  (C). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) ¥-T     2) Z-X     3) U-Y     4) V-T     5) Ww -Z
+34.  (C). Which of the following statement is true as per the given arrangement? I. Only
+ one person bought a thing after Z.
+1) . Only two people bought a thing between Y and Z.
+Ill. W bought a thine on one of the arcasions before X.
+35.  (C). As many people bought a thing before Y as after __.
+ 1) T     2) X     3) V     4) U     5) Z
+Direction (31-35): Study the given information carefully to answer the question:
+Seven people viz. K, L, M, N, O, P and Q bought seven different things consecutively
+one after the other on different occasions. No person other than the given people
+bought a thing on the given occasions or on any other occasion. Only two people
+bought a thing between O and P. N bought a thing immediately after P. As many
+people bought a thing after P as before Q. L bought a thing immediately before Q.
+Only one person bought a thing between N and M.
+ 31.  (D). Who amongst the following person bought a thing immediately before M?
+ 1) P     2) K     3) L     4) Q     5) N
+32.  (D). How many people bought a thing between Q and P?
+ 1) Two     2) Three     3) Four     4) One     5) More than four
+33.  (D). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) L-Q     2) N-P     3) K-M     4) Q-0O     5) M-Q
+34.  (D). Which of the following statement is true as per the given arrangement? I. Only
+ one person bought a thing after M. II. Only two people bought a thing between L
+and K. III. O bought a thing on one of the occasions before N.
+1) Onlv I     2) Both I and III     3) Only Ill     4) Both II and III     5) All are true
+35.  (D). As many people bought a thing before L as after __.
+ 1) P     2) O     3) N 4K     4) Q
+Direction (36-40): Study the given information carefully to answer the uestion: :
+Seven people viz. A, B, C, D, E, F and G live on seven different floors of a seven
+storeyed building where the ground floor is numbered as one, the one above that is
+numbered as two and so on till the topmost floor of the building is numbered as seven.
+Only one person lives on each floor. A lives on an even numbered floor. B lives three
+floors below A. E lives immediately above B. Only three people live between F and C.
+F lives above C. G lives above F.
+ 36.  (A). Who amongst the following person lives on second floor?
+ 1) B     2) E     3) D     4) C     5) G
+
+--- PAGE 14 ---
+Sreedhar's CCE
+REASONING-I
+14
+37.  (A). How many people live between A and C?
+ 1) Three     2) Four     3) Two     4) One     5) More than four
+SS. (A). Four of the following five are alike in a certain way based on their
+position,
+aS per the given arrangement and thus form a group. Which one of the
+following does not belong to that group?
+1) B lives on an odd numbered floor.
+2) Only one floor is between C and B.
+3) A lives above D.     4) E lives immediately below F.
+5) All the statements are true
+40.  (A). G lives on which of the following floor? ;
+ 1) Fifth floor     2) Third floor     3) Seventh floor     4) Second floor     5) Sixth
+floor
+Direction (36-40): Study the given information carefully to answer the question:
+Seven people viz. J, K, L, M, N, O and P live on seven different floors of a S¢ven
+storeyed building where the ground floor is numbered one, the one above that is
+numbered two and so on till the topmost floor of the building is numbered seven. Only
+one person lives on each floor. Only two people live above N. Only one floor between
+the N and J's floors. O lives immediately below J. As many floors above O as below P.
+Only one person lives between P and L. K lives above P. More than two people live
+between K and M.
+ 36.  (B). Who amongst the following person lives on top-most floor?
+ 1) L     2) O     3) P     4) kK     5) J
+37.  (B). How many people live between P and M?
+ 1) Three     2) No one     3) One     4) Two     5) Four
+38.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form.a group. Which one of the following
+does not belong to that group?
+1) KP     2) JO     3) OM     4) PL _     5) NL
+39.  (B). Which of the following statement(s) is/are true as per the given arrangement?
+ 1) O lives on an even numbered floor.
+2) Onlv two floors are hetween .J and M.     3) J lives below M.
+40.  (B). M lives on which of the following floor?
+ 1) Seventh flanr     2) Ground finar     3) Fifth floor
+Direction (36-40): Study the given information carefully to answer the question:
+Seven people viz. P, Q, R, S, T, U and V live on seven different floors of a seven
+storeyed building where the ground floor is numbered one, the one above that is
+numbered two and so on till the top-most floor of the building is numbered seven.
+Only one person lives on each floor. V lives on an even numbered floor. Only three
+people live between V and U. S lives immediately below U. As many people live below
+S as above Q. Only one person lives between Q and T. R lives immediately above P.
+ 36.  (C). Who amongst the following person lives on third floor?
+ 1) Q     2) V     3) P     4) R     5) U
+37.  (C). How many people live between S and T?
+ 1) One     2) Four     3) Two     4) Three     5) More than four
+
+--- PAGE 15 ---
+Sreedhar's CCE
+REASONING-I
+15
+38.  (C). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group? .
+1) U     2) Q.     3) S     4) T     5) P
+39.  (C). Which of the following statement(s) is/are true as per the given arrangement'
+ 1) Only one person lives between R and S.
+2) T and P live on immediate floors.     3) V lives above U.
+4) Q lives immediately below V. _     5) All the statements are wu
+Direction (36-40): Study the given information carefully to answer the question:
+Seven people viz. F, G, H, I, J, K and L live on seven different floors of a seven
+storeyed building where the ground floor is numbered one, the one above that is
+numbered two and so on till the top-most floor of the building and is numbered seven.
+Only one person lives on each floor. L lives on an odd numbered floor but not on top
+floor and ground floor. Only two people live between L and K. I lives immediately
+above K. Only one person lives between I and H. As many floors above H as below J. G
+lives above F.
+ 36.  (D). Who amongst the following person lives on fourth floor?
+ 1) L     2) F     3) I     4) G     5) K
+37.  (D). AS many people live between G and F as between ___ and ___..
+ 1) G, K     2) F, H     3) J, L     4) H, J SK
+38.  (D). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) JL     2) KH     3) FK     4) LI     5) IH
+39.  (D). Which of the following statement(s) is/are true as per the given arrangement?
+ 1) F lives on an odd numbered floor     2) K lives on second floor
+3) L lives below H     4) Only one person lives between H and F
+5) All the statements are true
+40 (D). G lives on which of the following floor?
+1) Second floor     2) Fourth floor     3) Seventh floor
+Direction (41-45): Study the given information carefully and answer the given
+question: Six people viz. E, R, T, U, W and Y live on three different floors of a three
+storeyed building where the lowermost floar is numbered one, the one above that is
+numbered two and the topmost floor is numbered three. i. On each floor there are two
+flats viz. Flat P and flat Q such that flat P is exactly to the west of flat Q. ii. Flat P of
+floor numbered two is immediately above flat P of floor numbered one. Similarly, flat
+Q of floor numbered three is immediately above flat Q of floor numbered two and so
+on. iii. Area of each flat on each floor is same. iv. Only two people live on each floor
+and only one lives in each flat. E lives on an odd numbered floor in flat Q. One floor
+between E and T. R lives to the east of T. U lives immediately above Y in the same flat.
+Y and W don't live in the same floor. .
+ 41.  (A). Who amongst the following person lives in second floor of flat Q?
+ 1) Y     2) R     3) W     4) T     5) U
+42.  (A). Who amongst the following person lives to the west of E?
+ 1) Y     2) T     3) W 4,U..     4) R
+43.  (A). U lives in which amongst the following floor and flat?
+ 1) Third floor, Flat - P     2) Second floor, Flat -- P
+
+--- PAGE 16 ---
+Sreedhar's CCE
+REASONING-I
+16
+44.  (A). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group? 7 1) T 2) R 3) E 4) Y 5) W
+45.  (A). Who among the following person lives to the north-east of U?
+ 1) T     2) U     3) R     4) E     5) W
+Direction (41-45): Study the given information carefully and answer the Ziven
+question: Six people viz. A, B, C, D, E and F live on three different floors of a three
+storeyed building where the lowermost floor is numbered one, the one above that is
+numbered two and the topmost floor is numbered three. i. On each floor there are two
+flats viz. Flat P and Flat Q such that Flat P jg exactly to the west of Flat Q. ll. Flat P of
+floor numbered two is immediately above flat P of floor numbereq one. Similarly, flat
+Q of floor numbered three is immediately above flat Q of floor numbered two and so
+on. lil. Area of each flat on each floor is same. iv. Only two people live on each floor
+and only one lives in each flat. B lives on an odd numbered floor in flat P. One floor
+between B and F. C lives west of F. A lives immediately below D in the same flat. E
+and D don't live in
+ 41.  (B). Who amongst the following person lives in second floor of flat P?
+ 1) D     2) A     3) F     4) B     5) E
+42.  (B). Who amongst the following person lives to the east of B?
+ 1) E     2) A     3) C     4) D     5) F
+43.  (B). A lives in which amongst the following floor and flat?
+ 1) Second floor. Flat = O     2) Second floor. Flat - P .
+44.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) C     2) A     3) B     4) D     5) F
+45.  (B). Who among the following person lives to the south-west of A?
+ 1) B     2) D     3) E     4) Cc     5) F
+Direction (41-45): Study the given information carefully and answer the given
+question: Six people viz. J, N, P, S, V and Y live on three different floors of a three
+storeyed building where the lowermost floor is numbered one, the one above that is
+numbered two and the topmost floor is numbered three. i. On each floor there are two
+flats viz. Flat 1 and flat 2 such that flat 1 is exactly to the west of flat 2. ii. Flat 1 of
+floor numbered two is immediately above flat 1 of floor numbered one. Similarly, flat
+2 of floor numbered three is immediately above flat 2 of floor numbered two and so
+on. iii. Area of each flat on each floor is same. iv. Only two people live on each floor
+and only one lives in each flat. V lives on odd numbered floor but not on odd
+numbered flat. Only one floor between V and P. ¥ lives to the west of P. S lives
+immedaitely below N in the same flat. J lives below N.
+ 41.  (C). Who amongst the following person lives in first floor of flat 1?
+ 1) Y     2) P 3/8     3) J     4) N
+42.  (C). Who amongst the following person lives to the east of NP
+ 1) Y     2) s     3) V     4) P     5) J
+43.  (C). S lives in which amongst the following floor and flat?
+ 1) Second floor, Flat - 2     2) Second floor, Flat - 1
+
+--- PAGE 17 ---
+Sreedhar's CCE
+REASONING-I
+17
+44.  (C). Four of the following five are alike in a certain way based on their posito"® as
+ per the given arrangement and thus form a group. Which one of th following
+does not belong to that group?
+45.  (C). Who among tne Iollowing perSon lives to the north-west of J?
+ 1) N     2) V     3) ¥     4) P     5) S
+a SS
+Direction (41-45): Study the given information carefully and answer the given
+question: Six people viz. U, V, W, X, Y and Z live on three different floors of a three
+storeyed building where the lowermost floor is numbered one, the one above that is
+numbered two and the topmost floor is numbered three. i. On each floor there are two
+flats viz. Flat P and flat Q such that flat P is exactly to the west of flat Q. ii. Flat P of
+floor numbered two is immediately above flat P of floor numbered one. Similarly, flat
+Q of floor numbered three is immediately above flat Q of floor numbered two and so
+on. iii. Area of each flat on each floor is same. iv. Only two people live on each floor
+and only one lives in each flat. W lives on an even numbered floor. U lives immediately
+below W in the same flat. One floor between U and V. Y lives to the west of V. X lives
+above
+ 41.  (D). Who amongst the following person lives in third floor of flat P?
+ 1) V     2) Y     3) W     4) X     5) U
+42.  (D). Who amongst the following person lives to the west of W?
+ 1) X     2) U     3) Z     4) V     5) No one
+43.  (D). Z lives in which amongst the following floor and flat?
+ 1) Second floor, Flat - P     2) Second floor, Flat - Q
+3) First floor, Flat - P     4) First floor, Flat -Q     5) Third floor, Flat - Q
+44.  (D). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) Y     2) V     3) X     4) U     5) Z
+45.  (D). Who among the following person lives to the south-east of W? yy. 2) U 3) V 4) Z
+ 5) X .
+Direction (46-50): Study the given information carefully and answer the given
+questions: Six boxes are kept one above the other in a stack. Only three boxes are
+kept between box B and box E. Box E is kept below box B. Box A is kept immediately
+above the box F. Box B is kept at one of the positions above box A. Box D is kept below
+the box C and above the box F.
+ 46.  (A). Which of the following box is kept immediately above box E?
+ 1) F     2) A     3) D     4) B     5) C
+47.  (A). How many boxes are kept above box D as per the given arrangement?
+ 1) One     2) Two     3) Three     4) Four     5) Five
+48.  (A). What is the position of box B' from the top of the stack?
+ 1) First     2) Second     3) Third     4) Fourth     5) Fifth
+49.  (A). Four of the following five are alike in a certain way based on their group, as
+ per the given arrangement and hence form a group, which one of the following
+does not belong to that group (with respect to F):
+
+--- PAGE 18 ---
+Sreedhar's CCE
+REASONING-I
+18
+50.  (A). Which of the following statement/s is/are correct as per the given
+ arrangement?
+1) Only two boxes are kept between box B and box F
+2) Only two boxes are kept below box D
+Direction (46-50): Study the given information carefully and answer the given
+questions: Six boxes are kept one above the other in a stack. Only three boxes are
+kept between box U and Q. Box U is kept above box Q. Box T is kept immediately
+above the box Q. Only two boxes are kept between box S and box R. Box S is above
+box R. Box P is below box S.
+ 46.  (B). Which of the following box is kept immediately below box P?
+ 1) T     2) R     3) $ YQ     4) U
+47.  (B). How many boxes are kept between box S and box T as per the given
+ arrangement?
+1) Four     2) Two     3) One     4) Three     5) None
+48.  (B). What is the position of box 'R' from the bottom of the stack? -- 49 1) Fourth 2)
+ First 3) Third 4) Second _ 9) Fifth
+49.  (B). Four of the following five are alike in a certain way based on their group, , per
+ the given arrangement and hence form a group, which one of the followiy, does
+not belong to that group (with respect to U)? 50 1) R 2) Ss 3) P 4) Q 5) T UY.
+=(B). Which of the following statement/s is/are correct as per the give,
+arrangement?
+1) Only one box is kept between box R and box S
+2) Only two boxes are kept below box T     3) Box U is kept just above box P
+4) Box R is kept at the bottom of the stack
+Direction (46-50): Study the given information carefully and answer th given
+questions: Six boxes are kept one above the other in a stack. Only two boxes are abov
+the box J. Only one box is kept between box J and box K. As many boxe above box K as
+below box O. Only three boxes are kept between box O and bo N. Box L is above box
+M and at least one box is between them
+ 46.  (C). Which of the following boxes is kept immediately above box M?
+ 1) L     2) O     3) J     4) N     5) K
+47.  (C). How many boxes are kept below box L as per the given arrangement?
+ 1) Four     2) Three     3) Two     4) One     5) Five
+48.  (C). What is the position of box 'O' from the top of the stack? 7 1) First 2) Second 3)
+ Third 4) Fourth -_- 5) Fifth ©
+49.  (C). Four of the following five are alike in a certain way based on their group, a per
+ the given arrangement and hence form a group, which one of the followin does
+not belong to that group (with respect to K)?
+1) J     2) L     3) M     4) N     5) O
+SO. (C). Which of the following statement/s is/are correct as per the giver
+arrangement?
+1) Box K and box J are immediate boxes     2) Box J is at second from top
+3) Box M is kept just below box K
+4) Box N is kept at the bottom of the stack
+Direction (46-50): Study the given information carefully and answer the given
+questions: Six boxes are kept one above the other in a stack. More than three boxes
+are kept above the box U. Only two boxes are kept between box U and box Z. Box X is
+
+--- PAGE 19 ---
+Sreedhar's CCE
+REASONING-I
+19
+kept immediately above box U. As many boxes above box X as below box V. Box W is
+above box Y. box Y is below box X.
+ 46.  (D). Which of the following boxes are kept immediately above box X?
+ 1) Y     2) W     3) V     4) Z     5) U
+47.  (D). How many boxes are kept above box V as per the given arrangement?
+ 1) One     2) Five     3) Four     4) Three     5) Two
+48.  (D). What is the position of box, U' from the top of the stack?
+ 1) Second =     2) First     3) Third     4) Fifth     5) Fourth
+49.  (D). Four of the following five are alike in a certain way based on their Sele per the
+ given arrangement and hence form a group, which one of the follo does not
+belong to that group (with respect to Z)?
+1) X | ly     2) V au 5M
+SQ. (D). Which of the following statement/s is/are correct as per the &
+. arrangement?
+1) Only two boxes are kept between box V and box U
+2) Only two boxes are kept below box X
+Direction (51-55): Study the following information and answer the given question:
+'umbered four. ee - Note: |i) On each floor, there are two flats viz. flat P and flat Q
+such that flat P is exactly to the west of flat Q. ii) Flat P of floor numbered two is
+immediately above flat P of floor numbered one. Similarly, flat Q of floor numbered
+three is immediately above flat Q of "loor numbered two and so on. (iii) Area of each
+flat on each floor is same. oo, tv) Thus only two people live on each floor and only one
+person lives in each That © lives in flat P of an odd numbered floor. There is only one
+floor between the floors on which A and C live. No one lives to the east of A. The
+number of people who live above A is equal to the number of people who live below B.
+D lives in the flat immediately below B's flat. E.lives exactly to the east of F. G lives on
+one of the floors above F. .. - - ). Which of the following pairs represent(s) the people
+who live on the same 'loor :
+ 1) C lives on one of the floors above F     2) E lives on floor numbered four
+3) None of the given statements is true ' _ .
+). Four of the following five are alike in a certain way as per the given
+arrangement and hence form a group. Which one of the following does not
+belong to the group ?
+1) C-H     2) F-A     3) G-D     4) B-C     5) D-F
+). Who amongst the following person lives in the flat immediately below A's
+flat?
+i F 2)B 3)E 4) No one as A lives on floor numbered one 5)G
+). lives in flat_____ of floor numbered_____.
+1) Q; one     2) Q; two --     3) P; one _ _     4) P; three ©     5) P; two
+Direction (51-55): Study the following information and> answer the given question:
+Eight people viz. J, K, L, M, N, O, P, and Q live on four different floors of a four
+storeyed building where the lowermost floor is numbered one, the one above that is
+numbered two and so on till the topmost floor of the building is numbered four. Note:
+; {i) On each floor, there are two flats viz. flat X and flat Y such that flat X is exactly to
+the west of flat Y. a (ii) Flat X of floor numbered two ts immediately above flat X of
+floor numbered one. Similarly, flat Y of floor numbered three is immediately above flat
+Y of 'loor numbered two and so on. (iii) Area of each flat on each floor is same. liv)
+Thus only two people live on each floor and only one person lives in each V' lives in
+
+--- PAGE 20 ---
+Sreedhar's CCE
+REASONING-I
+20
+flat X of an odd numbered floor. There is only one floor between "he floors on which M
+and N live. No one lives to the east of M. The number of eople who live above M is
+equal to the number of people who live below O. J "ives in the flat immediately below
+O's flat. P lives exactly to the east of K. L 'ives on one of the floors above K. ae oo . ).
+Which of the following pairs represent(s) the people who live on the same oor ?
+ 1) N-P (II) J-M (III) L-O
+1) Only I     2) Only II     3) Only II & Ill     4) Only I and HI     5) All I, 1 & WI
+50.  (B). Which of the following statements is TRUE as per the given arrangement ;
+ 1) N lives on one of the floors above O     2) J lives on floor numbered fou,
+3) M lives on an odd numbered floor
+4) Less than two people live above O
+51.  (B). Four of the following five are alike in a certain way as per the give;
+ arrangement and so form a group. Which one of the following does not belon, to
+the group ? _ _ YKM 2) Q-P 3) N-O 4) L-J 5) N-Q
+54.  (B). Who amongst the following lives in the flat immediately above N's flat?
+ 55.  (B). Mm in 2) 0 3) L 4) No one as A lives on floor numbered one 5) J ; : Ives in
+ flat____ of floor numbered ;
+1) X; four     2) Y: three     3) X: one     4) Y: four     5) X: two
+Direction (51-55): Study the following information and answer the giver question:
+Eight people viz. P, Q, R, S, T, U, V, and W live on four different floors of : four
+Storeyed building where the lowermost floor is numbered one, the ong above that is
+numbered two and so on till the topmost floor of the building ig numbered four. Note:
+. (i) On each floor, there are two flats viz. flat 1 and flat 2 such that flat 1 jg exactly to
+the west of flat 2. (ii) Flat 1 of floor numbered two is immediately above flat 1 of floor
+numbered one. Similarly, flat 2 of floor numbered three is immediately above flat 2 of
+floor numbered two and so on. (iii) Area of each flat on each floor is same. (iv) Thus
+only two people live on each floor and only one person lives in each flat. Q lives in an
+even numbered floor and even numbered flat. There is only one floor between the
+floors on which P and Q live. No one lives to the west of P. The number of people live
+above P equal to the number of people live below T. R lives in the flat immediately
+above T's flat. S lives on odd numbered floor. U lives immediately above S's flat. V
+lives below T.
+ 51.  (C). Which of the following pairs represent(s) the people who live on the same floor
+ ?
+1) V-U (II) T-W (III) R-Q
+52.  (C). Which of the following statements is TRUE as per the given arrangement '
+ 1) W lives on one of the floors above R     2) T lives on floor numbered ont
+3) None of the given statements is true
+53.  (C). Four of the following tive are alike in a certain way as. per the BV"
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) P     2) T SV:     3) W     4) R
+54.  (C). Who amongst the following lives in the flat immediately below P's flat?
+ 1) S     2) V     3) U     4) T     5) W
+55.  (C). W lives in tlat__ of Noor numbered____.
+ 1) 1; one     2) 2; two     3) 1; three     4) 2; three     5) 1; four
+ape
+
+--- PAGE 21 ---
+Sreedhar's CCE
+REASONING-I
+21
+Direction (51-55): Study the following information and answer the given question:
+numbered four. ; Note: (i) On each floor, there are two flats viz. flat 1 and flat 2 such
+that flat 1 is exactly to the west of flat 2. (ii) Flat 1 of floor numbered two is
+immediately above flat 1 of floor numbered one. Similarly, flat 2 of floor numbered
+three is immediately above flat 2 of floor numbered two and so on. (iii) Area of each
+flat on each floor is same. (iv) Thus only two people live on each floor and only one
+person lives in each V lives in odd numbered flat, but not on the topmost floor. Y's
+floor is immediately below V's floor and both lives in different flats. There is only one
+floor between the floors on which Y and P live. No one lives to the west of P. F lives in
+the flat immediately above M's flat. F doesn't live east of P. V lives below H. K lives
+above S, but not immediate floors. __ ; _
+ 51.  (D). pnich of the following pairs represent(s) the people who live on the same OOr ;
+ 1) P-M (II) S-Y (III) V-K
+1) Only Wl     2) Only &II     3) Only II
+52.  (D). Which of the following statements is TRUE as per the given arrangement ?
+ 1) V lives on one of the floors below F     2) K lives on floor numbered four
+3) None of the given statements is true
+53.  (D). four of the following five are alike in. a certain way as per the given
+ arrangement and hence form a group. Which one of the following does not
+belong to the group ?
+1) V-Y     2) F-K     3) M-S     4) P-K     5) M-Y
+54.  (D). Who amongst the following lives in the flat immediately below Y's flat?
+ 1) F2)S     2) M     3) No one as Y lives on floor numbered one     4) P
+55.  (D). K lives in flat___ of floor numbered____.
+ 1) 1; two     2) 2; two     3) 1; four =     4) 2; four     5) 2; three
+Direction (56-60): Study the following information and answer the given question:
+Six seminars viz. K, L, M, N, O and P were held on six different days of the same week
+starting from Monday and ending on Saturday. Each seminar was held in a different
+states viz. Odisha, Goa, Rajasthan, Punjab, Bihar and Maharashtra. Only one seminar
+was held on each day and only one seminar was held in each state. No other seminar
+was held in the given week. Less than two seminars were held before K. Only three
+seminars were held between K and the seminar held in Goa. Only two seminars were
+held between O and the seminar held in Punjab. O was held on one of the days before
+the seminar held in Punjab. AS many seminars were held between the seminars held
+in Punjab and Goa as between K and P. The seminar held in Odisha was held
+immediately before P. L was held immediately after the serpinar held in Bihar.
+Neither | nor,N was held in Goa. The seminar held
+ 51.  (A). Which of the following statements is TRUE as per the given arrangement?
+ 1) N was held on one of the days after the seminar held in Punjab
+2) None of the given statements is true
+3) Only one seminar was held before P_
+4) M was held in Odisha     5) The seminar held in Goa was held on Friday
+Sf. (A). Which of the following seminars was held in Rajasthan?
+1) kK     2) The seminar held on Monday SL
+"8. (A). How many seminars were held between K and the seminar held j,
+Maharashtra?
+1) Four     2) One     3) Three     4) None     5) Two
+
+--- PAGE 22 ---
+Sreedhar's CCE
+REASONING-I
+22
+52.  (A). P is related to Goa and O is related to Odisha following a certain pattern based
+ on the given arrangement. Following the same pattern, to which of the following
+is L related ?
+1) Bihar     2) Rajasthan     3) The seminar held on Thursday
+4) The seminar held immediately hefore M
+53.  (A). On which of the following days was M held?
+ 1) Friday     2) Thursday     3) Wednesday     4) Saturday     5) Monday
+Direction (56-60): Read the given information to answer the given questions: Six
+seminars viz. U, V, W, X, Y and Z were held on six different days of the Same week
+starting from Monday and ending on Saturday. Each seminar was held in a different
+cities viz. Bangalore, Chennai, Delhi, Hyderabad, Kolkata and Mumbai. Only one
+seminar was held on each day and only one seminar was held in each city. No other
+seminar was held in the given week. Less than two seminars were held before U. Only
+three seminars were held between U and the seminar held in Chennai. Only two
+seminars were held between Y and the seminar held in Kolkata. Y was held on one of
+the days before the seminar held in Kolkata. As many seminars were held between the
+seminars held in Kolkata and Chennai as between U and Z. The seminar held in
+Mumbai was held immediately after Z. V was held immediately after . the seminar
+held in Bangalore. Neither V nor X was held in Chennai. The © seminar held in
+Hyderabad was held on one of the days before V.
+ 56.  (B). Which of the following statements is TRUE as per the given arrangement?
+ 1) U was held on one of the days after the seminar held in Chennai
+2) None of the given statements is true :
+3) Only one seminar was held before Z     4) Z was held in Mumbai
+57.  (B). Which of the following was held in Bangalore? .
+ 1) W     2) The seminar held on Tuesday     3) Z
+4) Y     5) The seminar held on Saturday
+58.  (B). How many seminars were held between U and the seminar held in Hyderabad?
+ 1) Four     2) One     3) Three     4) None     5) Two
+59.  (B). X is related to Delhi and V is related to Hyderabad following a certain pattem
+ based on the given arrangement. Following the same pattern, to which o the
+following is Z related?
+1) Chennai     2) Bangalore     3) The seminar held on Friday
+4) The seminar held immediately before X :
+
+--- PAGE 23 ---
+Sreedhar's CCE
+REASONING-I
+23
+60.  (B). On which of the following days was V held?
+ 1) Friday     2) Thursday     3) Wednesday     4) Saturday     5) Monday
+~ Direction(S6-60): Read the given information to answer the given questions:
+Six seminars viz. A, B, C, D, E and F were held on six different days of the
+same week starting from Monday and ending on Saturday. Each seminar
+was held in a different cities viz. Ranchi, Bhopal, Pune, Vijayawada, Jaipur
+and Gulbarga. Only one seminar was held on each day and only one seminar
+was held in each city. No other seminar was held in the given week.
+More than two seminars were held before C. Only three seminars were held
+between F and the seminar held in Bhopal. Only two seminars were held
+between E and the seminar held in Ranchi. C was held on one of the days
+before the seminar held in Bhopal. As many seminars were held between
+the seminars held in Gulbarga and C as between B and the seminar held in
+Jaipur. B does not held in Vijayawada. The seminar held in Ranchi was held
+after D. A was held immediately after the seminar held in Jaipur. C does
+not held in Jaipur. The seminar held in Gulbarga was held on one of the
+days before F. . ae
+56.  (C). Which of the following statements is NOT TRUE as per the given arrangement?
+ 1) A was held on one of the days after the seminar held in Gulbarga
+2) Only two seminars was held after C ;
+3) Only one seminar was held before F     4) E was held in Bhopal
+57.  (C). Which of the following was held in Vijayawada? A] F | the seminar held on
+ Fridav 3) C
+1) A e seminar held on Saturday
+58 (C). How manv seminars were held hetween A and the seminar held in
+Bhopal?
+59.  (C). F is related to Vijayawada and C is related to Bhopal following a certain
+ pattern based on the given arrangement. Following the same pattern, to which
+of the following is A related?
+1) Pune     2) Gulbarga     3) The seminar held on Saturday
+4) The seminar held immediately before F
+60.  (C). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) C - Friday     2) F - Ranchi     3) E- Pune     4) D - Saturday     5) A - Tuesday
+Direction (56-60): Read the given information to answer the given questions: Six
+seminars viz. A, B, C, P, Q and R were held on six different days of the same week
+starting from Monday and ending on Saturday. Each seminar was held in a different
+countries viz. Russia, Brazil, Japan, Oman, Nepal and India. Only one seminar was
+held on each day and only one seminar was held in each country. No other seminar
+was held in the given week. More than three seminars were held before P. Only three
+seminars were held between B and the seminar held in Oman. Only two seminars
+were held between Q and the seminar held in Brazil. Q was held on one of the days
+before the seminar held in Brazil. As many seminars were held between the seminars
+held in India and R as between B and the seminars held in Brazil. The seminar held in
+Oman was held before P. A was held immediately before the seminar held in Brazil.
+Neither R nor B was held in Brazil. The seminar held in Japan was held on one of the
+days after B. The seminar held in Nepal was held after R.
+
+--- PAGE 24 ---
+Sreedhar's CCE
+REASONING-I
+24
+56.  (D). Which of the following statements is TRUE as per the given arrangement?
+ 1) The seminar held in Nepal was held on Tuesday
+2) B was held on one of the days before the seminar held in Brazil
+3 Only one seminar was held before R 4) A was held in Russia
+57.  (D). Which of the following was held in Nepal?
+ 1) Q     2) The seminar held on Monday     3) C
+rn 4{ A | The seminar held on Friday
+SU. (D). P is related to Brazil and C is related to Russia following a certain
+patter,
+based on the given arrangement. Following the same pattern, to which o¢
+the following is A related?
+1) Japan     2) Oman     3) The seminar held on Thursday
+4) The seminar held immediately before P
+60.  (D). On which of the following days was A held?
+ 1) Wednesday     2) Thursday     3) Friday     4) Saturday     5) Monday
+Direction (61-65): Study the following information and answer the given question: ,
+Seven people viz. P, Q, R, S, T, U and V were born in seven different months Viz.
+March, April, May, June, July, August and September of the same year. It is assumed
+that no other person was born in the given months or any other month of the given
+year. Also, each one of them likes a different P was born in a month having only 30
+days. The one who likes Neruda was bom immediately after P. As many people were
+born after the one who likes Neruda as before V. R was born in a month having only
+30 days immediately after the one who likes Rumi. The one who likes Milton was born
+in a month having 31 days after May. Q was born in a month having only 30 days. The
+number of people who were born after S is three less than the number of people who
+were born between U and the one who likes Kafka. The one who likes Tagore was
+born in a month having 31 days after the one who likes
+ 54.  (A). AS many people were born between_____and the one who likes Tagore as
+ between T and the one who likes Orwell.
+1) the one who was born in June     2) the one who likes Neruda
+3) S     4) the one who was born in July     5) Q
+55.  (A). In which of the following months was the one. who likes Shakespeare born ?
+ 1) April     2) June     3) July     4) May     5) August
+56.  (A). Which of the following statement is TRUE as per the given arrangement ?
+ 1) The one who likes Neruda was born in May
+2) T was born in August     3) Q was born in one of the months before S
+4) V likes Milton | ___     5) U was born in a month having onlv 30 days
+57.  (A). Four of the following tive are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong -
+to the group ?
+1) U - the one who was born in May     2) S - the one who likes Kafka
+3) R - the one who was born in June     4) V - the one who likes Orwell
+5) P - the one who likes Milton a
+58.  (A). Who amongst the following persons likes Rumi ?
+ 1) Q     2) the one who was born in August
+3) The one who was born in March
+4) T 9S) The one who was born in May i
+
+--- PAGE 25 ---
+Sreedhar's CCE
+REASONING-I
+25
+Direction : - Direction (61-65): Study the following information and answer the given
+question: - Seven people viz. A, B, C, D, E, F and G were born in seven different
+months viz. March, April, May, June, July, August and September of the same year. It
+is assumed that no other person was born in the given months or any other month of
+the given year. Also, each one of them likes a different fruits A was born in a month
+having only 30 days. The one who likes Guava was born immediately after A. As many
+people were born after the one who likes Guava as before G. C was born in a month
+having only 30 days immediately after the one who likes Avocado. The one who likes
+Banana was born in a month having 31 days after May. B was born in a month having
+only 30 days. The number of people who were born after D is three less than the
+number of people who were born between F and the one who likes Apple. The one
+who likes Mango was born in a month having 31 days after the one who likes 61.. (B).
+AS many people were born between ______ and _ the one who likes Mango as between
+E and the one who likes grape.
+ 1) the one who was born in June     2) the one who likes Banana
+62.  (B). In which month was the one who likes Kiwi born ?
+ 1) April     2) May     3) July     4) June     5) August _
+63.  (B). Which of the following statements is TRUE as per the given arrangement ?
+ 1) B was born in one of the months before D     2) G was born in April
+3) The one who likes Guava was horn in Julv     4) F likes Grape
+64.  (B). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) C - the one who was born in May     2) D - the one who likes Banana
+3) E - the one who was born in September     4) F - the one who likes Grapes
+65.  (B). Who amongst the following likes Avocado?
+ 1) G     2) the one who was born in March
+3) The one who was born in July     4) B
+Direction (61-65): Study the following information and answer the given uestion:
+Seven people viz. I, J, K, L, M, N and O were born in seven different months viz.
+January, March, April, May, June, July and November of the same year. It is assumed
+that no other person was born in the given months or any other month of the given
+year. Also, each one of them likes a different colours viz. Red, Yellow, Black, White,
+Green, Pink and Maroon. M was born in a month having only 30 days. Only two people
+were born between M and one who likes Green. The one who likes Green does not
+born in May. As many people were born after the one who likes Green as before J. K
+was born in a month having only 31 days immediately after the one who likes Yellow.
+K does not like Green. The one who likes Maroon was born in a month having 31 days
+after April. More than two people were born between the one who likes Maroon the
+one who likes Pink. N was born immediately before the one who likes Black. The
+number of people who were born after I is one less than the number of people who
+were born between N and O. The one who likes White was born in one of the months
+after the one who likes DaA
+ 61.  (C). How many people were born between N and one who likes Maroon?
+ 1) Three     2) One     3) More than three
+
+--- PAGE 26 ---
+Sreedhar's CCE
+REASONING-I
+26
+62.  (C). In which month was the one who likes Green born ?
+ 1) April     2) March     3) July     4) May     5) November
+re ait Ut tne following statements 18 TIKRUB as per tle given arrangement >
+1) Only two people were born between L and one who likes Maroon
+2) K was born in November     3) N was born in one of the months before 9
+o+. (CC). Four of the following five are alike in a certain way as per the given
+arrangement and so form a group. Which one of the following does not belong
+to the group ?
+1) I - the one who was born in July     2) L - the one who likes Pink
+3) J - the one who was born in June     4) K - the one who likes Black
+OS. (C). Who amongst the following likes Yellow ?
+1) L     2) The one who was born in April
+3) The one who was born in June     4) M
+5) The one who was born in March
+Direction (61-65): Study the following information and answer the given
+Direction (61-65): Study the given information carefully and answer the given
+questions: seven People viz. T, U, V, W, X, Y and Z were born in seven different
+months It i arch, April, May, June, July, August and September of the same year. 1S
+assumed that no other person was born in the given months or any other month of the
+given year. Also, each one of them likes a different Africa and America. W was born in
+a month having only 30 days. Only one person was born between W and one who likes
+Bangladesh. T does not like England. The one who likes Bangladesh was born one of
+the months after W. As many people were born after the one who likes Bangladesh as
+before U. Only two people were born between V and X. V was born in a month having
+only 31 days and immediately after the one who likes America. V was not born
+immediate to U. The number of people were born after one who likes America is one
+less than the number of people born before Sri Lanka. T was born immediately before
+the one who likes New Zealand. Z does not like America. X likes South Africa.
+ 61.  (D). As many people were born between_____and the one who likes South Africa as
+ between Y and the one who likes Australia.
+1) the one who was born in July     2) the one who likes England
+62.  (D). In which month was the one who likes Bangladesh born ?
+ 1) September     2) April     3) August     4) June     5) March
+63.  (D). Which of the following statements is TRUE as per the given arrangement ?
+ 1) The one who likes New Zealand was born immediately before T
+2) X was born in June     3) Y was born in one of the months before U
+64.  (D). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) W - the one who was born in August
+2) T - the one who likes South Africa
+3) V - the one who was born in June
+4) X - the one who likes Sri Lanka
+65.  (D). ). Who amongst the following likes America ?
+ 1) X __     2) the one who was born in July
+3) The one who was born in June
+Direction (66-70): Study the given information carefully to answer the given
+question: in the given year. Each event was held in a different city - Delhi, Indore,
+
+--- PAGE 27 ---
+Sreedhar's CCE
+REASONING-I
+27
+Kolkata, Lucknow, Mumbai and Surat. The event in Surat was held in a month having
+only 30 days. Only one event was held between B and the event held in Surat. B was
+held on one of the occasions after the event held in Surat. As many events were held
+before B as after Q. No event was held between Q and the event in Lucknow. Neither
+Q nor A was held in Lucknow. Only three events were held between A and the event
+held in Indore. P was held immediately after the event held in Delhi. Only one event
+was held between S and the event held in Mumbai.
+ 1) P-Surat .     2) S- November     3) Q- Indore
+59.  (A). As many events were held before C as after ;
+ 1) the event held in Taieknaw, D1 the event held in Surat
+60.  (A). Based on the given information, which of the following statement is true?
+ 1) None of the given statement is true
+2) Only one event was held after the event held in kolkata
+3) Only one event held between Q and the event held in Mumbai
+P was held immediatelv. hefare the event held_in Surat.
+61.  (A). How many events were held after the event held in Delhi?
+ 1) five     2) two     3) one     4) four     5) three
+62.  (A). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ? 11.0 - Tairknow DA - Kalkata = 32) S - Surat
+Direction (66-70): Study the given information carefully to answer the given
+uestion: Six events - M, N, O, X, Y and Z were held either on 13th or 24th of March,
+April and May of the same year. Only one event was held on each date and only two
+events were held in each month. No other event was held in the given year. Each
+event was held in a different city - Kochi, Bangalore, Chennai, Hyderabad, Patna and
+Simla. - The event in Simla was held in the month having only 30 days. Only one event
+was held between N and the event held in Simla. N was held on one of the occasions
+after the event held in Simla. As many events were held before N as after Y. No event
+was held between Y and the event in Hyderabad. Neither Y nor M was held in
+Hyderabad. Only three events were held between M and the event 'held in Bangalore.
+X was held immediately after the event held._in Kochi. Only one event was held
+between Z and the event held in
+ 66.  (B). Based on the given information, which of the given combinations is correct ?
+ 1) Z -Hyderabad     2) M- April     3) Y- Bangalore
+4) M- March ea M Patna
+67.  (B). As many events were held before O as after ___.
+ 1) the event held in Simla     2) the event held in Patna
+; 3} X 4)Y = ~~ 35) the event held in Chennai
+3) x Ty 1     4) the event neld in Chennai
+- (B). Four of the following five are, alike in a certain way, as per the give,
+70.  (B). Four of the following five are alike in a certain way as per the Riven
+ arrangement and so form a group. Which one of the following does not belong to
+the group ? eee
+Direction (66-70): Study the given information carefully and answer the given
+question: Six events - J, K, L, P, Q and R were held either on 15th or 26nd of May, June
+and July of the same year. Only one event was held on each date ang only two events
+were held in each month. No other event was held in the given vear. Each event was
+
+--- PAGE 28 ---
+Sreedhar's CCE
+REASONING-I
+28
+held in a different country - China, Canada, Angola, Brazil, Mexico and Russia. The
+event in Canada was held in the month having only 30 days. Only two events were
+held between P and the event held in Canada. As many events were held before P as
+after J. The event in Russia was held on one of the occasions after R but not
+immediately. K was held immediately after the event held in Brazil. K does not held in
+Russia. R was held in event on even numbered date. Neither J nor P was held in
+Russia. Only two events were held between L and the event held in Brazil. Q was held
+in Angola. The event held in China was one of the occasions after Mexico.
+ 66.  (C). Based on the given information, which of the given combinations is Incorrect
+ 1) K - Canada     2) L - Russia     3) R - July
+67.  (C). As many events were held before K as after ;
+ 1) the event held in Russia _ .     2) the event held in China
+68.  (C). Based on the given information, which of the following statements is true?
+ 1) None of the given statements is true
+2) Only two event was held after the event held in Russia
+3) Only three events were held between R and the event held in China
+4) Q was held immediately before the event held in Canada
+69.  (C). Which of the following month and date was K held in event?
+ 1) 26th - May     2) 15th - July     3) 15th - June     4) 26th - July     5) 15th - May
+70.  (C). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) P - Russia     2) K - Brazil     3) R- Mexico     4) Q-Canada     5) J - Angola
+Direction (66-70): Study the given information carefully to answer the given
+uestion: gix events - A, B, C, D, Q and S were held either on 11th or 22nd of October,
+November and December of the same year. Only one event was held on each date and
+only two events were held in each month. No other event was held in the given year.
+Each event was held in a different country - Nepal, Kenya Canada, Japan, Uganda and
+Scotland. The event in Kenya was held in the month having only 30 days. Only tw
+events were held between D and the event held in Kenya. As many even! were held
+before D as after S. No event was held between S and the event 1 Japan. Neither Q
+nor A was held in Kenya. Only two events were hel between B and the event held in
+Japan. Q was held immediately after the event held in Scotland. Only one event was
+held between C and the ever held in Nepal. The event held in Germany not an
+immediate to the even held in Kenya and is not on odd numbered date. ry)
+ 66.  (D). Based on the given information, which of the given combinations is Inco™,"
+ 1) A- Uganda     2) Q- October     3) B- December     4) C-Germany     5) S-Scotla"
+67.  (D). As many evenls were held after B as before _ :
+ 1) the event held in Kenya     2) the event held in Japan da
+3) S     4) C     5) the event held in Uga" S
+68.  (D). Based on the given information, which of the following statements 1s true?
+ 1) None of the given statements is truc
+2) Only two events were held after the event held in Nepal
+3) No event held between C and the event held in Uganda
+4) Q was held immediately before the event held in Scotland
+69.  (D). How many events were held between S and the event held in Nepal?
+ 1) five     2) two     3) one     4) four     5) three
+
+--- PAGE 29 ---
+Sreedhar's CCE
+REASONING-I
+29
+70.  (D). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ? Al reneany 2)C- Nepal 3) Q - Uganda
+Direction s: (71-75): Study the following information carefully and answer the
+questions given below Eight people - A, B, C, D, E, F, G and H were born in different
+years viz. 1967, 1972, 1978, 1981, 1988, 1995, 2001 and 2013. They all like different
+fruits viz. Kiwi, Apple, Mango, Banana, Papaya, Grapes, Orange and Pineapple. All the
+above information is not necessarily in the same order. The person's The age of E is
+divisible by 10. Only two people were born between E and the one who likes Orange,
+who is not the eldest. The total age of E and D is 6years more than to the age of C. C
+likes either Papaya or Apple. The one who likes Pineapple was just elder to E. The
+number of people born between the one who likes Orange and the one who likes
+Pineapple is same as between the one who likes Mango and C. The one who likes
+Apple was born in the leap year and is elder to D. The number of persons born
+between the one who likes Papaya and the one who likes Pineapple is same as
+between B and one who likes Pineapple. The age of G is a perfect square number. H
+likes Banana and is younger than D. A is elder to F.
+ 63.  (A). Who was born in 1995?
+ 1) A     2) F     3) E     4) B     5) G
+64.  (A). What is the age of E?
+ 1) 43years     2) 49years     3) 40years     4) 26years     5) 33 yeas
+65.  (A). If E likes Grapes then who likes Kiwi?
+ 1) F \2) D     2) B     3) A     4) G
+66.  (A). How many people born between F and the one who likes Apple?
+ 1) Three     2) Two     3) Four     4) Five     5) One
+67.  (A). The one who likes Papaya was born in which of the following years?
+ 1) 1967     2) 2001     3) 1978     4) 1972     5) 1981
+Direction s: (71-75): Study the following information carefully and answer the
+questions given below Eight people - P, Q, R, S, T, U, V and W were born in different
+years viz. 1968, 1973, 1979, 1982, 1989, 1996, 2002 and 2014. They all like different
+flowers viz. Rose, Daisy, Lilly, Orchid, Jasmine, Iris, Tulip and Marigold. All the above
+information is not necessarily in the same order. The person's age is calculated based
+on the present year 2022. The age of T is divisible by 10. Only two people were born
+between T and the one who likes Tulip, who is not the eldest. The total age of T and S
+is 6years more than to the age of R. R likes either Jasmine or Daisy. The one who likes
+Marigold was just elder to T. The number of people born between the one who likes
+Tulip and the one who likes Marigold is the same as between the one who likes Lilly
+and R. The one who likes Daisy was born in the leap year and is elder to S. The
+number of people born between the one who likes . Jasmine and the one who likes
+Marigold is the same as between Q and one who likes Jasmine. The age of V is a
+perfect square number. Q does not like Marigold. W likes Orchid and is elder than S.
+P is elder to U.
+ 71.  (B). Who was born in 1996?
+ 1) P     2) T     3) W     4) U     5) V
+72.  (B). What is the age of T?
+ 1) 43years     2) 49years     3) 33years     4) 26years     5) 40 yeas
+
+--- PAGE 30 ---
+Sreedhar's CCE
+REASONING-I
+30
+73.  (B). If V likes Iris then who likes Rose? _ 74 1) P 2) U 3) W 4R 5) - {B). How many
+ people born between U and the one who likes Lilly? 75 1) Five 2) Three 3) Four
+4) Two 5) One - (B). The one who likes jasmine was born in which year?
+1) 1968     2) 2002     3) 1979     4) 1973     5) 1982
+Direction s: (71-75): Study the following information carefully and answer the
+questions given below Eight people - J, K, L, M, N, O, X and Y were born in different
+years viz. 1965 1972. 1976, 1984, 1989, 1993, 1998 and 2011. They all like different
+animals viz. Tiger, Lion, Elephant, Monkey, Dog, Goat, Cat and Camel. All the above
+information is not necessarily in the same order. The person's age is calculated based
+on the present year 2023. The age of X is divisible by 5. Only three people were born
+between X and the one who likes Dog. The total age of X and K is 13years more than
+to the age of N. N likes either Lion or Cat. More than one person was born between
+the one who likes Tiger and K. K does not like Elephant. The one who likes Goat 1S
+Just younger than K. As many people were born before the one who likes Dog as after
+the one who likes Monkey. M is elder to N. The one who likes Lion was born in the
+leap year. The number of people born before one who likes Lion is one more than the
+number of people born after J. Only two persons were born between J and O. Y was
+born immediately before the one _ who likes Elephant. J does not like Tiger. +1. (C).
+Who was born in 1976?
+ 1) N     2) K     3) L     4) O     5) X
+#2. (C). What is the age of Y?
+1) 47years     2) 34years     3) 25years     4) 30years     5) S3years
+73.  (C). If J likes Camel, then who likes Cat?
+ 1) X     2) N     3) L     4) 0     5) K
+74.  (C). How many people were born between N and the one who likes Dog?
+ 1) Two     2) Three     3) Four     4) No one     5) One
+75.  (C). The one who likes Lion was born in which year?
+ 1) 1965     2) 2011     3) 1972     4) 1993     5) 1976
+Direction s: (71-75): Study the following information carefully and answer the
+questions given below . Eight people - A, B, C, D, E, F, G and H were born in different
+years viz. 1962, 1967, 1973, 1978, 1984, 1992, 2002 and 2012. They all like different
+colours viz. White, Black, Green, Yellow, Brown, Blue, Pink and Maroon. All the above
+information is not necessarily in the same order. The person's age is calculated based
+on the present year 2020. D age is perfect square number. Only two people were born
+between D and the one who likes Brown. As many people born before the one who
+likes Brown as after the one who likes Green. E was just younger than the one who
+likes Green. More than three people were born between E and the oné who likes Pink.
+The one who likes Pink was not eldest person. F likes Yellow and born before D but
+not immediately. Only two people were born betwee! F and H. As many people were
+born between H and E as between C and A. AT likes neither Brown nor Green. G likes
+Pink. Only two people were bore between G and the one who likes Maroon. The one
+who likes Blue is younge! than H but not immediately betw G and ,
+ 71.  (D). How many people were born between \ an the one who likes Green!
+ 1) Two | "2h Three _     2) No one     3) One     4) More than three
+me" yy Two 2) Three 3) No one 4) One' 5) More than three
+79 (D). B likes which of the following colour?
+
+--- PAGE 31 ---
+Sreedhar's CCE
+REASONING-I
+31
+73.  (D). If H likes White, then who likes Black? | yA . JE yD 4) F 5) C . . The one who
+ likes Pi ; F a vr 3). 19H7 3} 884 was aria in which voles 5) C oz l
+1) 1907     2) HE } 1992     3) 1973     4) 19
+Eight people- P, Q, R, S, T, U, V and W belong to three different cities vi2.
+Florence, Cannes, Belarus. Atleast two and not more than three people
+belong to each city. They are doing different activities viz. Running, Swimming,
+Modelling, Cycling, Diving, Hiking, Camping and Painting. Bach person doing
+only one activity.
+(Note: A lives with B means both A and B belong to same city) d
+Only S and the one doing hiking belong to same city but not Florence. P an
+the one doing Painting belong to same city but not lives with W. Q and the
+one doing Modelling belong to same city. Q neither lives with P nor W. Ris
+doing Diving but not lives with Q. W neither belongs to Florence nO with S.
+V is doing Running but not lives with U. Q is doing neither Swimming nor
+Hiking. W and the one doing cycling belong to same city but not Cannes.
+68.  (A). U belongs to which of the following cities?
+ 1) Florence     2) Cannes     3) Belarus
+69.  (A). Who amongst the following person is doing Modelling?
+ 1) . V     2) T aU     3) R
+70.  (A). Least number of people belongs to which city and who are they?
+ 1) Florence. SO .     2) Relaris WO     3) Cannes. SO .
+71.  (A). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) Q-Running2) R-Painting     2) U-Swimming     3) V-Modelling     4) T-Camping
+72.  (A). Which of following statement is true as per the given arrangement?
+ 1) U is doing Cycling     2) T is not doing Modelling
+3) V and Q belong to same city
+4) W doesn't helone ta Relanis
+Direction (76-80): Study the following information and answer the questions given
+below: Eight people - A, B, C, D, E, F, G and H belong to three different cities viz.
+Amsterdam, Madrid and Birmingham. Atleast two and not more than three people are
+in each city. They are doing different activities viz. Dancing, Gardening, Yoga,
+Fishing, Photography, Gymnastic, Surfing and Paragliding. Each person doing only
+one activity. (Note: A lives with B means both A and B belong to same city) Only D and
+the one doing Photography belong to same city but not Amsterdam. A and the one
+doing Fishing belong to same city but not lives with H. B and the one doing Gardening
+belong to same city. B neither lives with A nor H. C is doing Paragliding but not lives
+with B. H neither belongs to Amsterdam nor with D. G is doing Yoga but not lives with
+F. B is doing neither Gymnastic nor Photography. H and the one doing Surfing belong
+to same city but not
+ 1) Amsterdam     2) Madrid     3) Birmingham
+77.  (B). Who amongst the following person is doing Dancing?
+ 1) B     2) E     3) D     4) G     5) A
+78.  (B). Least number of people belongs to which city and who are they?
+ 1) Amsterdam, FH     2) Birmingham, DH
+
+--- PAGE 32 ---
+Sreedhar's CCE
+REASONING-I
+32
+79.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+80.  (B). Which of following statement is true as per the given arrangement?
+ 1) F is doing Surfing     2) B does not live in Amsterdam
+3) H and C belong to same city
+4) F doesn't belong to Birmingham     5) Both the statements 1 and 3 are true
+Direction (76-80): Study the following information and answer the questions given
+below: Eight people - A, B, C, D, E, F, G and H belong to three different countries viz.
+Spain, Italy and Germany. Atleast two and not more than three people are in each
+city. They are doing different activities viz. Reading, Cooking, Dancing, Gardening,
+Photography, Singing, Drawing and Writing. Each person doing only one activity.
+(Note: A lives with B means both A and B belong to same country) A is doing Reading
+and the one doing Gardening live in the same country but not live in Spain. F is doing
+Drawing and C live in the same country but not Germany. D and the one doing Writing
+live in the same country. E is doing Cooking but does not live in Germany. Only H and
+the one doing Singing live in the same country but not Italy. B and the one doing
+Dancing live in the same country but not live with H. D is doing neither Gardening nor
+Singing.
+ 76.  (C). G belongs to which of the following country?
+ 1) Germany     2) Spain     3) Italy
+4) Either Spain or Italy     5) Either Spain or Germany
+77.  (C). Who amongst the following people is doing Dancing?
+ 78.  (C). Least number of people belongs to which country and who are they?
+ 1) Italy, AF     2) Germany, DH     3) Spain, DE
+79.  (C). Four of the following five are alike in a certain way based on the arrangement
+ and thus form a group. Which one of the following does not belong to that
+group?
+1) C - Reading     2) F - Dancing     3) D - Cooking
+4) E - Writing     5) G - Photography
+80.  (C). Which of following statement is not true as per the given arrangement?
+ 1) H is doing Photography     2) B does not live in Italy
+3) F and A belong to same country     4) D doesn't belong to Germany
+Direction (76-80): Study the following information and answer the questions given
+below: Eight people - P, Q, R, S, T, U, V and W travel in three different cars viz. .
+Honda, Volvo and TATA. Atleast two and not more than three people are travel in
+each car. They are like different colours viz. Yellow, Red, Black, Green, Blue, White,
+Orange and Pink. Each person like only one colour. (Note: A travels with B means
+both A and B travel in same car) Q travel in Tata only with the one who likes Red. Q
+likes neither Black nor White. R likes Green and travel with the one who likes Yellow.
+W and V travel in same car but none of them likes White. S does not travel in TATA oF
+with R. P does not like Orange. T does not like Red. V does not travel with the one
+who likes Blue. The one who likes White does not travel in Volvo. T ; and one who
+likes Orange travel in same car but not Honda. W does not like
+ 76.  (D). ). U travels which of the following car? | _ (D). Who amongst the following
+ person likes Blac | : 7 1) W 2)Q 3)R 4) T 5) V :
+
+--- PAGE 33 ---
+Sreedhar's CCE
+REASONING-I
+33
+78.  (D). Least number of people travels in which car and who are they?
+ 1) Honda, WV al tara' py     2) Honda, SU
+7g, (D)j. Four of the toliowing live are 'alike in a certain way based on their pore
+the
+; as per the given arrangement and thus form a group. Which one )
+following does not belong to that group? ok
+1) P- Blue     2) V- White     3) U-Green     4) S - Yellow     5) W - Bl
+(p). Whicn oF rollowing statement is true as per the given arrangementr
+80. 1) T likes Green 2) W does not travel in Honda
+6) R and U travel in same car
+Direction (81-85): Study the following information carefully and answer the
+questions given below: Six persons - A, B, C, E, F and G having different posts - CEO,
+CMD, ED, GM, DGM and AGM. CEO is the senior most and AGM is the junior most
+person. They are going to different cities. All the information is not necessarily 1n the
+same order. A is GM and goes to Delhi. There is only one post between A and the one
+who goes to Pune. Number of people are senior to the one who goes to Pune ts same
+as junior to G. The one who goes to Jaipur is junior to G. There are two posts between
+the one who goes to Jaipur and B. B is neither CMD nor AGM. F is senior to the one
+who goes to Mumbai. F is just junior to the one who goes to Bhopal. C Bes to Surat. gi.
+(A): o amongst the following goes to Bhopal?
+ 1) C     2) A     3) G     4) F _S)E
+g2. (A). How many people are senior to the one who goes to Mumbai?
+1) One     2) Three     3) Four     4) Two     5) None
+g3. (A). Which amongst the following statement/s is/are CORRECT as per the
+given
+arrangement?
+I. E goes to Mumbai Il. CEO goes to Bhopal
+III. GM is senior to E
+d) Only II 2) Onlv III 3) Both I and III
+73.  (A). o among the following persons is DGM? oy The one who goes to Mumbai 2) The
+ one who goes to Jaipur
+74.  (A). How many posts are there between the one who goes to Surat and the one who
+ goes to Pune?
+1) Three     2) One     3) None     4) Two     5) Four
+Direction (81-85): Study the following information carefully and answer the
+questions given below: . Six persons - P, Q, R, S, T and U having different posts - CEO,
+GM, AGM, PO, CL and SS. CEO is the senior most and SS is the junior most person.
+They are going to different cities. All the information is not necessarily in the same
+order. P is PO and goes to Madrid. There is only one post between P and the one who
+goes to Tokyo. Number of people are senior to the one who goes to Tokyo is same as
+junior to U. The one who goes to Berlin is junior to U. There are two posts between
+the one who goes to Berlin and Q. Q is neither GM nor SS. T is senior to the one who
+goes to London. T is just junior to the one who goes to Paris. R goes to Rome.
+ 81.  (B). Who amongst the following goes to London? 7 1) P 2) U 3) Q 4s 3) T
+ 82.  (B). How many people are senior to the one who goes to Rome?
+ 1) One     2) Three .     3) Four _     4) Two     5) None
+
+--- PAGE 34 ---
+Sreedhar's CCE
+REASONING-I
+34
+83.  (B). Which amongst the following statements is/are CORRECT? I. T goes to London
+ Il. The one who is GM goes to Berlin Ill. The who is PO is senior than S
+1) Orly TE sss one     2) Only I     3) Both I and II
+84.  (B). Who among the following is CL?
+ 1) The one who goes to London     2) The one who goes to Paris
+B5 or 4) Tle unc who goce to Tolc-o &) Momo of the above
+- (B). How many posts are there between the one who goes to London and the
+one
+who goes to Rome?
+1) Three     2) One     3) None     4) Two     5) Four
+Direction (81-85): Study the following information carefully and answer the
+questions given below: Six persons - J, K, L, M, N and O having different posts -
+Software Trainee Manager (SPM), Project Head (PH) and Chief Technical Officer
+(CTO), In an organisation. The posts have been given in increasing order of hierarchy
+with ST being the junior most position and CTO being the senior most position in the
+said organisation. They are going to different countries. All the information is not
+necessarily in the same order. N goes to Egypt. There are only three posts between N
+and the one who goe, to Japan. Number of people are senior to the one who goes to
+Japan is same &s junior to J. The one who goes to Brazil is just senior to L. There are
+two posts between the one who goes to Brazil and M. M is senior to the one who goes
+to Russia. One of the people goes to France. O goes to Norway. M ig junior to the one
+who is Software Project Manager (SPM). O is neither SA nor '). Who amongst the
+following goes to Russia?
+ 1) N     2) M     3) J     4) K
+'). How many people are senior to the one who goes to France?
+1) One     2) Three     3) Four     4) Two     5) None
+). Which amongst the following statements is/are CORRECT?
+I. L goes to Brazil
+II. The one who is SPM goes to Norway
+III. The one who is SA is senior to K
+1) Only II     2) Only III     3) Both I and     1)
+). Who among the following is PH?
+1) The one who goes to Russia     2) The one who goes to Norway
+). Who among the following person is senior than SA and junior than the one
+who goes to Japan? 7
+1) K     2) N     3) O     4) J spl
+Direction (81-85): Study the following information carefully and answer the
+questions given below: Six persons - A, B, C, D, E and F having different posts - CHM,
+MD, COO, Gs, » SE and JE. CHM is the senior most and JE is the junior most person.
+Each one of them likes different colours. All the information is not necessarily in the
+same order. A is COO and likes Turquoise. There is only one post between A and the
+one who likes Magenta. Number of people are senior to the one who likes Lavender is
+same as junior to C. The one who likes Emerald is senior to F. There are two posts
+between the one who likes Charcoal and B. E is either MD or GM. F is senior to the
+one who likes Ivory. B does not like Lavender. F is just junior to the one who likes
+Charcoal. C does not like Magenta. _ Who amongst the following likes Emerald?
+ 1) C     2) A     3) D-     4) F     5) B
+_ Who among the following person is senior than GM and junior than the one
+who likes Magenta?
+
+--- PAGE 35 ---
+Sreedhar's CCE
+REASONING-I
+35
+1) D     2) F _ 3/)B     3) A     4) F
+_ Which amongst the following statements is/are INCORRECT?
+Which amongst the following statements is/are INCORRECT?
+I. E likes Charcoal
+i]. The one who is SE likes Ivory
+Ill. The who is COO is senior oul C
+1) Only I y ill     2) Both I and II
+3) Both land WI =     4) All I, Il and Il
+5) A     6) The one who likes Emerald     7) None of the above 9
+How many posts are there between the one who likes Ivory and the C
+How many posts are there between the one who likes Ivory and tne -'
+1) None     2) One     3) Three     4) Two     5) Four oy
+~ Direction (86-90): Read the given information to answer the given questions:
+Six people live on six different floors of a six storeyed building where the
+lowermost floor is numbered one, the one above that is numbered two and so
+on till the topmost floor of the building is numbered six. Each one of them
+likes a different city.
+The one who likes Paris lives on an odd numbered floor. Only three people
+live between P and the one who likes Paris. The one who likes Milan lives
+immediately above P. Only one person lives between-S and the one who likes
+Milan. The one who likes Venice lives on an even numbered floor immediately
+above the one who likes Luxembourg. Only one person lives between U and
+the one who likes Luxembourg. More than two people live between U and R.
+T lives on one of the floors below O. The one who likes Rome Lives on one of
+75.  (A). Who amongst the following likes Rome?
+ 1) T     2) P     3) U     4) R ys.
+76.  (A). How many people live between R and the one who likes Luxembourg?
+ 1) Three     2) None     3) One     4) Two     5) Four
+77.  (A). Which of the following statements is/are TRUE as per the given arrangement? ,
+ I, The one who likes Paris lives on floor numbered one. II. U lives on one of the
+floors above Q. . II]. The one who likes Luxembourg lives immediately above the
+one who likes Kyoto.
+1) Only I and III     2) All, I, I and Il     3) Only I and Il
+78.  (A). The number of people who live above P is equal to the number of people who
+ live below the one who likes .
+1) Luxembourg     2) Paris     3) Kyoto     4) Milan     5) Rome
+79.  (A). Four of the following five are alike in a certain way as per the given
+ arrangement and thus form a group. Which one of the following does NOT
+belong to that group?
+1) R. one who likes Venice     2) O. one who likes Rome
+Direction :(86-90) Read the given information to answer the given questions: Six
+people live on six different floors of a six storeyed building where the lowermost floor
+is numbered one, the one above that is numbered two and so on till the topmost floor
+of the building is numbered six. Each one of them likes a different cars. The one who
+likes Ford lives on an odd numbered floor. Only three people live between E and the
+one who likes Ford. The one who likes Honda lives immediately above E. Only one
+person lives between A and the one who likes Honda. The one who likes Ferrari lives
+on an even numbered floor immediately above the one who likes Fiat. Only one person
+lives between D and the one who likes Fiat. More than two people live between D and
+
+--- PAGE 36 ---
+Sreedhar's CCE
+REASONING-I
+36
+B. F lives on one of the floors below C. The one who likes Audi lives on one of the
+floors above the one who likes BMW.
+ 86.  (B). Who amongst the following likes Honda?
+ 1) F     2) D     3) C     4) B     5) A
+87.  (B). How many people live between D and the one who likes Ferrari? on . 1) Three
+ = 2) One 3) None 4) Four 3) Two
+88.  (B). Which of thé following statements is/are TRUE as per the given arrangement?
+ I. The one who likes Fiat lives on floor numbered two. II. B lives on one of the
+floors above F. II]. The one who likes Honda lives immediately above the one
+who likes Audi.
+1) Only I and III     2) Only I     3) Only I and II
+°'. (B). The number of people who live above A is equal to the number of people
+who
+live below the one who likes______.
+_, 1) Ford weve 2) Fiat 3) Ferrari 4) Honda S) Audi
+1) B, the one who {likes Audi     2) A, C
+3) the one who likes BMW, D     4) C, the one who likes Ford     5) B, FE
+Direction (86-90): Read the given information to answer the given questiong. 'ix
+people live on six different floors of a six storeyed building where the -owermost floor
+is numbered one, the one above that is numbered two and 89 on till the topmost floor
+of the building is numbered six. Each one of them -lkes a different colours. The one
+who likes Blue lives on an even numbered floor. Only three People lve between N and
+one who likes Blue. L lives immediately below N. Only one person lives between L and
+one who likes Purple. As many floors above 'he one who likes Purple as below M. Only
+one person lives between M anq one who likes Yellow. O lives immediately above the
+one who likes Pink. x Who amongst the following likes Green? li K 2) M 3) J 4) O 9) L
+How many people live between J and the one who likes Violet?
+ 1) One     2) None     3) Four     4) Three     5) Two
+Which of the following statements is/are TRUE as per the given arrangement?
+|. The one who likes Pink lives on floor numbered four.
+iI. N lives on one of the floors below J.
+ilI. The one who likes Pink lives immediately below the one who likes Green,
+1) Only II and III     2) All, I, Il and Ill     3) Only I and Il
+. Tae number of people who live above O is equal to the number of people who
+live below the one who likes ; _ _
+. Four of the following five are alike in a certain way as per the given
+arrangement and thus form a group. Which one of the following does NOT
+belong to that group?
+li K- Pink 2) O- Purple 3) L - Violet 4) M - Blue 5) J - Green
+Direction (86-90): Read the given information to answer the given questions: Six
+people live on six different floors of a six storeyed building where the lowermost floor
+is numbered one, the one above that is numbered two and so on till the topmost floor
+of the building is numbered six. Each one of them likes a different flowers. The one
+who likes Rose lives on an odd numbered floor. Only two people live ipsetween T and
+one who likes Rose. V lives immediately above T and doesn't like Tulip. Only one
+person lives between V and one who likes Iris. Y lives immediately above the one who
+likes Tulip. As many floors above the one who likes Tulip as below the one who likes
+Lotus. Only one person lives between X and one who likes Daffodil. X lives above the
+one who likes Jasmine. U lives on_ one of the floors pbove W. Who amongst the
+
+--- PAGE 37 ---
+Sreedhar's CCE
+REASONING-I
+37
+following likes Iris WwW 2) Y 3).U 4) T 5) V How many people live between U and the
+one who likes Jasmine?
+ 1) Four     2) None     3) Two     4) One     5) Three _,
+Which of the following statements is/are TRUE as per the given arrangement!
+" The one who likes Jasmine lives on floor numbered two.
+'I. Y lives on one of the floors above U. 1
+III. The one who likes Lotus lives immediately above the one who likes Daffodt
+1) Only II and III     2) Only III     3) Only I and Ill     4) Only I     5) All, I, I and Ul
+'"4e number of people who live above X is one person more than the num
+oY people who live below the one who likes ,
+Tulip 2) Jasmine 3) Daffodil -4) Iris 5) Lotus on
+Four of the foliowing five are alike in a certain way as per the Bot
+arrangement and thus form a group. Which one of the following does
+belong to that ays .
+1) U - Lotus     2) Y - Jasmine3) T - Daffodil     3) W-Tulip _     4) X - Iris
+Direction (91-95): Study the given information carefully to answer the given
+questions: nine. Only one person lives on each floor and one of the floors is vacant.
+Each one of them works in different cities viz. Delhi, Jaipur, Shimla, Bangalore,
+Chennai, Mumbai, Nagpur and Kolkata. The one works in Jaipur live a floor number is
+thrice of a floor number of G. There are three floors are there between G and F. No
+one live between F and C, who lives below F. C lives three floor below the one works
+in Delhi. D works in neither Delhi nor Mumbai. The one work in Delhi and E lives in
+adjacent floor. As many people lives above E as below B. H works in Nagpur lives two
+floors below the one works in Shimla. As many floors above A is as below the one
+works in Bangalore. The one works in Mumbai lives two floors above the one works in
+Kolkata. B lives in an odd' numbered floor. There is no odd numbered floor is vacant.
+E works in Shimla.
+ 80.  (A). Which amongst the following city does B works?
+ 1) Bangalore     2) Chennai _-     3) Kolkata     4) Mumbai     5) Jaipur
+81.  (A). How many floors are there between D and the one lives in 7th floor?
+ 1) None     2) One     3) Two     4) Three     5) Four
+82.  (A). Which of the following statement is TRUE as per the given arrangement?
+ 1) G lives just below vacant floor .
+2) Only three persons are live below the one works in Jaipur
+3) As many people lives above D as below the one works in Nagpur
+4) Onlv two floors are_there hetween H's floor and D's floor .
+83.  (A). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belongs to that group?
+1) D - Jaipur     2) C - Delhi     3) G-Mumbai     4) F- Shimla     5) A - Nagpur
+84.  (A). Which of the following combination is CORRECT as per the given
+ arrangement?
+1) G - Bangalore - 3rd floor     2) H - Jaipur - 7th floor
+3) C - Mumbai - 6th floor
+Direction (91-95): Study the given information carefully to answer the given
+questions Fight people viz. P, Q, R, S, T, U, V, and W live on nine different floors of a
+nine storeyed building where the ground floor is numbered one, the one above that is
+numbered two and so on till the topmost floor is numbered nine. Only one person lives
+
+--- PAGE 38 ---
+Sreedhar's CCE
+REASONING-I
+38
+on each floor and one of the floors is vacant. . Each one of them likes in different
+colours viz. Pink, Violet, Blue, Green, White, Yellow, Purple and Orange. The one likes
+Orange live a floor number is thrice of a floor number of T. There are three floors are
+there between T and P. No one live between P and U, who lives below P. U lives three
+people above the one who likes Violet. R likes neither Purple nor White. The one likes
+White and Q lives in adjacent floors. As many people lives above Q as below S. W likes
+blue lives two floors below the one likes Pink. As many floors above V is as below the
+one likes Green. The one likes Purple lives two floors above the one likes Yellow. S
+lives in an odd numbered floor. There is no odd numbered floor is vacant. O
+ 89.  (B). Which amongst the following colour does T likes? . 4%, |) Yellow 2) Violet 3)
+ Green 4) White 5) Purple * (B). How many floors are there between T and the
+one lives in 8th floor?
+1) None     2) Five     3) Two 4+) Three     4) Four
+93.  (B). Which of the following statement is TRUE as per the given arrangement? ~
+ 1) R lives just below vacant floor
+2) Only two people live below the one likes Purple
+3) As many people lives above U as below the one likes Green
++) Onlv two neonle live hetween T and one likes Orange
+94.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belongs to that group? _ _. 1)R- Purple 2)P-Blue 3) S- Yellow 4) Q- White
+5) W - Orange
+95.  (B). Which of the following combination is CORRECT as per the given
+ arrangement?
+1) T - Yellow - 3rd floor     2) V - White - 8th floor
+3) W - Blue - 9th floor
+Direction (91-95): Study the given information carefully to answer the given
+questions: Eight people viz. J, K, L, M, N, O, P, and Q live on nine different floors of a
+nine storeyed building where the ground floor is numbered one, the one above that is
+numbered two and so on till the topmost floor is numbered nine. Only one person lives
+on each floor and one of the floors is vacant. Each one of them belongs to different
+cities viz. Chennai, Hyderabad, Ranchi, The one belongs to Hyderabad live a floor
+number is twice of a floor number of M. The one belongs to Vizag lives below M. No
+one lives between M and K, who lives above M. K lives three floors below one belongs
+to Mysore. K doesn' belong to Hyderabad. J lives immediately below the one belongs
+to Mysore. J lives on even numbered floor. As many floors above J as below one
+belongs to Ranchi. Only two people live between the one belongs to Ranchi and one
+belongs to Kashmir. N belongs to Chennai. Three people live between N and O. There
+is no even numbered floor is vacant. O lives below K. Q lives immediately below the
+one belongs to Ongole. L belongs to neither Kochi nor
+ 81.  (C). Which amongst the following city does P belongs?
+ 1) Hyderabad     2) Kashmir     3) Vizag     4) Mysore     5) Kochi
+82.  (C). How many floors are there between the one lives in 8th floor and L? ©
+ 1) Five     2) Six     3) Two     4) Three     5) Four
+
+--- PAGE 39 ---
+Sreedhar's CCE
+REASONING-I
+39
+83.  (C). Which of the following statement is TRUE as per the given arrangement?
+ 1) J lives just below N °
+2) Only one person lives below the one belongs to Vizag
+3) As many people lives above P as below L
+4) Only three floors are there between N's floor and M's floor
+84.  (C). Four of the following five are alike in a certain way based on their position' as
+ per the given arrangement and thus form a group. Which one of the following
+does not belongs to that group?
+1) P - Chennai     2) J - Kashmir     3) K - Kochi     4) O-Ongole     5) L - Ranchi >
+85.  (C). ). Which of the following combination is CORRECT as per the given
+ arrangemen!!
+1) P - Hyderabad - 8th floor     2) N - Chennai - 8th floor
+3) L - Vizag - 1st floor
+4) Q - Ongole - 3rd floor     5) M - Ranchi - 2nd floor
+Direction : --__ Direction (91-95): Study the given information carefully to answer the
+given quesaons: Eight people viz. S, T, u, V, W, X, Y, and Z live yn nine different floors
+of a nine storeyed building where the ground floor is numbered one, the one above
+that is numbered two and so on till the topmost floor is numbered nine. Only one
+person lives on each floor and one of the floors is vacant. Each one of them works in
+different companies viz. Samsung, TCS, Infosys, The floor number of the one works in
+Amazon is half of the floor number of Z. Z lives below the one works in Wipro. U lives
+below the one works in Amazon. Only two floors between the U's floor and V's floor.
+As many floors above V as below the one works in HP. Y lives immediately below the
+one works in HP. Only four people live between Y and T. X lives below the one works
+in Sony. As many people live above T as below X. No one lives between one works in .
+HP and one works in Infosys. Only three floors between S and one works in Samsung.
+W works in neither Sony nor TCS. gi. (D). Which amongst the following company does
+S works?
+ 1) Nestle     2) Infosys     3) Sony     4) Wipro     5) TCS
+79.  (D). Which of the floor number is vacant?
+ 1) 8th     2) Ist     3) 7th     4) 3rd     5) 5th
+80.  (D). Which of the following statement is TRUE as per the given arrangement?
+ 1) Y lives immediate above U
+2) Only two people live below the one works in U
+3) As many people lives above Z as below the one works in TCS
+I, 4) Only two floors are there between Y's floor and one works in TCS
+'94. (D). Four of the following five are alike in a certain way based on their
+positions
+, as per the given arrangement and thus form a group. Which one of the
+following does not belongs to that group?
+1) Y - HP     2) S - Nestle     3) T - Wipro     4) X-Samsung     5) Z - Wipro
+81.  (D). Which of the following combination is CORRECT as per the given
+ arrangement?
+1) Z - HP - 6th floor     2) U - Samsung - 3rd floor
+3) X - TCS - 1st floor
+Direction (96-98): Study the given information carefully to answer the given
+question: Six people - A, B, C, R, T and U are standing in a straight line facing north.
+Each of them is holding a bottle. Ram pours a different quantity of-water into the
+
+--- PAGE 40 ---
+Sreedhar's CCE
+REASONING-I
+40
+bottles of the six people in a particular sequence. In each bottle, Ram pours water
+only once. The total quantity of water poured by Ram in all the Ram first pours water
+in the bottle of the person standing at an extreme end of the line with 200ml. He then
+pours water in C's bottle. He then pours water in T's bottle followed by the bottle in
+which he pours 550 ml of water. He then pours water in A's bottle. A does not stand at
+an extreme end of the line. Only one person is standing between C and the one in
+whose bottle Ram pours 200ml water. The person whose bottle in which Ram pours
+550 ml of water is standing third to the nght of T. The person in whose bottle water
+was poured at last was poured with 900 ml. The one in whose bottle Ram pours 450ml
+of water stands third to the left of the one in whose bottle he pours 900ml. Ram
+poured water in B's bottle immediately after the one in whose bottle he poured 600ml
+of water. A's bottle was poured with less 96 water than C's bottle. R's bottle was
+poured with more water than IJ's hattle.
+ 85.  (A). Who stands fourth from the left end of the line ?
+ 1) A
+4\ The one whose bottle Ram filled with 550 ml of water 3) R
+97 4) The one whose bottle Ram filled with 450m! of water 3) T
+""- (A). Whose bottle did Ram fill immediately after U's bottle ?
+1) R     2) The one whose bottle he filled with 900ml of water
+"Ay. In whose bottle did Ram pour the second least quantity of water >?
+7 I) A 2) B 3) R 4) 5) T
+Direction (96-98): Study the given information carefully to answer the os question: :
+Wen Six people - J. K, L, M, N and O are Standing in a straight line facing Nor. Each of
+them is holding a bottle. John pours a different quantity o¢ wate into the bottles of the
+six people in a Particular sequence. In each botti," John pours water only once. The
+total quantity of water poured by John in at: John first pours water in the bottle of the
+Person standing at an €Xtrep, end of the line with 200ml. He then pours water in L's
+bottle. He then Pour, water in N's bottle followed by the bottle in which he pours 550
+ml of Wate; He then Pours water in J's bottle. J does not stand at an extreme end Of
+the line, Only one Person is standing between L and the one in whose bott, John pours
+200m! water. The person whose bottle in which John Pours 55, ml of water is
+Standing third to the right of N. The person in whose bott), water was poured at last
+was poured with 900 ml. The one in whose bottl. John pours 450m! of water stands
+third to the left of the one in whose dott), he pours 900ml. John poured water in K's
+bottle immediately after the on in whose bottle he poured 600mlI of water. J's bottle
+was poured With leg
+ 96.  (B). Who Stands fourth from the right end of the line? |
+ 1) 0     2) The one whose bottle John filled with 450 ml of water 8
+97.  (B). Whose bottle did John fill immediately after O's bottle?
+ 1) M     2) The one whose bottle he filled with 900ml of water
+3) The one whose bottle he filled with 600 ml of water
+98.  (B). in whose bottle did John pour the second least amount of water? :
+ 1) J     2) K     3) O     4) M     5) L
+Direction (96-98): Study the given information Carefully to answer the given
+uestion: Six people - A, B, C, D, E and F are Standing in a Straight line facing north. :
+Each of them is holding a basket. Nag kept different fruits into the basket of the six
+people in a Specific sequence. In each basket, Nag kept fruits only: once. The total
+weight of the fruits placed in all the baskets together is 5: kilograms. : Nag first kept
+
+--- PAGE 41 ---
+Sreedhar's CCE
+REASONING-I
+41
+500g of fruits into the basket of the Person standing at an' extreme end. The second
+basket to receive fruits is C's basket. The basket df D is filled third, followed by the
+basket that holds 1.4kg of fruits. A's basket is filled next, but A stand at an extreme
+end. Only one Person stands betweet! C and the person holding 500g of fruits. The
+last basket is filled with 450g of fruits. The person whose basket in which Nag kept
+750g of fruits is third 'a the right of the Person whose basket in which Nag kept 900g
+of fruits. BY basket has less weight than E's basket, F's basket holds more weight that
+D's basket. B stands second to the left of the Person whose basket in which Nag kept
+1kg of fruits. D Stands adjacent to EF.
+ 86.  (C). Who stands third from the left end of the line?
+ 1) The one whose basket Nag kept lkg of fruits
+2) The one whose basket Nag kept 1.4kg of fruits
+3) The one whose basket Nag kept 500g of fruits
+4) The one whose basket Nag kept 450g of fruits
+87.  (C). Whose basket did Nag fill immediately after F's basket? ¢ fruit!
+ 1) The one whose basket Nag kept 900g 0
+2) The one whose basket Nag kept 900g of fruits
+3) B E
+88.  (C). tr whose bottle dia Nag kept the Second least quantity of fruits?
+ 1) B     2) F     3) A     4) C JE
+a LLL -- .
+Direction : Picetions (96-98): Study the given information carefully to answer the
+given Six people - P, Q, R, S, T and ing in a straight line facing north. Each of them is
+holding a bottle. 'Tom rea different 'Quantity of milk into the bottles of the six people
+in a particular sequence. In eac bottle, Tom po ttle milk only once. The total quantity
+of milk poured by Tom in all the Tom first pours milk in the bottle of the person
+standing at third from the left end of the line with 250ml. He then pours milk in U's
+bottle. He then pours milk in T's bottle followed by the bottle in which he pours 750
+ml of milk. He then pours milk in P's bottle. Only one person is standing between S
+and the one in whose bottle Tom pours 400ml milk. The person whose bottle in which
+Tom pours 600 ml of milk is standing third to the right of T. The person in whose
+bottle milk was poured at last was poured with 1.2liter. The one in whose bottle Tom
+pours 400ml of milk stands third to the left of the one in whose bottle he pours 750ml.
+Tom poured milk in Q's bottle immediately after the one in whose bottle he poured
+800ml of milk. P's bottle
+ 82.  (D). Wo stands immediate left of the one whose bottle Tom pours 1.2liter of mi
+ 1) Q _2) The one whose bottle Tom filled with 250 ml of milk     2) 5
+83.  (D). Whose bottle did Tom fill immediately after. Q's bottle?
+ 1) $     2) The one whage, hottle he filled with 40Oml1 of milk
+84.  (D). In whose bottle did Tom pour the second highest amount of milk?
+ 1) Q     2) S- _3)R     3) U     4) T
+Direction (99-102): Study the given information carefully to answer the given
+question: There are three rows - I, II and III in such a way that Row I is exactly to the
+north of row II and row II is exactly to the north of row III. The number of people
+sitting in row I, II and III are 4, 8 and 4 respectively. All the people in row I are facing
+South and all the people in row III are facing North. In row II, Eight people are seated
+out of which first four people from the West of the row are facing Nofth and last four
+people from the west of the row are facing South. Thus in the given arrangement each
+
+--- PAGE 42 ---
+Sreedhar's CCE
+REASONING-I
+42
+person seated in a row faces another person of other row. People seated in row I and
+the first four people from the West of row II are facing each other. Last four people
+from the West of row II and people seated in row III are facing each other. E faces
+North and sits first from the left end of a row. R sits to the immediate left of the one
+facing E. Only one person sits between T and the one facing R. _ Only two people sit
+between D and the one facing T. P faces North and no one sits to the left of P. O sits
+second to the left of the one facing P. A sits to the immediate right of the one who
+faces O. Only two people sit between A and J. G faces S but is not an immediate
+neighbour of P. B sits to the immediate left of C. Only one person sit between H and
+the one facing S. F and L are not sitting in the same row. L is Facing South and is not
+an immediate neighbour of G.
+ 86.  (A). Who amongst the following faces the person who sits to the immediate right of
+ the one facing F ? . 166 1) C 2G . 3)E ; as) 5) S
+87.  (A). Who amongst the following persons faces a YR DT 40 5) P
+ 88.  (A). Only one person sits between ____ (A)S and A (B)DandJ = (C)F andT (D) E and
+ B All (A). (B). (C) and (D) 2) Only Ky} 3} Only (A) and (B)
+1) Only     2) and (C)     3) Only (A) and (D)
+89.  (A). Whieh amoanort the following pairs sit at the extreme ends of the same rnw ?
+ Direction (99-102): Study the given information carefully to answer the given
+question: . There are three rows - I, I] and III in such a way that Row I is exactly to th,
+north of row II and row II is exactly to the north of row III. The number of people
+sitting in row I, II and III are 4, 8 and 4 respectively. All the people in row | are facing
+South and all the people in row III are facing North. _ In row Il, Eight people are
+seated out of which first four people from the West of the row are facing North and
+last four people from the west of the row are facing South. Thus in the given
+arrangement each person seated in a row faces another person of other row. People
+seated in row I and the first four people from the West of row II are facing each other.
+Last four people from the West of row jj and people seated in row III are facing each
+other. _ V faces North and sits first from the left end of a row. I sits to the immediate
+left of the one facing V. Only one person sits between G and the one facing |, Only two
+people sit between W and the one facing G. K faces North and no one sits to the left of
+K. L sits second to the left of the one facing K. Z sits to the immediate ght of the one
+who faces L. Only two people sit between 2 and Q. T faces H but not an immediate
+neighbour of K. Y sits to the immediate left of X. Only one person sit between N and
+the one facing H. A is sitting in row-II. U and O are not sitting in the same row. O is
+facing South and is not an immediate neighbour of T.
+ 99.  (B). Who amongst the following faces the person who sits to the immediate right of
+ one facing L?
+1) X     2) T     3) V     4) H     5) N
+100.  (B). Who amongst the following faces A?
+ 1) G     2) U     3) L     4) K     5) Q
+101.  (B). Only two persons sit between
+ 1) All (A),     2) , (C) and (D)     3) Only (C)     4) Only (A) and     5)
+102.  (B). Which amongst the following pairs doesn't sit at extreme ends of the row?
+ 1) U.O 21 K.G     2) T. I 41. N. V     3) G. O
+Direction (99-102): Study the given information carefully to answer the given
+question: There are three rows - |, II and III in such a way that Row I is exactly to the
+
+--- PAGE 43 ---
+Sreedhar's CCE
+REASONING-I
+43
+north of row II and row II is exactly to the north of row III. The number of people
+sitting in row I, II and III are 4, 8 and 4 respectively. All the people in row I are facing
+South and all the people in row III are facing North. In row II, Eight people are seated
+out of which first four people from the West of the row are facing North and last four
+people from the west of the row are facing South. Thus in the given arrangement each
+person seated in a row faces another person of other row. People seated in row | and
+the first four people from the West of row II are facing each other. Last four people
+from the West of row Il ; and people seated in row III are facing each other. K faces
+north and sits extreme right end of the line. As many people sit left of K as right of E.
+Both E and K do not sit in same row. N sits immediate right of one facing E. Only two
+people sit between N and M. M doesn't face K. J sits in row-II neither sits immediate
+to M nor N. Only two people sit between J and P. Only one person sits between F and
+one facing J. B sits second to the right of L. Neither B nor L sits immediate to J and M.
+A faces O: but not a immediate neighbour of F. Only one person sits between |] and D
+both sit nig of G. Only one person sits right of H. C doesn't face south.
+ 1) D     2) 1 _3)P     3) M     4) Either D or!
+89.  (C). What is the position of H with respect to E?
+ 1) Immediate right     2) Second to the right fe
+90.  (C). How many people sit between one facing C and one facin B?
+ 1) One 2 Two     2) Three     3) Four 6     4) More than four
+91.  (C). Which of the following statement/s is/are not true as per the given
+ arrangement?
+1) Only two people sit between N and M
+Direction ( 103-106): Study the given information carefully to answer the given
+questions: Twenty-one people work in the same bank (Regional Branch) but at six
+different positions viz. Clerk (CL), Assistant Manager (AM), Manager (MG), Deputy
+General Manager (DGM), General Manager (GM) and Managing Director (MD). The
+positions have been given in increasing order of seniority with Clerk (CL) being the
+junior most position while the Managing Director (MD) being the senior most
+position. The number of people working on each position is divided in such a way that
+the senior most position has only one person working on that position, the position
+below that has two people working on it and so on till the junior most position has the
+six people working on it. Thus, the number of people working on each position is one
+less than the number of people working on the position immediately junior to it Note:
+when it is said that 'X' works with 'Y' then it means that both '' and 'Y' work on the
+same position. L is senior to F, who works with P. M works with C and Q. Q is junior to
+P. There are as many positions in the hierarchy which are senior than L as junior to P.
+D is senior to H. G works with E and K. S is just senior to C. H does not work with L. U
+is just senior to L. J works with N. J is junior to U and senior to M. D is senior to U. H
+is not junior to N. B and S don't work as AM. A is senior to T, who is senior to R. I is
+senior to O. Everyone who works at positions are transferred to different departments
+based on particular conditions. The conditions are followed in the order given. I. The
+people whose alphanumeric value is even and are senior to MG are transferred to
+Accounts department. Il. The people who work as both AM and Clerk, and whose
+name appears after M according to the alphabetical order are transferred to
+Marketing department. : Ill. Amongst the remaining people whose names appears
+before M according to the alphabetical order are transferred to Computer
+department.
+
+--- PAGE 44 ---
+Sreedhar's CCE
+REASONING-I
+44
+90.  (A). works with T.
+ 1) F     2) R     3) L     4) Q     5) Both 2 and 4
+91.  (A). B works as ___
+ 1) MG     2) MD     3) GM     4) DGM     5) CL
+92.  (A). ___ is not transferred to any department.
+ 1) Q     2) P     3) R     4) B     5) N
+93.  (A). Who amongst the following group of people transferred to same department?
+ 1) JLG     2) URO     3) FCG     4) DHB 95) SRN
+Direction (103-106): Study the given information carefully to answer 4_ given
+questions: ° Twenty-one people work in the same company but at six different
+POSition positions have been given in increasing order of seniority with Data
+Scientigt (DS) being the junior most position while the IT Manager (ITM) being tp,
+senior most position. The number of people working on each position is divided in
+such a way tha, the senior most position has only one person working on that position,
+the position below that has two people working on it and so on till the junio; most
+position has the six people working on it. Thus, the number of people working on each
+position is one less than the number of people working op the position immediately
+junior to it Note: when it is said that 'X' works with 'Y' then it means that both X' and y
+work on the same position. G is senior to I, who works with N. J works with F and P. P
+is junior to N. There are as many positions in the hierarchy which are senior than G as
+junior to N. L is senior to E. H works with A and K. Q is just senior to F. E does not
+work with G. R is just senior to G. B works with D. B is junior to R and senior to J. L is
+senior to R. E is not junior to D. U and Q don't work ag SA. C is senior to T, who is
+senior to S. O is senior to M. Everyone who works at positions are transferred to
+different departments based on particular conditions. The conditions are followed in
+the order given. I. The people whose alphanumeric value is odd and are senior to WD
+are transferred to Finance department. II. The people who work as both SA and DS,
+and whose name appears after M according to the alphabetical order are transferred
+to Designing department. Ill. Amongst the remaining people whose names appears
+before M according to the alphabetical order are transferred to HR department.
+ 103.  (B). works with O.
+ 1) H     2) P     3) K     4) N     5) Both 2 and3
+104.  (B). U works as_ tn.
+ 1) DS     2) SA     3) ITM     4) SE     5) S.Adm. 3
+105.  (B). is not transferred to any department.
+ 1) U     2) Q     3) A ;     4) B     5) K
+106.  (B). Who amongst the following group of people transferred to same department?
+ ,
+1) PSA     2) UTG     3) CDP     4) LBH     5) SPB
+Direction (103-106): Study the given information carefully to answer the given
+questions: Twenty-one people work in the same bank (Regional Branch) but at six
+different positions viz. Sub Staff (SS), Probationary Officer(PO), Assistant Manager
+(AM), Manager (MG), General Manager (GM), and Managing Director - (MD). The
+positions have been given in increasing order of seniority with Sub Staff (SS) being
+the junior most position while the Managing Director (MD) being the senior most
+position. The number of people working on each position is divided in such a way that
+the senior most position has only one person working on that position, the position
+
+--- PAGE 45 ---
+Sreedhar's CCE
+REASONING-I
+45
+below that has two people working on it and so on till the junior most position has the
+six people working on it. Thus, the number of people - working on each position is one
+less than the number of people working on the position immediately junior to it 4
+Note: when it is said that 'X' works with 'Y' then it means that both 'X' and Y work on
+the same position. - M is junior to K and works with G. C works with N and Q. L works
+with R and is junior to N. There are as many positions in the hierarchy which are
+senior than N as junior to B. A is just senior to I and is junior to Manager. I doesnt
+work with R. D works with B. E works with J but not with R. F works with H and O. J is
+junior to D. G is senior to I. K is not working as MD. S$ 1s senior to K. I is not working
+with F. P is senior to U. U doesn't work as SS. T is junior to Q. Everyone who works at
+positions are transferred to different departments based on particular conditions. The
+conditions are followed in the order given. I. The people whose alphanumeric value is
+even and are senior to PO are transferred to Computer department. Il. The people
+who work as both PO and SS, and whose name appears after M according to the
+alphabetical order are transferred to Accounts department. Ill. Amongst the
+remaining people whose names appears before M according to the alphabetical order
+are transferred to Marketing department.
+ 92.  (C). __-__._ works with U. 7
+ 1) E     2) M     3) I     4) Q     5) Both 3 and 4
+93.  (C). S works as_ ,
+ 1) GM     2) MG     3) MD     4) PO     5) AM
+94.  (C). ____ is not transferred to any department.
+ 1) A     2) C     3) H     4) Ss     5) K
+95.  (C). Who amongst the following group of people transferred to same department?
+ 1) CIU-     2) EJS     3) FRN     4) PGE     5) FHK
+Direction (107-110): Study the following information carefully and answer the
+questions below: Eight people viz. A, B, C, D, P, Q, R, and S were born on eight
+different months viz. January, February, March, April, June, September, November,
+and December. Each one like different sports viz. Cricket, Foot ball, Volley ball,
+Basket ball, Rugby, Tennis, Snooker, and Golf. All the above information is not
+necessarily in the same order. The eight people were born on two different years 1980
+and 1983. Equal number of people was not born in the respective years. Note: X was
+born with the one who likes 'y' (sports) then it means both were born in same year but
+X doesn't like 'y' (sports). People having an even alphanumeric value were born in the
+month having odd number of days (e.g.: X (even alphanumeric value) was born in the
+month having odd number of days). People having an odd alphanumeric value were
+born in the month having even number of.days (e.g.: Y (odd alphanumeric value) was
+born in the month having even number of days). D is the eldest person in the
+respective year he was born and he is not born in odd numbered year. Only one
+person was born between D and one who likes Snooker and both were born in the
+same year. The person who likes snooker is the youngest person in the respective
+year he was born. B was born with the one who was born in the month of January. B
+and S don't like snooker. S is the youngest person in the respective year he was born.
+Person who likes Rugby and Golf were not born in same year. Only four people were
+born between one who was born on February and one who likes Tennis. Person born
+in the month of April likes Volley ball. The person likes Basket ball was born
+immediately after the one who likes Foot ball.R is elder than P. A was not born with
+the people who likes Foot ball and basket ball. C is younger than Q. People like Rugby
+
+--- PAGE 46 ---
+Sreedhar's CCE
+REASONING-I
+46
+and Cricket are the eldest persons in 10 their respective years were born.
+ 94.  (A). Who amongst the following people like Golf?
+ 1) P 8     2) Who was born in February
+'Y8. (A). How many people were born between R and one who likes Tennis?
+1) One     2) two     3) three     4) four     5) five
+95.  (A). Which of the following statement/s is/are not true with respect to the Riven
+ arrangement?
+1) Only three people were born between D and one who likes Golf
+2) The number of people were born in 1980 is less than the number peop),
+96.  (A). Who amongst the following people are the youngest in the respective years D.S
+ 2) P, S 3) R, S 4) S,C 5) AS
+Direction (107-110): Study the following information carefully and answer the
+questions below: Eight people viz. J, K, L, M, V, W, X, and Y were born on eight
+different months viz. January, February, March, April, June, September, November,
+and December. Each one like different cities viz. Paris, Cannes, New York Mexico,
+Rome, Chicago, London, and Berlin. All the above information is not necessanly in the
+same order. The eight people were born on two different years 1984 and 1987. Equal
+number of people was not born in the respective years. Note: A was born with the one
+who likes 'b' (city) then it means both were born in same year but A doesn't like 'b'
+(city). People having an even alphanumeric value were born in the month having odd
+number of days (e.g.: B (even alphanumeric value) was born in the month having odd
+number of days). People having an odd alphanumeric value were born in the month
+having even number of days (e.g.: A (odd alphanumeric value) was born in the month
+having even number of days). L is the eldest person in the respective year he was
+born and he is not bom in odd numbered year. Only one person was born between L
+and one who likes Mexico and both were born in the same year. The person who likes
+Mexico is the youngest person in the respective year he was born. J was born with the
+one who was born in the month of January. J and Y don't like Mexico. Y is the youngest
+person in the respective year he was born. Person . who likes Chicago and Cannes
+were not born in same year. Only four people were born between one who was born
+on February and one who likes New York. Person born in the month of April likes
+London. The person likes Paris was born immediately after the one who likes Rome. X
+is elder than V. K was not born with the people who likes Rome and Paris. M is
+younger than W. People like Chicago and Berlin are the eldest persons in their
+respective
+ 107.  (B). Who amongst the following people like London?
+ 1) X     2) Who was born in March '
+108.  (B). How many people were born between K and one who likes Rome?
+ 1) Four     2) Two     3) One     4) Three     5) Five a,
+109.  (B). Which of the following statement/s is/are not true with respect to the give? »
+ arrangement? |
+1) Only two people were born between Y and one who likes Cannes
+2) The number of people were born in 1984 is less than the number people
+born in 1987
+3) The youngest person likes Berlin among them
+4) As many people were born before X as born after the one who likes New
+York - ure
+
+--- PAGE 47 ---
+Sreedhar's CCE
+REASONING-I
+47
+110.  (B). Who amongst the following people are the second youngest in the resPe""
+ years?
+1) X, Y     2) L,B     3) V, M     4) M, K     5) KY
+Direction (107-110): Study the following information carefully and answer the
+questions below: Eight people viz. E, F, G, H, L, M, N, O and S were born on eight
+different months viz. January, February, April, May, June, July, September, and
+November. Each one like different colours viz. Pink, Purple, Yellow, Blue, Green,
+Brown, Maroon, and Violet. All the above information is not necessarily in the same
+order. The eight people were born on two different years 1992 and 1995. Equal
+number of people was not born in the respective years. Note: X was born with the one
+who likes 'y' (colour) then it means both were born in same year but X doesn't like 'y'
+(colour). People having an even alphanumeric value were born in the month having
+odd number of days (e.g.: X (even alphanumeric value) was born in the month having
+odd number of days). People having an odd alphanumeric value were born in the
+month having even number of days (e.g.: Y (odd alphanumeric value) was born in the
+month having even number of days). N is the eldest person in the respective year he
+was born and he is not born in odd numbered year. Only one person was born
+between N and one who likes Purple and both were born in the same year. The person
+who likes Purple is the youngest person in the respective year he was born. G was just
+younger than one who was born in January. Only four people were born between one
+who likes Maroon and one who was born in February. M is the youngest person in the
+respective year he was born. Only one person was born between M and one who was
+born in April. As many people are younger than M as elder than H. Only three people
+were born between H and one who likes Violet. The person likes Green was born
+immediately after the person likes Blue. L and the one who likes Green were not born
+in the same year. E is elder than O and he doesn't like Blue. The one who born in
+September likes Pink. Only one person was born between one who born in
+ 96.  (C). Who amongst the following people like Yellow?
+ 1) E     2) Who was born in November
+3) Who was born in February
+97.  (C). How many people were born between E and one who likes Brown?
+ 1) Three     2) Two     3) Five     4) Four     5) One
+98.  (C). Which of the following statement/s is/are true with respect to the given
+ arrangement?
+1) Only three people were born between L and one who likes Green
+2) The number of people were born in 1995 is less than the number people
+99.  (C). Who amongst the following people are the youngest in the respective years?
+ 1) E, M     2) L, O     3) F, E     4) H, G     5) M, O
+Direction s: (111-115): Study 'the following information carefully and answer the
+questions given below. A Certain number of persons are sitting in a row facing North
+direction. All are playing Dice. Each person has rolled the dice twice. Only some of the
+Pperson's information is given out. Three seats placed between two persons said to be
+may or may not three persons sitting between them (e.g. If three seats between A and
+B said to be may or may not three persons sitting between them). If a person rolled
+the Dice and got one even and one odd number then add the numbers and take right if
+it not possible then take left from his position according to the number, if a person
+already exists in that place then interchange their places (e.g. if X got (4, 1) then he
+takes Sth to the right from his position ifit is not possible then take 5th to the left from
+
+--- PAGE 48 ---
+Sreedhar's CCE
+REASONING-I
+48
+his position, if ing Y exists on Sth to the right/left then interchange the position of Y If
+the person got both even/odd numbers then interchange his position With the person,
+who is sitting same position from another end, Even no one ig oy, the other end
+change his position. (e.g. if X is sitting at extreme right eng and got either (2,4) or
+(1,5) then he interchange his place with the pergoy, who is sitting at extreme left end,
+if no person on the extreme left-eng although X change his position to extreme
+left-end). G is sitting fourth to the left of C, who is an immediate neighbor of H. At
+least two seats are placed between persons according to the alphabetical order. The
+number of Persons sitting between B and C is one less than the persons sitting to the
+nght of B. F is sitting exactly between C and B. The number of seats between H and G
+as between H and F. D is sitting either immediate right of A oy Second to the right of
+A and is sitting one of the second positions from the ends. The number of persons
+sitting to the right of B is half of the seats are placed right of him, and they are
+neither sitting immediate to each other "nor immediate to B. I is sitting right of E and
+both are sitting right of F. The number of seats placed between B and E is one less
+than between D and G. Not more than twenty-five seats are arranged in the line. They
+rolled the Dice according to the alphabetical order. They rolled the dice and get (4, 6),
+(3, 2), (1, 5), (3, 5), (6, 1), (4, 2), (2, 5), (6, 2), (5, 4). (Note: in final arrangement may
+or may not two seats are placed between persons according to alphabetical order). ;
+ 97.  (A). How many seats are more than between G and H in final arrangement
+ 1) One     2) Two     3) Three     4) Four     5) More than four
+98.  (A). What is the position of person, who is sitting immediate right of A in initial
+ arrangement with respect to the persons who is sitting second to the left of E in
+initial arrangement, in final arrangement?
+1) Immediate right     2) Immediate left .
+3) Second to the right ; ,
+99.  (A). After completion of final arrangement how many persons not change their
+ places?
+1) One     2) Two     3) Three     4) Four     5) No one '
+100.  (A). Four of the following five are alike in a certain way hence form a group which
+ one doesn't follow that group according to the final arrangement?
+1) GA     2) HC $3)EG -     3) IF     4) BI
+101.  (A). How many seats are in the lane and how many of them sitting to the left of G
+ (in final arrangement )? ' .
+1) 17,5     2) 15, 6     3) 16, 7     4) 17, 6     5) 15,5
+Direction s: (111-115) Study the following information carefully and answer the
+questions given below. ae A Certain number of persons are sitting in a row facing
+North direction. All are playing Dice. Each person has rolled the dice twice. Only
+some of the person's information is given out. Three seats placed between two
+persons said to be may or may not three persons sitting between them (e.g. If three _
+seats between A and B said to be may or may not three persons sitting - between
+them). If a person rolled the Dice and got one even and one odd number then add the
+numbers and take right if it not possible then take left from his position according to
+the number, if a person already exists in that place then interchange their places (e.g.
+if X got (2, 3) then he takes 5th to the right from his position if it is not possible then
+take 5th to the left from his position: if aren Y exists on 5th to the right/left then
+interchange the position of Y wi If the person got both even/odd numbers then
+interchange his position with the person, who is sitting same position from another
+
+--- PAGE 49 ---
+Sreedhar's CCE
+REASONING-I
+49
+end. Even no one is on the other end change his position. (e.g. if X is sitting at
+extreme right end and got either (4,6) or (3,1) then he interchange his place with the
+person who is sitting at extreme left end, if no person on the extreme eft-end although
+X change his position to extreme left-end). Q is sitting fourth to the left of M, who is
+an immediate neighbor of R. At least two seats are placed between persons according
+to the alphabetical order. The number of persons sitting between L and M is one less
+than the persons sitting to the right of L. P is sitting exactly between M and L. The
+number of seats between R and Q as between R and P. N is sitting either immediate
+right of K or second to the right of K and is sitting one of the second positions from
+the ends. The number of persons sitting to the right of L is half of the seats are placed
+right of him, and they are neither sitting immediate to each other nor immediate to L.
+S is sitting right of O and both are sitting right of P. The number of seats placed
+between L and O is one less than between N and Q. Not more than twenty-five seats
+are arranged in the line. . They rolled the Dice according to the alphabetical order.
+They rolled the dice and get (2,4), (4,1), (3,5), (1,1), (4,3), (6,4), (1,6), (4,2), (3,6).
+(Note: in final arrangement may or may not two seats are placed between persons
+accordine_to alnhahetical order). ,
+ 111.  (B). How many seats are more than between R and N in final arrangement
+ 1) Five     2) Six     3) Seven     4) Eight     5) Four
+112.  (B). What is the position of person, who is sitting third to the right of N in initial
+ arrangement with respect to the persons who is sitting second to the left of ' L in
+initial arrangement, in final arrangement?
+1) Sixth to the right     2) Immediate left
+3) Fifth to the right
+4) Fourth to the left     5) Ninth to the right
+113.  (B). After completion of final arrangement how many persons not change their
+ places? | '
+1) Two     2) Four     3) Three     4) One     5) No one
+114.  (B). Four of the following five are alike in a certain way hence form a group which
+ one doesn't follow that group according to the final arrangement?
+1) RO     2) LS     3) MQ     4) PS     5) NQ
+115.  (B). How many seats are in the lane and how many of them sitting to the left of N
+ (in final arrangement )?
+1) 17,5 .     2) 17,7     3) 19,5     4) 17, 6     5) 15, 5
+Direction s: (111-115) Study the following information carefully and answer the
+questions given below. A Certain number of persons are sitting in a row facing North
+direction. All are playing Dice. Each person has rolled the dice twice. Only some of the
+person's information is given out. Three seats placed between two persons said to be
+may or may not three persons sitting between them (e.g. If three seats between A and
+B said to be may or may not three persons sitting between them). If a person rolled
+the Dice and got both even/odd then add the numbers and take right if it not possible
+then take left from his position according to the number, if a person already exists in
+that place then interchange their places (e.g. if X got (2, 4) or (1,5) then he takes 6th
+to the right from his Position if it is not possible then take 6th to the left from his
+position, if already Y exists on 6th to the right/left then interchange the position of Y
+with X). If the person got one even and one odd number then interchange his Position
+with the person, who is sitting same position from another end, Even no One is on the
+other end change his position. (e.g. if X is sitting at extreme right end and got either
+
+--- PAGE 50 ---
+Sreedhar's CCE
+REASONING-I
+50
+(4,1) then he interchange his place wit the person who is sitting at extreme left end, if
+no person on the extreme left-end although X change his position to extreme left-end).
+O sits fifth to the right of J. 9 and Q are immediate neighbors..At least two seats are
+placed betweep persons according to the alphabetical order. As many seats between J
+ang Q as between P and Q. The number of persons sitting between O and P jg one
+more than the number of persons sitting to the right of L. L sits exactly between Q
+and P. N sits between J and L but not immediate to both of them, M sits second from
+the one of the ends. K sits immediate right of N. The number of seats between L and P
+is one more than the number of seats between R and M. R sits exactly between M and
+J. The position of R from one end is same as the position of L from another end. They
+rolled the Dice according to the alphabetical order. They rolled the dice and get (2, 2),
+(5, 3), (2, 1), (5, 6), (1, 5), (6, 2), (2, 6), (4, 1), (3, 1). (Note: in final arrangement may
+or may not two seats are placed between
+ 100.  (C). How many seats are more than between R and M in final arrangement
+ 1) Four     2) Three     3) One     4) Two     5) More than four
+101.  (C). What is the position of person, who is sitting second to the right of K in initial
+ arrangement with respect to the persons who is sitting second to the left of J in
+initial arrangement, in final arrangement?
+1) Sixth to the nght     2) Immediate left
+3) Seventh to the right ee
+102.  (C). After completion of final arrangement how many persons not change their.
+ places?
+1) One     2) Two     3) Three     4) Four     5) No one
+103.  (C). Four of the following five are alike in a certain way hence form a group which
+ one doesn't follow that group according to the final arrangement?
+1) LP     2) PN     3) OQ     4) KO     5) NJ
+104.  (C). How many seats are in the lane and how many of them sitting to the left of R
+ (in final arrangement )?
+1) 19.5     2) 15, 7     3) 18,5     4) 16, 6     5) 15,5
+Direction (116-120): Study the following information carefully and answer the
+questions given below. Nine boxes - J, K, L, M, N, O, P, Q and R are kept one above
+another in a stack and each box contains a different number of coins viz., 21, 25, 27,
+33, 37, 42, 49, 55 and 64, but not necessarily in the same order. Only three boxes are
+kept below the box which has a perfect cube number of coins. The top box contains
+twice number of coins as the number of coins in Box M. The number of coins
+difference between Box M and Box J is 6 coins. Four boxes are kept between Box J and
+Box O. At least three boxes are kept below Box J. The box which has multiple of 5
+coins is kept just below the box O. Two boxes are kept between Box J and Box M,
+which is not at either top °F bottom. The number of boxes kept below M is one less
+than the number of boxes kept above the box R. The number of coins difference
+between Box 0 and Box R is 9. Box L is kept immediately above the box which
+contains prime number of coins. Box L and Box J are not immediate boxes. Box P
+contains multiple of 7 coins but not kept above the box J. Two boxes are kept between
+Box P and Box N. Box K contains more coins than Box O.
+ 102.  (A). How many boxes are kept above box K?
+ 1) Two     2) One _-3) Noone     3) Three     4) More than Thre¢
+103.  (A). Which box contains maximum number of coins?
+ 1) BoxL -     2) Box O     3) Box R     4) Box N     5) Box K
+
+--- PAGE 51 ---
+Sreedhar's CCE
+REASONING-I
+51
+104.  (A). Box © contains how many coins? : | Ee
+ 1) 25     2) 42     3) 37     4) 33     5) 27
+<n (A). What 18 ule total Number of coins of Box K and Box P?
+19 "786 2) 79° )58 4) 92 Ot citiane
+ag, (A). Four of the following five are alike in a certain way based on their
+positions
+1 20: as per the given arrangement and thus form a group. Which one of the
+following does not belong to that group?
+1) Box N - 33     2) Box L- 64     3) BoxK-25     4) BoxM-55_     5) BoxQ- 21
+Direction (116-120) : Study the following information carefully and answer the
+questions given below. Nine boxes - P, Q, R, S, T, U, V, W, and X are kept one above
+another in a stack and each box contains a different number of coins viz. 18, 29, 33,
+35, 46, 53, 55, 66, and 68, but not necessarily in the same order. Only three boxes are
+kept above the box which contains prime number of coins. Box U is kept immediately
+above the box which contains the highest number of coins. Only four boxes are kept
+between box P and box U. Box P is kept above box U. Box X contains twice number of
+coins than the number of coins in box S and both boxes are immediate boxes. Box R
+kept below the box which contains 11 coins more than V. Box X and box U are not
+immediate boxes. The number of coins difference between box P and box S is 4. The
+topmost box contains multiple of 5 coins. Box Q kept immediately above the box which
+contains multivle of 7 coins. Onlv one box kept between box X and
+ 116.  (B). How many boxes are above box R?
+ 1) Three     2) One     3) Four _     4) Two     5) More than Four
+117.  (B). Which box contains lowest number of coins?
+ 1) Box S     2) Box T     3) Box U     4) Box R     5) Box V
+118.  (B). Box T contains how many coins? , .
+ 1) 29 .     2) 55     3) 20     4) 35     5) 53
+119.  (B). What is the total number of coins of Box V and Box R? ,
+ 1) 89 -     2) 78     3) 98     4) 88     5) 84
+120.  (B). Four of the following five are alike in a certain way based on their positions as
+ per the given arrangement and thus form a group. Which one of the following
+does not belong to that group?
+1) Box U - 35     2) Box S- 53     3) BoxT-29     4) BoxR-33     5) BoxW-55
+Direction (116-120): Study the following information carefully and answer the
+questions given below. Nine boxes - A, B, C, D, E, F, G, H and I are kept one above
+another in a stack and each box contains a different number of toffees viz. 22, 24, 28,
+32, 48, 49, 55, 63 and 65, but not necessarily in the same order. Only five boxes are
+kept between box H and box which contains multiple of 7 toffees. Only one box kept
+between box H and box G. Box H is kept neither at top nor at bottommost places. Box
+G is kept below box H. The number of boxes above box G is one more than the number
+of boxes below the box which contains perfect square number of toffees. Neither box
+A nor box D is kept immediate to box G. Only two boxes kept between box A and box
+D. The number of toffees in box D is twice the number of toffees in box C, and both
+are not immediate boxes. More than three boxes are kept above the box C. The
+number of toffees difference between the box D and box E is 20 toffees. Only three
+boxes kept between box E and box F. At least three boxes are between box B and box
+I. Box B is immediately above the box which contains multiple of 5 toffees. The
+number of toffees difference between box H and box I is 8 toffees. Box B contains
+
+--- PAGE 52 ---
+Sreedhar's CCE
+REASONING-I
+52
+more toffees than box H. The sum of the '16. (C). What is the position of box I from
+bottom? HI a 1) Third 2) Fourth 3) Second | 4) Sixth 5) Fifth - (C). Which of the
+following box contain maximum number of toffees? 11g 1) Box D 2) Box B 3) Box I 4)
+Box F 5) Box A - (C). What is the total number of toffees of Box A and Box G? lig iq, 1)
+68 2) 52 3) 58 4) 54 5) 64 - (C). How many boxes are below box B?
+ 1) Three     2) One     3) Two     4) None 5\ More than three
+105.  (C). Four of the following five are alike in a certain way based on their POSition,
+ as per the given arrangement and thus form a group. Which one of tp, following
+does not belong to that group?
+1) Box D - 32     2) Box C-- 63     3) Box H- 65     4) Box E-32 =     5) Box F- 29
+Direction (121-125): Study the given information carefully and answer the given
+question : on four different floors of a four storeyed building where the lowermost
+floor is numbered one, the one above that is numbered two and so on till the topmost
+floor is numbered four. Note : I. On each floor there are two flats. Il. The persons with
+vowels as their names are the only females and they live in the same flat as their
+spouses. No two females live on the same floor, III. Only two people live in each flat
+and four people live on each floor. IV. People whose names are letters which are
+immediately next to each other as per the English alphabetical order are married to
+each other, (for e.g. If 1 is the female then she will be either married to H or J) V.
+People whose names are consonants which are immediately next to each. other as per
+the English alphabetical order do not live on the same floor, (for. e.g. R will not live on
+same floor as either Q or S) V1. People who are not married to anyone live with their
+younger siblingina , flat. The age of only the older sibling will be mentioned. The
+younger sibling, will have a letter as their name which comes before the name of their
+older sibling in the English alphabetical order. (For e.g.: If J is the older sibling then
+the younger sibling will have a letter for name which appears before J in the English
+alphabetical order such as H or C.) A lives on one of the floors above floor numbered
+two. There is only one floor between the floors on which A and O live. O lives on the
+same floor as the 31 year old. There is no floor between the floors on which the 31
+year old and K live. The 31 year old and K do not live on the same floor. There is only
+one floor between the floors on which K and F live. There are only two floors between
+the floors on which F and V live. Both P and M live in the same flat on an even
+numbered floor. The 56 year old lives on the same floor as U. G is 23 years old. The 49
+year old lives on one of the floors above L.
+ 105.  (A). There are as many floors below the floor on which M lives as above the floor -
+ on which lives.
+1) The 49 year old     2) D     3) U
+106.  (A). W lives on_____.
+ 1) The floor immediately above the floor on which D lives
+2\ The same floor as E 3) Floor numbered one
+107.  (A). Based on the given arrangement, which of the following statements is/are not
+ true'? 1. T lives on floor numbered two. .
+1) . V is married to U.
+1) . K is the younger sibling. .
+1 Only IH 2) Only II and II 3) Only
+
+--- PAGE 53 ---
+Sreedhar's CCE
+REASONING-I
+53
+108.  (A). Four of the following five are alike in a certain way as per the give? -
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) D-T     2) U-M ©     3) E-G     4) K-N     5) A-W
+109.  (A). Who asmong the following persons do not live on even numbered floor? .
+ 1) U,K     2) T,P     3) M,W     4) D,V     5) K,E
+Direction (121-128): Study the given information carefully and answer the given
+question : four different floors of a four storeyed building where the lowermost floor is
+numbered one, the one above that is numbered two and so on till the topmost floor is
+numbered four. Note : I. On each floor there are two flats. II. The persons with vowels
+as their names are the only females and they live in the same flat as their spouses. No
+two females live on the same floor. III. Only two people live in each flat and four
+people live on each floor. IV. People whose names are letters which are immediately
+next to each other as per the English alphabetical order are married to each other,
+(for e.g. If O is the female then she will be either married to P or N) V. People whose
+names are consonants which are immediately next to each other as per the English
+alphabetical order do not live on the same floor, (for e.g. R will not live on same floor
+as either Q or S) VI. People who are not married to anyone live with their younger
+sibling in a flat. The age of only the older sibling will be mentioned. The younger
+sibling will have a letter as their name which comes before the name of their older
+sibling in the English alphabetical order. (For e.g.: If K is the older sibling then the
+younger sibling will have a letter for name which appears before K in the English
+alphabetical order such as H or C.) A lives on one of the floors above floor numbered
+two. There is only one floor between the floors on which A and | live. I lives on the
+same floor as the 36 year old. There is no floor between the floors on which the 36
+year old and G live. The 36 year old and G do not live on the same floor. There is only
+one floor between the floors on which G and F live. There are only two floors between
+the floors on which F and M live. Both J and W live in the same flat on an even
+numbered floor. The 28 year old lives on the same floor as U. V is 43 years old. The 52
+year old lives on one of the floors above L. Only one floor is there between V and W.
+ 121.  (B). There are as many floors below the floor on which N lives as above the floor
+ on which lives.
+1) The 52 year old     2) T     3) V
+122.  (B). V lives on .
+ 1) The floor immediately above the floor on which H lives
+2) The same floor as B     3) Floor numbered one
+123.  (B). Based on the given arrangement, which of the following statement/s is/are not
+ true'? I. J lives on floor numbered two. lll. L is the younger sibling. ; 1 Only WL...
+2)Onlyl 3) Only I
+124.  (B). Four of the following five are alike in a certain way as per the given
+ arrangement and so form a group. Which one of the following does not belong to
+the group ? 105 1)A-N 2) U-W 3) D-H 4) G-L 5) V-E - (B). Who among the
+following persons are living in same flat and same floor?
+1) F,T     2) D,H     3) J,W     4) N,L     5) U,B
+Direction (121-128): Study the given information carefully and answer the given
+question : . four different floors of a four storeyed building where the lowermost floor
+i numbered one, the one above that is numbered two and so on till the topmos, floor is
+numbered four. Note : I. On each floor there are two flats. Il. The persons with vowels
+
+--- PAGE 54 ---
+Sreedhar's CCE
+REASONING-I
+54
+as their names are the only males and they live in the same flat as their spouses. No
+two males live on the same floor, lil. Only two people live in each flat and four people
+live on each floor. IV. People whose names are letters which are immediately next to
+€ach . other as per the English alphabetical order are married to each other, (for e.g.
+If E is the male then he will be either married to D or F) V. People whose names are
+consonants which are immediately next to each other as per the English alphabetical
+order do not live on the same floor, (for e.g. R will not live on same floor as either Q or
+S) VI. People who are not married to anyone live with their younger sibling ing flat.
+The age of only the older sibling will be mentioned. The younger sibling - will have a
+letter as their name which comes before the name of their Older sibling in the English
+alphabetical order. (For e.g.: If L is the older Sibling then the younger sibling will
+have a letter for name which appears before | in the English alphabetical order such
+as D or G.) I lives on one of the floors below floor numbered three. There are only two
+floors between the floors on which I and H live. There is no floor between the floors
+on which the 27 year old and H live. The 27 year old and H do not live on the same
+floor. Only one floor is between the 27 year old and the 53 year ; old. Only one floor is
+between the 53 year old and A live. Both P and M live in the same flat on an even
+numbered floor. T is 41 year old. The 38 year old lives on one of the floors above S.
+ 106.  (C). There are as many floors below the floor on which K lives as above the floor -
+ 1) The 41 year old     2) M     3) N
+4) C     5) The 53 year old
+107.  (C). KX lives on______.
+ 1) The floor immediately above the floor on which T lives
+2) The same floor as U     3) Floor numbered four
+4\ Flanr nimbhered three 5) Floor numbered two
+108.  (C). Based on the given arrangement, which. of the following statements is/are not
+ true'? I. S lives on floor numbered one. } IJ. H is the younger sibling. ; 1 Only | 2)
+Only II 3) Only Il
+109.  (C). Four of the following five are alike in a certain way as per the give®
+ arrangement and so form a group. Which one of the following does not belong to
+the group ?
+1) B-M     2) H-X     3) U-J     4) V-O     5) S-P .
+110.  (C). Who among the following person has S3years old?
+ 1) C     2) P     3) S     4) X     5) T :
+Direction (126-130): Read the given information to answer the given questions: Ten
+people are sitting in two parallel rows containing five people each with equal distance
+between adjacent persons. In row I - A, B, C, D and E are seated and all of them are
+facing north. In row II - P, Q, R, S and T are seated and all of them are facing south.
+Thus in the given arrangement each member seated in a row faces another member of
+the other row. Also each of them is related to one another in some way or the other. A
+sits second from an extreme end of the row. The one who faces A sits to the
+immediate right of A's only son-in-law. Only one person sits between A and A's
+sister-in-law. Only two people sit between A's sister in law and A's father. The one
+who faces A's father is an immediate neighbour of A's father- in-law. Only two people
+sit between R and A's father-in-law. R is an immediate neighbour of A's son. The one
+who faces A's son sits to the immediate left of A's only daughter. Only one person sits
+between A's daughter and E. E does not sit at an extreme end of the row. B is married
+to E. E has only one son. The one who faces E sits at one of the positions to the left of
+
+--- PAGE 55 ---
+Sreedhar's CCE
+REASONING-I
+55
+P. P is the brother of A. Only one person sits between P and S. R sits at one of the
+positions to the left of his father, T. T is not the son of A. C sits to the immediate left of
+D. B has only two children. P is unmarried. Only one of T's
+ 110.  (A). How many people sit to the right of S ?
+ 1) One     2) None     3) Two     4) More than three     5) Three
+111.  (A). Who amongst the following person sits to the immediate right of T ?
+ 1) S_ _.     2) T's daughter     3) The one who faces A
+112.  (A). Which of the following statements is/ are true as per the given arrangement?
+ 1) E is the mother in law of R
+(C) Only two people sit between B and E
+(D) P's nephew sits at one of the positions to the right of P
+1) Only A, B and D     2) Only B, C and D     3) Only A and C
+113.  (A). Who amongst the following person faces D ?
+ 1) S's mother in law     2) C's sister In law     3) E's son
+114.  (A). Four of the following five are alike in a certain way as per their sitting
+ arrangement and thus form a group. Which one of the following does not belong
+to that group ?
+1) D     2) D's father     3) R's father-In-law     4) Q's uncle     5) T
+Direction (126-130): Read the given information to answer the given questions: Ten
+people are sitting in two parallel rows containing five people each with equal distance
+between adjacent persons. In row I - K, L, M, N and O are seated and all of them are
+facing north. In row II - V, W, X, Y and Z are seated and all of them are facing south.
+Thus in the given arrangement each member seated in a row faces another member of
+the other row. Also each of them is related to one another in some way or the other. K
+sits second from an extreme end of the row. The one who faces K sits to the
+immediate right of K's only daughter-in-law. Only one person sits between K and K's
+brother-in-law. Only two people sit between K's brother-in-law and K's mother. The
+one who faces K's mother is an immediate neighbour of K's mother-in-law. Only two
+people sit between X and K's mother-in-law. X is an immediate neighbour of K's
+daughter. The one who faces K's daughter sits to the immediate left of K's only son.
+Only one person sits between K's son and O. O does not sit at an extreme end of the
+row. L is married to O. O has only one daughter. The one who faces O sits at one of
+the positions to the left of V. V is the sister of K. Only one person sits between V and
+Y. X sits at one of the positions to the left of her mother, Z. Z is not the daughter of K.
+M sits to the immediate left of N. L has only two children. V is unmarried. Only one of
+12 Z's children is married. Z has only two children. '
+ 125.  (B). How many people sit to the a of Y ?
+ 1) One ay None     2) Three     3) More than three     4) Two
+127.  (B). Who amongst the following sits to the immediate right of Z ?
+ 1) Y     2) Z's son     3) The one who faces K
+4) L's only daughter     5) The one who faces N
+128.  (B). Which of the following statements is/are true as per the given arrangement
+ 1) O is the father-in-law of X
+(C) Only two people sit between L and O
+(D) V's niece sits at one of the positions to the right of V
+- -s:.1) Only A, B and D 2) Only B, C and D 3) Only Aandc
+
+--- PAGE 56 ---
+Sreedhar's CCE
+REASONING-I
+56
+129.  (B). Who amongst the following person faces N? _ BS - ss |) M's: brother-in-law 9)
+ V's father-in-law _ 3) K's wife
+130.  (B). Four of the following five are alike in a certain way as per the given
+ arrangement and thus form a group. Which one of the following does not belong
+to that group ?
+1) N     2) N's mother     3) X's mother-in-law     4) W's aunt     5) Z
+Direction (126-130): Read the given information to answer the given questions Ten
+people are sitting in two parallel rows containing five people each with equal distance
+between adjacent persons. In row I - E, F, G, H and I are seated and all of them are
+facing north. In row II - R, S, T, U and V are seated and all of them are facing south.
+Thus in the given arrangement each member seated in a row faces another member of
+the other row. Also each of them is related to one another in some way or the other. E
+sits third from an extreme end of the row. Only one person sits between E and E's
+father-in-law. Only two people sit between the one who faces E's father-in-law and R.
+R is an immediate neighbour of E's daughter. E's father sits third to the right of the
+one who faces E's daughter. Only one person sits between I and the one who faces his
+mother. I sits to the left of E. E's mother-in-law sits second to the right of S. V sits
+immediate left of T. F sits immediate left of E's son. S is unmarried. Only two people
+sit between H and E's mother. S is the aunt of U. G has only two children. F is the
+brother-in-
+ 111.  (C). How many people sit to the left of T ?
+ 1) Two     2) None _3) Three .     3) More than three     4) One
+112.  (C). Who amongst the following sits to the immediate left of V ? DR .. .. |... 2) E's
+ sister -- 3) The one who faces F -
+113.  (C). Which of the following statements is/are true as per the given arrangement
+ 1) R is the mother-in-law of V
+(C) Only two people sit between G and F
+(D) F's nephew sits at one of the positions to the left of F
+1) Only A,BandC --     2) Only B,C andD     3) Onlv A and C
+114.  (C). Who amongst the following person faces | ? re
+ 1) H's brother-in-law     2) U's grandmother     3) v's mother
+4) S's aunt     5) F's sister-in-law )ve
+115.  (C). Four of the following five are alike in a certain way as per the given
+ arrangement and thus form a group. Which one of the following does not belong
+to that group ?

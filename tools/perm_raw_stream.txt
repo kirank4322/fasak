@@ -1,0 +1,3082 @@
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (1) Tj T* ET
+q
+1 0 0 1 51.35433 766.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Permutations and Combinations - Set 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 752.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (30 questions \(parts A-D\) \177 Questions first, then answer key with solutions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 724.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Questions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 692.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (1\(A\).) Tj /F1 9.5 Tf ( There are 15 non-stop buses running between Vijayawada and Guntur. In how many ways can a man go to) Tj T* 14 0 Td (Guntur and return by a different bus?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 679.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 280) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 310) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 270) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 676.5354 cm
+Q
+q
+1 0 0 1 51.35433 648.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (1\(B\).) Tj /F1 9.5 Tf ( There are 12 non-stop buses running between two cities A and B. In how many ways can a man go to B and) Tj T* 14 0 Td (return by a different bus?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 635.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 132) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 288) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 96) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 632.5354 cm
+Q
+q
+1 0 0 1 51.35433 604.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (1\(C\).) Tj /F1 9.5 Tf ( There are 8 non-stop buses running between two cities X and Y. In how many ways can a man go to Y and) Tj T* 14 0 Td (return by a different bus?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 591.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 40) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 56) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 105) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 65) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 588.5354 cm
+Q
+q
+1 0 0 1 51.35433 560.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (1\(D\).) Tj /F1 9.5 Tf ( There are 14 non-stop buses running between two towns P and Q. In how many ways can a man go to Q and) Tj T* 14 0 Td (return by a different bus?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 547.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 180) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 190) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 182) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 174) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 544.5354 cm
+Q
+q
+1 0 0 1 51.35433 540.5354 cm
+Q
+q
+1 0 0 1 51.35433 525.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (2\(A\).) Tj /F1 9.5 Tf ( There are 6 candidates for 3 posts. In how many ways can the posts be filled?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 512.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 150) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 509.5354 cm
+Q
+q
+1 0 0 1 51.35433 494.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (2\(B\).) Tj /F1 9.5 Tf ( There are 5 candidates for 2 posts. In how many ways can the posts be filled?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 481.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 150) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 90) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 50) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 114) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 478.5354 cm
+Q
+q
+1 0 0 1 51.35433 463.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (2\(C\).) Tj /F1 9.5 Tf ( There are 7 candidates for 4 posts. In how many ways can the posts be filled?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 450.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 420) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 840) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 340) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 210) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 447.5354 cm
+Q
+q
+1 0 0 1 51.35433 432.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (2\(D\).) Tj /F1 9.5 Tf ( There are 8 candidates for 3 posts. In how many ways can the posts be filled?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 419.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 28) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 56) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 300) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 336) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 416.5354 cm
+Q
+q
+1 0 0 1 51.35433 412.5354 cm
+Q
+q
+1 0 0 1 51.35433 384.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (3\(A\).) Tj /F1 9.5 Tf ( From among 36 teachers in a school, one principal and vice principal are to be appointed. In how many ways) Tj T* 14 0 Td (this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 371.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1260) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1060) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1160) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 1080) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 368.5354 cm
+Q
+q
+1 0 0 1 51.35433 340.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (3\(B\).) Tj /F1 9.5 Tf ( From among 48 teachers in a school, one principal and vice principal are to be appointed. In how many ways) Tj T* 14 0 Td (this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 327.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 2126) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 2065) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 2160) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 324.5354 cm
+Q
+q
+1 0 0 1 51.35433 296.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (3\(C\).) Tj /F1 9.5 Tf ( From among 28 teachers in a school, one principal and vice principal are to be appointed. In how many ways) Tj T* 14 0 Td (this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 283.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 756) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 626) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 560) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 960) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 880) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 280.5354 cm
+Q
+q
+1 0 0 1 51.35433 252.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (3\(D\).) Tj /F1 9.5 Tf ( From among 40 teachers in a school, one principal and vice principal are to be appointed. In how many ways) Tj T* 14 0 Td (this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 239.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1560) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1060) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 1380) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 236.5354 cm
+Q
+q
+1 0 0 1 51.35433 232.5354 cm
+Q
+q
+1 0 0 1 51.35433 204.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (4\(A\).) Tj /F1 9.5 Tf ( A person has four notes of Rs.5, Rs.10, Rs.20 and Rs.50. The number of different sum of money he can form) Tj T* 14 0 Td (from them is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 191.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 16) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 12) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 10) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 188.5354 cm
+Q
+q
+1 0 0 1 51.35433 160.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.05089 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (4\(B\).) Tj /F1 9.5 Tf ( A person has four notes of Rs.1, Rs.2, Rs.5 and Rs.10. The number of different sum of money he can form from) Tj T* 0 Tw 14 0 Td (them is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 147.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 10) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 12) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 144.5354 cm
+Q
+q
+1 0 0 1 51.35433 116.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (4\(C\).) Tj /F1 9.5 Tf ( A person has five notes of Rs.1, Rs.5, Rs.10, Rs.20 and Rs.50. The number of different sum of money he can) Tj T* 14 0 Td (form from them is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 103.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 16) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 22) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 30) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 31) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 100.5354 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (2) Tj T* ET
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.028884 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (4\(D\).) Tj /F1 9.5 Tf ( A person has four notes of Rs.10, Rs.20, Rs.50 and Rs.100. The number of different sum of money he can form) Tj T* 0 Tw 14 0 Td (from them is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 751.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 12) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 18) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 748.5354 cm
+Q
+q
+1 0 0 1 51.35433 744.5354 cm
+Q
+q
+1 0 0 1 51.35433 729.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (5\(A\).) Tj /F1 9.5 Tf ( How many 3-digit numbers are there, with distinct digits, where each digit is odd?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 716.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 200) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 45) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 90) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 713.5354 cm
+Q
+q
+1 0 0 1 51.35433 698.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (5\(B\).) Tj /F1 9.5 Tf ( How many 3-digit numbers are there, with distinct digits, where each digit is even?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 685.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 80) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 100) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 45) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 90) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 682.5354 cm
+Q
+q
+1 0 0 1 51.35433 667.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (5\(C\).) Tj /F1 9.5 Tf ( How many 4-digit numbers are there, with distinct digits, where each digit is odd?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 654.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 150) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 45) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 450) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 651.5354 cm
+Q
+q
+1 0 0 1 51.35433 636.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (5\(D\).) Tj /F1 9.5 Tf ( How many 4-digit numbers are there, with distinct digits, where each digit is even?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 623.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 450) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 90) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 240) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 620.5354 cm
+Q
+q
+1 0 0 1 51.35433 616.5354 cm
+Q
+q
+1 0 0 1 51.35433 588.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (6\(A\).) Tj /F1 9.5 Tf ( How many four digit numbers can be formed from the digits 2, 3, 5, 6, 7 and 9 which are divisible by 5 and none) Tj T* 14 0 Td (of the digits is repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 575.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 72) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 100) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 56) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 572.5354 cm
+Q
+q
+1 0 0 1 51.35433 544.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (6\(B\).) Tj /F1 9.5 Tf ( How many four digit numbers can be formed from the digits 3, 5, 6, 8 and 9 which are divisible by 5 and none of) Tj T* 14 0 Td (the digits is repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 531.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 10) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 7) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 528.5354 cm
+Q
+q
+1 0 0 1 51.35433 500.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (6\(C\).) Tj /F1 9.5 Tf ( How many four digit numbers can be formed from the digits 2, 3, 5, 6, 7, 8 and 9 which are divisible by 5 and) Tj T* 14 0 Td (none of the digits is repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 487.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 72) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 100) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 484.5354 cm
+Q
+q
+1 0 0 1 51.35433 456.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (6\(D\).) Tj /F1 9.5 Tf ( How many four digit numbers can be formed from the digits 2, 4, 5, 6, 8 and 9 which are divisible by 5 and none) Tj T* 14 0 Td (of the digits is repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 443.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 72) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 56) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 440.5354 cm
+Q
+q
+1 0 0 1 51.35433 436.5354 cm
+Q
+q
+1 0 0 1 51.35433 421.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (7\(A\).) Tj /F1 9.5 Tf ( How many four digit numbers are there with two zeros ?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 408.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 999) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 900) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 81) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 243) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 1000) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 405.5354 cm
+Q
+q
+1 0 0 1 51.35433 390.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (7\(B\).) Tj /F1 9.5 Tf ( How many three digit numbers are there with two zeros?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 377.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 9) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 27) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 18) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 45) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 243) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 374.5354 cm
+Q
+q
+1 0 0 1 51.35433 359.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (7\(C\).) Tj /F1 9.5 Tf ( How many two digit numbers are there with one zero?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 346.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 3) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 9) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 343.5354 cm
+Q
+q
+1 0 0 1 51.35433 328.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (7\(D\).) Tj /F1 9.5 Tf ( How many four digit numbers are there with three zeros?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 315.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 3) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 9) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 312.5354 cm
+Q
+q
+1 0 0 1 51.35433 308.5354 cm
+Q
+q
+1 0 0 1 51.35433 280.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.081929 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (8\(A\).) Tj /F1 9.5 Tf ( How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5 and 6 and none of the digit is) Tj T* 0 Tw 14 0 Td (repeated.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 267.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 300) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 420) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 600) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 540) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 264.5354 cm
+Q
+q
+1 0 0 1 51.35433 236.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.081929 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (8\(B\).) Tj /F1 9.5 Tf ( How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5 and 8 and none of the digit is) Tj T* 0 Tw 14 0 Td (repeated.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 223.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 600) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 420) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 240) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 220.5354 cm
+Q
+q
+1 0 0 1 51.35433 192.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.121336 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (8\(C\).) Tj /F1 9.5 Tf ( How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5, 6 and 8 and none of the digit) Tj T* 0 Tw 14 0 Td (is repeated.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 179.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 930) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 840) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 750) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 710) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 740) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 176.5354 cm
+Q
+q
+1 0 0 1 51.35433 148.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.121336 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (8\(D\).) Tj /F1 9.5 Tf ( How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5, 6 and 7 and none of the digit) Tj T* 0 Tw 14 0 Td (is repeated.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 135.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 700) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 750) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 800) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 910) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 132.5354 cm
+Q
+q
+1 0 0 1 51.35433 128.5354 cm
+Q
+q
+1 0 0 1 51.35433 100.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (9\(A\).) Tj /F1 9.5 Tf ( How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 3, 5, 6, 7, 8, 9 with no) Tj T* 14 0 Td (digit being repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 87.53543 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 940) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 640) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 840) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 740) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 540) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 84.53543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (3) Tj T* ET
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (9\(B\).) Tj /F1 9.5 Tf ( How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 2, 3, 5, 6, 7, 8, 9 with) Tj T* 14 0 Td (no digit being repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 751.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 6740) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 6720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 7850) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 6540) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 748.5354 cm
+Q
+q
+1 0 0 1 51.35433 720.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (9\(C\).) Tj /F1 9.5 Tf ( How many numbers lying between 10,000 and 100,000 can be formed by using the digits 1, 3, 5, 6, 7, 8, 9 with) Tj T* 14 0 Td (no digit being repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 707.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1200) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1640) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 2880) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2520) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 704.5354 cm
+Q
+q
+1 0 0 1 51.35433 676.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (9\(D\).) Tj /F1 9.5 Tf ( How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 3, 5, 6, 7, 8 with no) Tj T* 14 0 Td (digit being repeated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 663.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 180) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 90) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 660.5354 cm
+Q
+q
+1 0 0 1 51.35433 656.5354 cm
+Q
+q
+1 0 0 1 51.35433 628.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.052617 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (10\(A\).) Tj /F1 9.5 Tf ( In a party every person shakes hands with every other person. If there was a total of 210 shake hands, find the) Tj T* 0 Tw 14 0 Td (number of persons who were present in the party.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 615.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 21) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 14) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 612.5354 cm
+Q
+q
+1 0 0 1 51.35433 584.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.052617 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (10\(B\).) Tj /F1 9.5 Tf ( In a party every person shakes hands with every other person. If there was a total of 253 shake hands, find the) Tj T* 0 Tw 14 0 Td (number of persons who were present in the party.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 571.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 22) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 19) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 13) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 23) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 568.5354 cm
+Q
+q
+1 0 0 1 51.35433 540.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.052617 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (10\(C\).) Tj /F1 9.5 Tf ( In a party every person shakes hands with every other person. If there was a total of 435 shake hands, find the) Tj T* 0 Tw 14 0 Td (number of persons who were present in the party.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 527.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 16) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 32) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 30) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 524.5354 cm
+Q
+q
+1 0 0 1 51.35433 496.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.052617 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (10\(D\).) Tj /F1 9.5 Tf ( In a party every person shakes hands with every other person. If there was a total of 153 shake hands, find the) Tj T* 0 Tw 14 0 Td (number of persons who were present in the party.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 483.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 21) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 18) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 35) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 51) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 480.5354 cm
+Q
+q
+1 0 0 1 51.35433 476.5354 cm
+Q
+q
+1 0 0 1 51.35433 461.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (11\(A\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "MATHEMATICS" be arranged?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 448.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 10!/2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 11!/2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 11!/4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 11!/8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 11!/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 445.5354 cm
+Q
+q
+1 0 0 1 51.35433 430.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (11\(B\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "APPROXIMATELY" be arranged?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 417.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 11!/4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 13!/2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 13!/4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 13!/8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 11!/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 414.5354 cm
+Q
+q
+1 0 0 1 51.35433 399.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (11\(C\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "EVERYDADDY" be arranged?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 386.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 10!/24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 7!/24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 10!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7!/8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 10!/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 383.5354 cm
+Q
+q
+1 0 0 1 51.35433 368.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (11\(D\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "SOMEONE" be arranged?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 355.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 10!/2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 12!/2) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 11!/4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7!/4) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 10!/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 352.5354 cm
+Q
+q
+1 0 0 1 51.35433 348.5354 cm
+Q
+q
+1 0 0 1 51.35433 333.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (12\(A\).) Tj /F1 9.5 Tf ( In how many ways can the letters of the word "ALGEBRA" be arranged where both 'A' do not come together?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 320.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1800) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1600) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 2160) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2560) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 317.5354 cm
+Q
+q
+1 0 0 1 51.35433 302.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (12\(B\).) Tj /F1 9.5 Tf ( In how many ways can the letters of the word "ANGELA" be arranged where both 'A' do not come together?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 289.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 363) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 125) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 120) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 286.5354 cm
+Q
+q
+1 0 0 1 51.35433 271.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (12\(C\).) Tj /F1 9.5 Tf ( In how many ways can the letters of the word "AGENDA" be arranged where both 'A' do not come together?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 258.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 300) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 160) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 224) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 144) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 255.5354 cm
+Q
+q
+1 0 0 1 51.35433 240.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (12\(D\).) Tj /F1 9.5 Tf ( In how many ways can the letters of the word "AMBROSIA" be arranged where both 'A' do not come together?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 227.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 11500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 10600) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 15120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 12560) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 12160) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 224.5354 cm
+Q
+q
+1 0 0 1 51.35433 220.5354 cm
+Q
+q
+1 0 0 1 51.35433 192.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (13\(A\).) Tj /F1 9.5 Tf ( The number of words that can be formed out of the letters of the word "ARTICLE", so that the vowels occupy) Tj T* 14 0 Td (only even places is :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 179.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 576) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 288) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 600) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 176.5354 cm
+Q
+q
+1 0 0 1 51.35433 148.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (13\(B\).) Tj /F1 9.5 Tf ( The number of words that can be formed out of the letters of the word "RAINBOW", so that the vowels occupy) Tj T* 14 0 Td (only even places is :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 135.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 288) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 576) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 132.5354 cm
+Q
+q
+1 0 0 1 51.35433 104.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (13\(C\).) Tj /F1 9.5 Tf ( The number of words that can be formed out of the letters of the word "MOBILE", so that the vowels occupy) Tj T* 14 0 Td (only even places is :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 91.53543 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 576) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 36) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 288) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 600) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 88.53543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (4) Tj T* ET
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (13\(D\).) Tj /F1 9.5 Tf ( The number of words that can be formed out of the letters of the word "STRANGE", so that the vowels occupy) Tj T* 14 0 Td (only even places is :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 751.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 376) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 720) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 748.5354 cm
+Q
+q
+1 0 0 1 51.35433 744.5354 cm
+Q
+q
+1 0 0 1 51.35433 716.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (14\(A\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "LEADING" be arranged in such a way that the vowels) Tj T* 14 0 Td (always come together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 703.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 480) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5040) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 700.5354 cm
+Q
+q
+1 0 0 1 51.35433 672.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (14\(B\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "APPEAR" be arranged in such a way that the vowels) Tj T* 14 0 Td (always come together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 659.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 36) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 48) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 656.5354 cm
+Q
+q
+1 0 0 1 51.35433 628.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.047432 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (14\(C\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "BRITHDAY" be arranged in such a way that the vowels) Tj T* 0 Tw 14 0 Td (always come together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 615.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2520) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5040) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 10080) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 612.5354 cm
+Q
+q
+1 0 0 1 51.35433 584.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td -0.022551 Tw 13 TL /F2 9.5 Tf 0 0 0 rg (14\(D\).) Tj /F1 9.5 Tf ( In how many different ways can the letters of the word "LAMINATE" be arranged in such a way that the vowels) Tj T* 0 Tw 14 0 Td (always come together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 571.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 360) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 480) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5040) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 568.5354 cm
+Q
+q
+1 0 0 1 51.35433 564.5354 cm
+Q
+q
+1 0 0 1 51.35433 549.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (15\(A\).) Tj /F1 9.5 Tf ( In how many ways can 6 letters be posted in 5 letter boxes available in the locality?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 536.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 5) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 6) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 6) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 625) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 533.5354 cm
+Q
+q
+1 0 0 1 51.35433 518.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (15\(B\).) Tj /F1 9.5 Tf ( In how many ways can 5 letters be posted in 4 letter boxes available in the locality?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 505.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 4) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 5) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 4) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 125) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 502.5354 cm
+Q
+q
+1 0 0 1 51.35433 487.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (15\(C\).) Tj /F1 9.5 Tf ( In how many ways can 6 letters be posted in 3 letter boxes available in the locality?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 474.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 3) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 6) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 3) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 6) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 471.5354 cm
+Q
+q
+1 0 0 1 51.35433 456.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (15\(D\).) Tj /F1 9.5 Tf ( In how many ways can 7 letters be posted in 6 letter boxes available in the locality?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 443.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 5) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 6) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 6) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 6) Tj /F1 7.2 Tf 4.5 Ts (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 440.5354 cm
+Q
+q
+1 0 0 1 51.35433 436.5354 cm
+Q
+q
+1 0 0 1 51.35433 421.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (16\(A\).) Tj /F1 9.5 Tf ( Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 408.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1050) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 25200) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 21400) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 25600) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 405.5354 cm
+Q
+q
+1 0 0 1 51.35433 390.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (16\(B\).) Tj /F1 9.5 Tf ( Out of 8 consonants and 5 vowels, how many words of 3 consonants and 2 vowels can be formed?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 377.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 105) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 21400) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 25200) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 560) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 374.5354 cm
+Q
+q
+1 0 0 1 51.35433 359.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (16\(C\).) Tj /F1 9.5 Tf ( Out of 7 consonants and 4 vowels, how many words of 4 consonants and 3 vowels can be formed?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 346.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 252) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 140) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 343.5354 cm
+Q
+q
+1 0 0 1 51.35433 328.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (16\(D\).) Tj /F1 9.5 Tf ( Out of 8 consonants and 5 vowels, how many words of 5 consonants and 2 vowels can be formed?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 315.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1050) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 560) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 21400) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 25600) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 312.5354 cm
+Q
+q
+1 0 0 1 51.35433 308.5354 cm
+Q
+q
+1 0 0 1 51.35433 280.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (17\(A\).) Tj /F1 9.5 Tf ( There are 12 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining) Tj T* 14 0 Td (them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 267.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 56) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 57) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 58) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 264.5354 cm
+Q
+q
+1 0 0 1 51.35433 236.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (17\(B\).) Tj /F1 9.5 Tf ( There are 13 points in a plane out of which 6 are collinear. Find the number of straight lines formed by joining) Tj T* 14 0 Td (them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 223.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 55) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 67) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 59) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 64) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 63) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 220.5354 cm
+Q
+q
+1 0 0 1 51.35433 192.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (17\(C\).) Tj /F1 9.5 Tf ( There are 10 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining) Tj T* 14 0 Td (them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 179.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 26) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 36) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 48) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 50) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 176.5354 cm
+Q
+q
+1 0 0 1 51.35433 148.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (17\(D\).) Tj /F1 9.5 Tf ( There are 13 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining) Tj T* 14 0 Td (them.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 135.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 68) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 71) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 55) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 63) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 69) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 132.5354 cm
+Q
+q
+1 0 0 1 51.35433 128.5354 cm
+Q
+q
+1 0 0 1 51.35433 113.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (18\(A\).) Tj /F1 9.5 Tf ( Find the number of triangles formed by the 11 points in a plane out of which 5 are collinear.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 100.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 155) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 165) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 195) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 220) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 135) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 97.53543 cm
+Q
+q
+1 0 0 1 51.35433 82.53543 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (18\(B\).) Tj /F1 9.5 Tf ( Find the number of triangles formed by the 13 points in a plane out of which 6 are collinear.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 69.53543 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 186) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 175) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 266) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 270) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 286) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 66.53543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (5) Tj T* ET
+q
+1 0 0 1 51.35433 777.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (18\(C\).) Tj /F1 9.5 Tf ( Find the number of triangles formed by the 12 points in a plane out of which 5 are collinear.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 255) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 155) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 190) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 210) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 220) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 761.5354 cm
+Q
+q
+1 0 0 1 51.35433 746.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (18\(D\).) Tj /F1 9.5 Tf ( Find the number of triangles formed by the 14 points in a plane out of which 5 are collinear.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 733.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 452) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 354) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 295) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 290) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 730.5354 cm
+Q
+q
+1 0 0 1 51.35433 726.5354 cm
+Q
+q
+1 0 0 1 51.35433 711.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (19\(A\).) Tj /F1 9.5 Tf ( Find the number of diagonals of a polygon of 12 sides.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 698.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 64) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 54) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 44) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 84) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 695.5354 cm
+Q
+q
+1 0 0 1 51.35433 680.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (19\(B\).) Tj /F1 9.5 Tf ( Find the number of diagonals of a polygon of 14 sides.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 667.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 68) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 98) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 77) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 84) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 70) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 664.5354 cm
+Q
+q
+1 0 0 1 51.35433 649.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (19\(C\).) Tj /F1 9.5 Tf ( Find the number of diagonals of a polygon of 16 sides.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 636.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 117) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 65) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 96) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 91) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 104) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 633.5354 cm
+Q
+q
+1 0 0 1 51.35433 618.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (19\(D\).) Tj /F1 9.5 Tf ( Find the number of diagonals of a polygon of 15 sides.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 605.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 90) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 45) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 75) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 602.5354 cm
+Q
+q
+1 0 0 1 51.35433 598.5354 cm
+Q
+q
+1 0 0 1 51.35433 570.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (20\(A\).) Tj /F1 9.5 Tf ( A committee of 5 is to be formed from 6 gentlemen and 4 ladies, in how many ways this can be done, if the) Tj T* 14 0 Td (committee is to include at least one lady?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 557.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 244) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 246) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 256) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 320) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 554.5354 cm
+Q
+q
+1 0 0 1 51.35433 526.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (20\(B\).) Tj /F1 9.5 Tf ( A committee of 4 is to be formed from 5 gentlemen and 3 ladies, in how many ways this can be done, if the) Tj T* 14 0 Td (committee is to include at least one lady?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 513.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 35) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 65) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 46) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 56) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 70) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 510.5354 cm
+Q
+q
+1 0 0 1 51.35433 482.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (20\(C\).) Tj /F1 9.5 Tf ( A committee of 5 is to be formed from 7 gentlemen and 5 ladies, in how many ways this can be done, if the) Tj T* 14 0 Td (committee is to include at least one lady?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 469.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 771) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 191) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1013) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 255) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 878) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 466.5354 cm
+Q
+q
+1 0 0 1 51.35433 438.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (20\(D\).) Tj /F1 9.5 Tf ( A committee of 6 is to be formed from 6 gentlemen and 4 ladies, in how many ways this can be done, if the) Tj T* 14 0 Td (committee is to include at least one lady?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 425.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 97) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 119) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 183) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 209) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 298) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 422.5354 cm
+Q
+q
+1 0 0 1 51.35433 418.5354 cm
+Q
+q
+1 0 0 1 51.35433 390.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (21\(A\).) Tj /F1 9.5 Tf ( From a group of 7 boys and 6 girls, five children are to be selected to form a committee so that at least 3 boys) Tj T* 14 0 Td (are in the committee. In how many ways this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 377.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 756) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 564) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 645) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 656) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 374.5354 cm
+Q
+q
+1 0 0 1 51.35433 346.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (21\(B\).) Tj /F1 9.5 Tf ( From a group of 8 boys and 7 girls, six children are to be selected to form a committee so that at least 2 boys) Tj T* 14 0 Td (are in the committee. In how many ways this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 333.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 3760) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5640) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 4830) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 3720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 4650) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 330.5354 cm
+Q
+q
+1 0 0 1 51.35433 302.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (21\(C\).) Tj /F1 9.5 Tf ( From a group of 5 boys and 4 girls, three children are to be selected to form a committee so that at least one) Tj T* 14 0 Td (boy is in the committee. In how many ways this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 289.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 70) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 50) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 60) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 80) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 65) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 286.5354 cm
+Q
+q
+1 0 0 1 51.35433 258.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (21\(D\).) Tj /F1 9.5 Tf ( From a group of 6 boys and 5 girls, four children are to be selected to form a committee so that at least 2 boys) Tj T* 14 0 Td (are in the committee. In how many ways this can be done?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 245.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 375) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 365) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 245) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 220) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 265) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 242.5354 cm
+Q
+q
+1 0 0 1 51.35433 238.5354 cm
+Q
+q
+1 0 0 1 51.35433 210.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (22\(A\).) Tj /F1 9.5 Tf ( In how many ways can a cricket team of 11 players be selected out of 16 players, if 2 particular players are) Tj T* 14 0 Td (always to be included?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 197.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2006) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 2004) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 2008) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 2002) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2010) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 194.5354 cm
+Q
+q
+1 0 0 1 51.35433 166.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (22\(B\).) Tj /F1 9.5 Tf ( In how many ways can a cricket team of 11 players be selected out of 15 players, if 2 particular players are) Tj T* 14 0 Td (always to be included?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 153.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1065) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 940) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1250) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 895) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 715) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 150.5354 cm
+Q
+q
+1 0 0 1 51.35433 122.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (22\(C\).) Tj /F1 9.5 Tf ( In how many ways can a cricket team of 11 players be selected out of 17 players, if 2 particular players are) Tj T* 14 0 Td (always to be included?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 109.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 5005) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5340) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 5260) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5890) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5150) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 106.5354 cm
+Q
+q
+1 0 0 1 51.35433 78.53543 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (22\(D\).) Tj /F1 9.5 Tf ( In how many ways can a cricket team of 11 players be selected out of 18 players, if 2 particular players are) Tj T* 14 0 Td (always to be included?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 65.53543 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 12006) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 11440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 10008) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 11004) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 12010) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 62.53543 cm
+Q
+q
+1 0 0 1 51.35433 58.53543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (6) Tj T* ET
+q
+1 0 0 1 51.35433 777.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (23\(A\).) Tj /F1 9.5 Tf ( In how many ways can eight people be seated at a round table?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2560) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5040) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1280) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 5760) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 3840) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 761.5354 cm
+Q
+q
+1 0 0 1 51.35433 746.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (23\(B\).) Tj /F1 9.5 Tf ( In how many ways can seven people be seated at a round table?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 733.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2520) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 810) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 480) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2800) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 730.5354 cm
+Q
+q
+1 0 0 1 51.35433 715.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (23\(C\).) Tj /F1 9.5 Tf ( In how many ways can nine people be seated at a round table?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 702.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1440) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5040) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 2520) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 20160) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 40320) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 699.5354 cm
+Q
+q
+1 0 0 1 51.35433 684.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (23\(D\).) Tj /F1 9.5 Tf ( In how many ways can six people be seated at a round table?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 671.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 120) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 720) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 40320) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 240) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5040) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 668.5354 cm
+Q
+q
+1 0 0 1 51.35433 664.5354 cm
+Q
+q
+1 0 0 1 51.35433 649.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (24\(A\).) Tj /F1 9.5 Tf ( How many different necklaces can be formed with 6 white and 5 red beads?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 636.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 18) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 24) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 21) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 27) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 633.5354 cm
+Q
+q
+1 0 0 1 51.35433 618.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (24\(B\).) Tj /F1 9.5 Tf ( How many different necklaces can be formed with 5 white and 4 red beads?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 605.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 8) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 13) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 11) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 602.5354 cm
+Q
+q
+1 0 0 1 51.35433 587.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (24\(C\).) Tj /F1 9.5 Tf ( How many different necklaces can be formed with 7 white and 4 red beads?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 574.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 15) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 18) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 21) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 27) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 571.5354 cm
+Q
+q
+1 0 0 1 51.35433 556.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (24\(D\).) Tj /F1 9.5 Tf ( How many different necklaces can be formed with 5 white and 4 red beads?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 543.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 14) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 21) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 35) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 28) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 540.5354 cm
+Q
+q
+1 0 0 1 51.35433 536.5354 cm
+Q
+q
+1 0 0 1 51.35433 508.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (25\(A\).) Tj /F1 9.5 Tf ( Find the number of ways of selecting 9 balls from 6 red balls, 5 white balls and 5 blue balls, if each selection) Tj T* 14 0 Td (consists of 3 balls of each colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 495.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 3000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 2000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 4000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2400) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 492.5354 cm
+Q
+q
+1 0 0 1 51.35433 464.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (25\(B\).) Tj /F1 9.5 Tf ( Find the number of ways of selecting 12 balls from 8 red balls, 6 white balls and 6 blue balls, if each selection) Tj T* 14 0 Td (consists of 4 balls of each colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 451.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 13500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 31500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 22500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 14350) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 15750) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 448.5354 cm
+Q
+q
+1 0 0 1 51.35433 420.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (25\(C\).) Tj /F1 9.5 Tf ( Find the number of ways of selecting 6 balls from 6 red balls, 5 white balls and 5 blue balls, if each selection) Tj T* 14 0 Td (consists of 2 balls of each colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 407.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 3000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2500) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 404.5354 cm
+Q
+q
+1 0 0 1 51.35433 376.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (25\(D\).) Tj /F1 9.5 Tf ( Find the number of ways of selecting 9 balls from 7 red balls, 6 white balls and 6 blue balls, if each selection) Tj T* 14 0 Td (consists of 3 balls of each colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 363.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 13500) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 11000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 12000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 14000) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 12400) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 360.5354 cm
+Q
+q
+1 0 0 1 51.35433 356.5354 cm
+Q
+q
+1 0 0 1 51.35433 328.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (26\(A\).) Tj /F1 9.5 Tf ( If 7 parallel lines are intersected by another 7 parallel lines, then find the number of parallelograms thus) Tj T* 14 0 Td (formed?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 315.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 144) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 441) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 484) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 784) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 196) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 312.5354 cm
+Q
+q
+1 0 0 1 51.35433 284.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (26\(B\).) Tj /F1 9.5 Tf ( If 5 parallel lines are intersected by another 5 parallel lines, then find the number of parallelograms thus) Tj T* 14 0 Td (formed?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 271.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 25) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 400) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 20) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 50) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 268.5354 cm
+Q
+q
+1 0 0 1 51.35433 240.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (26\(C\).) Tj /F1 9.5 Tf ( If 6 parallel lines are intersected by another 6 parallel lines, then find the number of parallelograms thus) Tj T* 14 0 Td (formed?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 227.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 216) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 36) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 225) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 250) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 224.5354 cm
+Q
+q
+1 0 0 1 51.35433 196.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (26\(D\).) Tj /F1 9.5 Tf ( If 8 parallel lines are intersected by another 8 parallel lines, then find the number of parallelograms thus) Tj T* 14 0 Td (formed?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 183.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 196) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 484) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 441) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 784) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 144) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 180.5354 cm
+Q
+q
+1 0 0 1 51.35433 176.5354 cm
+Q
+q
+1 0 0 1 51.35433 161.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (27\(A\).) Tj /F1 9.5 Tf ( In how many ways can 12 different books be divided equally among 3 groups \(or\) sets?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 148.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 12!/\(3!\(4!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 12!/\(4!\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 12!/\(4!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 12!/\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 12!/\(3!4!\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 145.5354 cm
+Q
+q
+1 0 0 1 51.35433 130.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (27\(B\).) Tj /F1 9.5 Tf ( In how many ways can 15 different books be divided equally among 5 groups \(or\) sets?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 117.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 15!/\(3!\(5!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 15!/\(5!\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 15!/\(5!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 15!/\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 15!/\(3!5!\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 114.5354 cm
+Q
+q
+1 0 0 1 51.35433 99.53543 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (27\(C\).) Tj /F1 9.5 Tf ( In how many ways can 14 different books be divided equally among 2 groups \(or\) sets?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 86.53543 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 14!/\(3!4!2!\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 14!/\(4!\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 14!/\(7!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 14!/\(2!\)) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 14!/\(7!\)) Tj /F1 7.2 Tf 4.5 Ts (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 83.53543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (7) Tj T* ET
+q
+1 0 0 1 51.35433 777.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (27\(D\).) Tj /F1 9.5 Tf ( In how many ways can 12 different books be divided equally among 4 groups \(or\) sets?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 12!/\(3!\(4!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 12!/\(4!\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (\)) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 12!/\(4!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 12!/\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 12!/\(3!4!\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 761.5354 cm
+Q
+q
+1 0 0 1 51.35433 757.5354 cm
+Q
+q
+1 0 0 1 51.35433 729.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (28\(A\).) Tj /F1 9.5 Tf ( A person has 12 friends out of which 7 are relatives. In how many ways can be invited 6 friends such that at) Tj T* 14 0 Td (least 4 of them are relatives?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 716.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 642) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 246) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 462) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 426) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 624) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 713.5354 cm
+Q
+q
+1 0 0 1 51.35433 685.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (28\(B\).) Tj /F1 9.5 Tf ( A person has 10 friends out of which 6 are relatives. In how many ways can be invited 5 friends such that at) Tj T* 14 0 Td (least 3 of them are relatives?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 672.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 142) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 242) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 262) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 186) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 162) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 669.5354 cm
+Q
+q
+1 0 0 1 51.35433 641.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (28\(C\).) Tj /F1 9.5 Tf ( A person has 14 friends out of which 8 are relatives. In how many ways can be invited 7 friends such that at) Tj T* 14 0 Td (least 5 of them are relatives?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 628.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1016) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 976) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1061) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 796) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 1124) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 625.5354 cm
+Q
+q
+1 0 0 1 51.35433 597.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (28\(D\).) Tj /F1 9.5 Tf ( A person has 15 friends out of which 8 are relatives. In how many ways can be invited 7 friends such that at) Tj T* 14 0 Td (least 5 of them are relatives?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 584.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 1145) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 1250) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 1080) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 1420) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 1380) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 581.5354 cm
+Q
+q
+1 0 0 1 51.35433 577.5354 cm
+Q
+q
+1 0 0 1 51.35433 562.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (29\(A\).) Tj /F1 9.5 Tf ( In how many ways, 6 girls and 6 boys can be seated in a row such that they are in alternate position?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 549.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 6! x 5!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 6! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 7! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 2 x 6! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 8! x 6!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 546.5354 cm
+Q
+q
+1 0 0 1 51.35433 531.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (29\(B\).) Tj /F1 9.5 Tf ( In how many ways, 7 girls and 7 boys can be seated in a row such that they are in alternate position?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 518.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 7! x 8!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 2 x 7! x 7!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 6! x 7!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7! x 7!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 8! x 6!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 515.5354 cm
+Q
+q
+1 0 0 1 51.35433 500.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (29\(C\).) Tj /F1 9.5 Tf ( In how many ways, 5 girls and 5 boys can be seated in a row such that they are in alternate position?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 487.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 2 x 5! x 5!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 5! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 5! x 7!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 5! x 5!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 484.5354 cm
+Q
+q
+1 0 0 1 51.35433 469.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (29\(D\).) Tj /F1 9.5 Tf ( In how many ways, 8 girls and 8 boys can be seated in a row such that they are in alternate position?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 456.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 8! x 7!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 8! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 8! x 8!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 7! x 6!) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 2 x 8! x 8!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 453.5354 cm
+Q
+q
+1 0 0 1 51.35433 449.5354 cm
+Q
+q
+1 0 0 1 51.35433 421.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (30\(A\).) Tj /F1 9.5 Tf ( In how many ways it is possible to choose a white square and a black square on a chess board so that the) Tj T* 14 0 Td (squares do not lie in the same row \(or\) column?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 408.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 896) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 768) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 786) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 876) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 678) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 405.5354 cm
+Q
+q
+1 0 0 1 51.35433 377.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (30\(B\).) Tj /F1 9.5 Tf ( In how many ways it is possible to choose a white square and a black square on a chess board so that the) Tj T* 14 0 Td (squares lie in the same row \(or\) column?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 364.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 372) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 368) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 256) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 512) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 448) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 361.5354 cm
+Q
+q
+1 0 0 1 51.35433 346.5354 cm
+q
+BT 1 0 0 1 14 3.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (30\(C\).) Tj /F1 9.5 Tf ( In how many ways it is possible to choose two white squares and one black square on a chess board?) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 333.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 15896) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 15768) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 15772) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 16558) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 15872) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 330.5354 cm
+Q
+q
+1 0 0 1 51.35433 302.5354 cm
+q
+BT 1 0 0 1 14 16.5 Tm -14 0 Td 13 TL /F2 9.5 Tf 0 0 0 rg (30\(D\).) Tj /F1 9.5 Tf ( One white square and two black squares are selected from the chess board, then how many ways is it) Tj T* 14 0 Td (possible to choose all squares on the same row?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 289.5354 cm
+q
+BT 1 0 0 1 14 4 Tm 13 TL /F1 9 Tf .2 .2 .2 rg (1\) 384) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (2\) 192) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (3\) 486) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (4\) 276) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (5\) 342) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 286.5354 cm
+Q
+q
+1 0 0 1 51.35433 282.5354 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (8) Tj T* ET
+q
+1 0 0 1 51.35433 772.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 754.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Numbers show the option \(1-5\) that is correct for parts A, B, C and D of each question.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.0315 559.7354 cm
+q
+.909804 .909804 .909804 rg
+n 0 184.8 459.2126 -16.8 re f*
+.952941 .952941 .952941 rg
+n 0 168 39.68504 -168 re f*
+.952941 .952941 .952941 rg
+n 153.0709 168 39.68504 -168 re f*
+.952941 .952941 .952941 rg
+n 306.1417 168 39.68504 -168 re f*
+0 0 0 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 9.09202 172.8 Tm (Q.No) Tj T* ET
+BT 1 0 0 1 50.60927 172.8 Tm (A) Tj T* ET
+BT 1 0 0 1 78.95572 172.8 Tm (B) Tj T* ET
+BT 1 0 0 1 107.3022 172.8 Tm (C) Tj T* ET
+BT 1 0 0 1 135.6486 172.8 Tm (D) Tj T* ET
+BT 1 0 0 1 162.1629 172.8 Tm (Q.No) Tj T* ET
+BT 1 0 0 1 203.6801 172.8 Tm (A) Tj T* ET
+BT 1 0 0 1 232.0266 172.8 Tm (B) Tj T* ET
+BT 1 0 0 1 260.373 172.8 Tm (C) Tj T* ET
+BT 1 0 0 1 288.7195 172.8 Tm (D) Tj T* ET
+BT 1 0 0 1 315.2338 172.8 Tm (Q.No) Tj T* ET
+BT 1 0 0 1 356.751 172.8 Tm (A) Tj T* ET
+BT 1 0 0 1 385.0975 172.8 Tm (B) Tj T* ET
+BT 1 0 0 1 413.4439 172.8 Tm (C) Tj T* ET
+BT 1 0 0 1 441.7904 172.8 Tm (D) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 17.34052 156 Tm (1) Tj T* ET
+BT 1 0 0 1 51.35627 156 Tm (4) Tj T* ET
+BT 1 0 0 1 79.70272 156 Tm (1) Tj T* ET
+BT 1 0 0 1 108.0492 156 Tm (2) Tj T* ET
+BT 1 0 0 1 136.3956 156 Tm (4) Tj T* ET
+BT 1 0 0 1 167.9094 156 Tm (11) Tj T* ET
+BT 1 0 0 1 204.4271 156 Tm (4) Tj T* ET
+BT 1 0 0 1 232.7736 156 Tm (3) Tj T* ET
+BT 1 0 0 1 261.12 156 Tm (1) Tj T* ET
+BT 1 0 0 1 289.4665 156 Tm (4) Tj T* ET
+BT 1 0 0 1 320.9803 156 Tm (21) Tj T* ET
+BT 1 0 0 1 357.498 156 Tm (1) Tj T* ET
+BT 1 0 0 1 385.8445 156 Tm (3) Tj T* ET
+BT 1 0 0 1 414.1909 156 Tm (4) Tj T* ET
+BT 1 0 0 1 442.5374 156 Tm (5) Tj T* ET
+BT 1 0 0 1 17.34052 139.2 Tm (2) Tj T* ET
+BT 1 0 0 1 51.35627 139.2 Tm (1) Tj T* ET
+BT 1 0 0 1 79.70272 139.2 Tm (3) Tj T* ET
+BT 1 0 0 1 108.0492 139.2 Tm (2) Tj T* ET
+BT 1 0 0 1 136.3956 139.2 Tm (5) Tj T* ET
+BT 1 0 0 1 167.9094 139.2 Tm (12) Tj T* ET
+BT 1 0 0 1 204.4271 139.2 Tm (1) Tj T* ET
+BT 1 0 0 1 232.7736 139.2 Tm (4) Tj T* ET
+BT 1 0 0 1 261.12 139.2 Tm (2) Tj T* ET
+BT 1 0 0 1 289.4665 139.2 Tm (3) Tj T* ET
+BT 1 0 0 1 320.9803 139.2 Tm (22) Tj T* ET
+BT 1 0 0 1 357.498 139.2 Tm (4) Tj T* ET
+BT 1 0 0 1 385.8445 139.2 Tm (5) Tj T* ET
+BT 1 0 0 1 414.1909 139.2 Tm (1) Tj T* ET
+BT 1 0 0 1 442.5374 139.2 Tm (2) Tj T* ET
+BT 1 0 0 1 17.34052 122.4 Tm (3) Tj T* ET
+BT 1 0 0 1 51.35627 122.4 Tm (2) Tj T* ET
+BT 1 0 0 1 79.70272 122.4 Tm (5) Tj T* ET
+BT 1 0 0 1 108.0492 122.4 Tm (1) Tj T* ET
+BT 1 0 0 1 136.3956 122.4 Tm (3) Tj T* ET
+BT 1 0 0 1 167.9094 122.4 Tm (13) Tj T* ET
+BT 1 0 0 1 204.4271 122.4 Tm (3) Tj T* ET
+BT 1 0 0 1 232.7736 122.4 Tm (1) Tj T* ET
+BT 1 0 0 1 261.12 122.4 Tm (2) Tj T* ET
+BT 1 0 0 1 289.4665 122.4 Tm (5) Tj T* ET
+BT 1 0 0 1 320.9803 122.4 Tm (23) Tj T* ET
+BT 1 0 0 1 357.498 122.4 Tm (2) Tj T* ET
+BT 1 0 0 1 385.8445 122.4 Tm (3) Tj T* ET
+BT 1 0 0 1 414.1909 122.4 Tm (5) Tj T* ET
+BT 1 0 0 1 442.5374 122.4 Tm (1) Tj T* ET
+BT 1 0 0 1 17.34052 105.6 Tm (4) Tj T* ET
+BT 1 0 0 1 51.35627 105.6 Tm (2) Tj T* ET
+BT 1 0 0 1 79.70272 105.6 Tm (3) Tj T* ET
+BT 1 0 0 1 108.0492 105.6 Tm (5) Tj T* ET
+BT 1 0 0 1 136.3956 105.6 Tm (4) Tj T* ET
+BT 1 0 0 1 167.9094 105.6 Tm (14) Tj T* ET
+BT 1 0 0 1 204.4271 105.6 Tm (3) Tj T* ET
+BT 1 0 0 1 232.7736 105.6 Tm (1) Tj T* ET
+BT 1 0 0 1 261.12 105.6 Tm (5) Tj T* ET
+BT 1 0 0 1 289.4665 105.6 Tm (4) Tj T* ET
+BT 1 0 0 1 320.9803 105.6 Tm (24) Tj T* ET
+BT 1 0 0 1 357.498 105.6 Tm (3) Tj T* ET
+BT 1 0 0 1 385.8445 105.6 Tm (4) Tj T* ET
+BT 1 0 0 1 414.1909 105.6 Tm (1) Tj T* ET
+BT 1 0 0 1 442.5374 105.6 Tm (5) Tj T* ET
+BT 1 0 0 1 17.34052 88.8 Tm (5) Tj T* ET
+BT 1 0 0 1 51.35627 88.8 Tm (3) Tj T* ET
+BT 1 0 0 1 79.70272 88.8 Tm (3) Tj T* ET
+BT 1 0 0 1 108.0492 88.8 Tm (1) Tj T* ET
+BT 1 0 0 1 136.3956 88.8 Tm (4) Tj T* ET
+BT 1 0 0 1 167.9094 88.8 Tm (15) Tj T* ET
+BT 1 0 0 1 204.4271 88.8 Tm (1) Tj T* ET
+BT 1 0 0 1 232.7736 88.8 Tm (4) Tj T* ET
+BT 1 0 0 1 261.12 88.8 Tm (3) Tj T* ET
+BT 1 0 0 1 289.4665 88.8 Tm (5) Tj T* ET
+BT 1 0 0 1 320.9803 88.8 Tm (25) Tj T* ET
+BT 1 0 0 1 357.498 88.8 Tm (3) Tj T* ET
+BT 1 0 0 1 385.8445 88.8 Tm (5) Tj T* ET
+BT 1 0 0 1 414.1909 88.8 Tm (4) Tj T* ET
+BT 1 0 0 1 442.5374 88.8 Tm (4) Tj T* ET
+BT 1 0 0 1 17.34052 72 Tm (6) Tj T* ET
+BT 1 0 0 1 51.35627 72 Tm (1) Tj T* ET
+BT 1 0 0 1 79.70272 72 Tm (4) Tj T* ET
+BT 1 0 0 1 108.0492 72 Tm (2) Tj T* ET
+BT 1 0 0 1 136.3956 72 Tm (4) Tj T* ET
+BT 1 0 0 1 167.9094 72 Tm (16) Tj T* ET
+BT 1 0 0 1 204.4271 72 Tm (1) Tj T* ET
+BT 1 0 0 1 232.7736 72 Tm (5) Tj T* ET
+BT 1 0 0 1 261.12 72 Tm (4) Tj T* ET
+BT 1 0 0 1 289.4665 72 Tm (3) Tj T* ET
+BT 1 0 0 1 320.9803 72 Tm (26) Tj T* ET
+BT 1 0 0 1 357.498 72 Tm (2) Tj T* ET
+BT 1 0 0 1 385.8445 72 Tm (5) Tj T* ET
+BT 1 0 0 1 414.1909 72 Tm (3) Tj T* ET
+BT 1 0 0 1 442.5374 72 Tm (4) Tj T* ET
+BT 1 0 0 1 17.34052 55.2 Tm (7) Tj T* ET
+BT 1 0 0 1 51.35627 55.2 Tm (4) Tj T* ET
+BT 1 0 0 1 79.70272 55.2 Tm (1) Tj T* ET
+BT 1 0 0 1 108.0492 55.2 Tm (3) Tj T* ET
+BT 1 0 0 1 136.3956 55.2 Tm (4) Tj T* ET
+BT 1 0 0 1 167.9094 55.2 Tm (17) Tj T* ET
+BT 1 0 0 1 204.4271 55.2 Tm (1) Tj T* ET
+BT 1 0 0 1 232.7736 55.2 Tm (4) Tj T* ET
+BT 1 0 0 1 261.12 55.2 Tm (2) Tj T* ET
+BT 1 0 0 1 289.4665 55.2 Tm (5) Tj T* ET
+BT 1 0 0 1 320.9803 55.2 Tm (27) Tj T* ET
+BT 1 0 0 1 357.498 55.2 Tm (3) Tj T* ET
+BT 1 0 0 1 385.8445 55.2 Tm (4) Tj T* ET
+BT 1 0 0 1 414.1909 55.2 Tm (5) Tj T* ET
+BT 1 0 0 1 442.5374 55.2 Tm (4) Tj T* ET
+BT 1 0 0 1 17.34052 38.4 Tm (8) Tj T* ET
+BT 1 0 0 1 51.35627 38.4 Tm (2) Tj T* ET
+BT 1 0 0 1 79.70272 38.4 Tm (4) Tj T* ET
+BT 1 0 0 1 108.0492 38.4 Tm (1) Tj T* ET
+BT 1 0 0 1 136.3956 38.4 Tm (3) Tj T* ET
+BT 1 0 0 1 167.9094 38.4 Tm (18) Tj T* ET
+BT 1 0 0 1 204.4271 38.4 Tm (1) Tj T* ET
+BT 1 0 0 1 232.7736 38.4 Tm (3) Tj T* ET
+BT 1 0 0 1 261.12 38.4 Tm (4) Tj T* ET
+BT 1 0 0 1 289.4665 38.4 Tm (2) Tj T* ET
+BT 1 0 0 1 320.9803 38.4 Tm (28) Tj T* ET
+BT 1 0 0 1 357.498 38.4 Tm (3) Tj T* ET
+BT 1 0 0 1 385.8445 38.4 Tm (4) Tj T* ET
+BT 1 0 0 1 414.1909 38.4 Tm (1) Tj T* ET
+BT 1 0 0 1 442.5374 38.4 Tm (5) Tj T* ET
+BT 1 0 0 1 17.34052 21.6 Tm (9) Tj T* ET
+BT 1 0 0 1 51.35627 21.6 Tm (3) Tj T* ET
+BT 1 0 0 1 79.70272 21.6 Tm (2) Tj T* ET
+BT 1 0 0 1 108.0492 21.6 Tm (5) Tj T* ET
+BT 1 0 0 1 136.3956 21.6 Tm (1) Tj T* ET
+BT 1 0 0 1 167.9094 21.6 Tm (19) Tj T* ET
+BT 1 0 0 1 204.4271 21.6 Tm (2) Tj T* ET
+BT 1 0 0 1 232.7736 21.6 Tm (3) Tj T* ET
+BT 1 0 0 1 261.12 21.6 Tm (5) Tj T* ET
+BT 1 0 0 1 289.4665 21.6 Tm (1) Tj T* ET
+BT 1 0 0 1 320.9803 21.6 Tm (29) Tj T* ET
+BT 1 0 0 1 357.498 21.6 Tm (4) Tj T* ET
+BT 1 0 0 1 385.8445 21.6 Tm (2) Tj T* ET
+BT 1 0 0 1 414.1909 21.6 Tm (1) Tj T* ET
+BT 1 0 0 1 442.5374 21.6 Tm (5) Tj T* ET
+BT 1 0 0 1 14.83852 4.8 Tm (10) Tj T* ET
+BT 1 0 0 1 51.35627 4.8 Tm (1) Tj T* ET
+BT 1 0 0 1 79.70272 4.8 Tm (5) Tj T* ET
+BT 1 0 0 1 108.0492 4.8 Tm (4) Tj T* ET
+BT 1 0 0 1 136.3956 4.8 Tm (2) Tj T* ET
+BT 1 0 0 1 167.9094 4.8 Tm (20) Tj T* ET
+BT 1 0 0 1 204.4271 4.8 Tm (3) Tj T* ET
+BT 1 0 0 1 232.7736 4.8 Tm (2) Tj T* ET
+BT 1 0 0 1 261.12 4.8 Tm (1) Tj T* ET
+BT 1 0 0 1 289.4665 4.8 Tm (4) Tj T* ET
+BT 1 0 0 1 320.9803 4.8 Tm (30) Tj T* ET
+BT 1 0 0 1 357.498 4.8 Tm (2) Tj T* ET
+BT 1 0 0 1 385.8445 4.8 Tm (3) Tj T* ET
+BT 1 0 0 1 414.1909 4.8 Tm (5) Tj T* ET
+BT 1 0 0 1 442.5374 4.8 Tm (2) Tj T* ET
+q
+1 J
+1 j
+.6 .6 .6 RG
+.5 w
+n 0 184.8 m 459.2126 184.8 l S
+n 0 0 m 459.2126 0 l S
+n 0 0 m 0 184.8 l S
+n 459.2126 0 m 459.2126 184.8 l S
+n 0 168 m 459.2126 168 l S
+n 0 151.2 m 459.2126 151.2 l S
+n 0 134.4 m 459.2126 134.4 l S
+n 0 117.6 m 459.2126 117.6 l S
+n 0 100.8 m 459.2126 100.8 l S
+n 0 84 m 459.2126 84 l S
+n 0 67.2 m 459.2126 67.2 l S
+n 0 50.4 m 459.2126 50.4 l S
+n 0 33.6 m 459.2126 33.6 l S
+n 0 16.8 m 459.2126 16.8 l S
+n 39.68504 0 m 39.68504 184.8 l S
+n 68.0315 0 m 68.0315 184.8 l S
+n 96.37795 0 m 96.37795 184.8 l S
+n 124.7244 0 m 124.7244 184.8 l S
+n 153.0709 0 m 153.0709 184.8 l S
+n 192.7559 0 m 192.7559 184.8 l S
+n 221.1024 0 m 221.1024 184.8 l S
+n 249.4488 0 m 249.4488 184.8 l S
+n 277.7953 0 m 277.7953 184.8 l S
+n 306.1417 0 m 306.1417 184.8 l S
+n 345.8268 0 m 345.8268 184.8 l S
+n 374.1732 0 m 374.1732 184.8 l S
+n 402.5197 0 m 402.5197 184.8 l S
+n 430.8661 0 m 430.8661 184.8 l S
+0 0 0 RG
+1.2 w
+n 153.0709 0 m 153.0709 184.8 l S
+n 306.1417 0 m 306.1417 184.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 51.35433 551.7354 cm
+Q
+q
+1 0 0 1 51.35433 525.7354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Solutions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 507.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (1\(A\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (210) Tj /F1 9 Tf ( - Going: 15 ways. Returning by a different bus: 14 ways. 15 \327 14 = 210.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 493.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (1\(B\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (132) Tj /F1 9 Tf ( - Going: 12 ways. Returning by a different bus: 11 ways. 12 \327 11 = 132.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 479.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (1\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (56) Tj /F1 9 Tf ( - Going: 8 ways. Returning by a different bus: 7 ways. 8 \327 7 = 56.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 465.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (1\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (182) Tj /F1 9 Tf ( - Going: 14 ways. Returning by a different bus: 13 ways. 14 \327 13 = 182.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 460.7354 cm
+Q
+q
+1 0 0 1 51.35433 448.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (2\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (120) Tj /F1 9 Tf ( - Posts are distinct, so arrangements: 6P3 = 6 \327 5 \327 4 = 120.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 434.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (2\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (20) Tj /F1 9 Tf ( - Posts are distinct, so arrangements: 5P2 = 5 \327 4 = 20.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 420.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (2\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (840) Tj /F1 9 Tf ( - Posts are distinct, so arrangements: 7P4 = 7 \327 6 \327 5 \327 4 = 840.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 406.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (2\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (336) Tj /F1 9 Tf ( - Posts are distinct, so arrangements: 8P3 = 8 \327 7 \327 6 = 336.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 401.7354 cm
+Q
+q
+1 0 0 1 51.35433 389.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (3\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (1260) Tj /F1 9 Tf ( - Principal: 36 ways; vice principal from the rest: 35 ways. 36 \327 35 = 1260.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 375.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (3\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (2256) Tj /F1 9 Tf ( - Principal: 48 ways; vice principal from the rest: 47 ways. 48 \327 47 = 2256.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 361.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (3\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (756) Tj /F1 9 Tf ( - Principal: 28 ways; vice principal from the rest: 27 ways. 28 \327 27 = 756.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 347.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (3\(D\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (1560) Tj /F1 9 Tf ( - Principal: 40 ways; vice principal from the rest: 39 ways. 40 \327 39 = 1560.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 342.7354 cm
+Q
+q
+1 0 0 1 51.35433 330.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (4\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (15) Tj /F1 9 Tf ( - Each note is taken or not: 2) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( - 1 \(empty selection removed\) = 15.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 316.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (4\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (15) Tj /F1 9 Tf ( - 2) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( - 1 = 15.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 302.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (4\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (31) Tj /F1 9 Tf ( - 2) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( - 1 = 31.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 288.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (4\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (15) Tj /F1 9 Tf ( - 2) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( - 1 = 15.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 283.7354 cm
+Q
+q
+1 0 0 1 51.35433 271.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (5\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (60) Tj /F1 9 Tf ( - Odd digits: 1, 3, 5, 7, 9 \(no zero problem\). 5 \327 4 \327 3 = 60.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 245.7354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (5\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (60) Tj /F1 9 Tf ( \206 - Book method: ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 5 \327 4 \327 3 = 60. Strictly, the hundreds digit cannot be 0, which gives 4 \327 4 \327 3 = 48 \(not) Tj T* 14 0 Td (among the options\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 231.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (5\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (120) Tj /F1 9 Tf ( - 5 \327 4 \327 3 \327 2 = 120.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 205.7354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (5\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (120) Tj /F1 9 Tf ( \206 - Book method: 5 \327 4 \327 3 \327 2 = 120. Strictly, excluding a leading 0 gives 4 \327 4 \327 3 \327 2 = 96 \(not among the) Tj T* 14 0 Td (options\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 200.7354 cm
+Q
+q
+1 0 0 1 51.35433 188.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (6\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (60) Tj /F1 9 Tf ( - Units digit must be 5. Remaining 3 places from the other 5 digits: 5 \327 4 \327 3 = 60.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 174.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td -0.013454 Tw 12 TL /F2 9 Tf 0 0 0 rg (6\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (24) Tj /F1 9 Tf ( \206 - Units digit 5; other 3 places from the 4 remaining digits: 4 \327 3 \327 2 = 24. \(Option 4 is hard to read in the scan.\)) Tj T* 0 Tw 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 148.7354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (6\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (20) Tj /F1 9 Tf ( \206 - Units digit 5; other 3 places from the 6 remaining digits: 6 \327 5 \327 4 = 120. The book key lists option 2, which) Tj T* 14 0 Td (does not match the printed options.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 134.7354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (6\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (60) Tj /F1 9 Tf ( - Units digit 5; other 3 places from the 5 remaining digits: 5 \327 4 \327 3 = 60.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 129.7354 cm
+Q
+q
+1 0 0 1 51.35433 105.7354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (7\(A\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (243) Tj /F1 9 Tf ( - Thousands digit is non-zero: 9 ways. Choose 2 of the other 3 places for zeros: 3 ways. The remaining place:) Tj T* 14 0 Td (9 ways. 9 \327 3 \327 9 = 243.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 91.73543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (7\(B\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (9) Tj /F1 9 Tf ( - Only the first digit is non-zero: 9 numbers \(100, 200, ..., 900\).) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 77.73543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (7\(C\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (9) Tj /F1 9 Tf ( - 10, 20, ..., 90: 9 numbers.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 63.73543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (7\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (9) Tj /F1 9 Tf ( \206 - 1000, 2000, ..., 9000: 9 numbers. \(Option 4 is hard to read in the scan.\)) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 58.73543 cm
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 295.4138 34.01575 Tm (9) Tj T* ET
+q
+1 0 0 1 51.35433 766.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (8\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (420) Tj /F1 9 Tf ( - Units digit 0: 6 \327 5 \327 4 = 120. Units digit a non-zero even \(3 choices\): thousands digit 5 ways \(not 0, not the) Tj T* 14 0 Td (units digit\), then 5 \327 4 for the middle places: 3 \327 5 \327 5 \327 4 = 300. Total = 120 + 300 = 420.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 740.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (8\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (420) Tj /F1 9 Tf ( - Units digit 0: 6 \327 5 \327 4 = 120. Units digit a non-zero even \(3 choices\): thousands digit 5 ways \(not 0, not the) Tj T* 14 0 Td (units digit\), then 5 \327 4 for the middle places: 3 \327 5 \327 5 \327 4 = 300. Total = 120 + 300 = 420.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 714.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (8\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (930) Tj /F1 9 Tf ( - Units digit 0: 7 \327 6 \327 5 = 210. Units digit a non-zero even \(4 choices\): thousands digit 6 ways \(not 0, not the) Tj T* 14 0 Td (units digit\), then 6 \327 5 for the middle places: 4 \327 6 \327 6 \327 5 = 720. Total = 210 + 720 = 930.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 688.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (8\(D\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (750) Tj /F1 9 Tf ( - Units digit 0: 7 \327 6 \327 5 = 210. Units digit a non-zero even \(3 choices\): thousands digit 6 ways \(not 0, not the) Tj T* 14 0 Td (units digit\), then 6 \327 5 for the middle places: 3 \327 6 \327 6 \327 5 = 540. Total = 210 + 540 = 750.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 683.5354 cm
+Q
+q
+1 0 0 1 51.35433 671.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (9\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (840) Tj /F1 9 Tf ( - Between 1000 and 10,000 means 4-digit numbers. ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 7 \327 6 \327 5 \327 4 = 840.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 645.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (9\(B\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (6720) Tj /F1 9 Tf ( \206 - 4-digit numbers from 8 digits: ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 8 \327 7 \327 6 \327 5 = 1680. The book key points to option 2 \(printed 6720\),) Tj T* 14 0 Td (which does not match.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 631.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (9\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (2520) Tj /F1 9 Tf ( - 5-digit numbers from 7 digits: ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( = 7 \327 6 \327 5 \327 4 \327 3 = 2520.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 617.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (9\(D\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (360) Tj /F1 9 Tf ( - 4-digit numbers from 6 digits: ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 6 \327 5 \327 4 \327 3 = 360.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 612.5354 cm
+Q
+q
+1 0 0 1 51.35433 600.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (10\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (21) Tj /F1 9 Tf ( - n\(n-1\)/2 = 210, so n\(n-1\) = 420 = 21 \327 20. n = 21.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 586.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (10\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (23) Tj /F1 9 Tf ( - n\(n-1\)/2 = 253, so n\(n-1\) = 506 = 23 \327 22. n = 23.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 572.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (10\(C\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (30) Tj /F1 9 Tf ( - n\(n-1\)/2 = 435, so n\(n-1\) = 870 = 30 \327 29. n = 30.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 558.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (10\(D\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (18) Tj /F1 9 Tf ( - n\(n-1\)/2 = 153, so n\(n-1\) = 306 = 18 \327 17. n = 18.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 553.5354 cm
+Q
+q
+1 0 0 1 51.35433 541.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (11\(A\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (11!/8) Tj /F1 9 Tf ( - 11 letters with M, A, T each repeated twice: 11!/\(2! 2! 2!\) = 11!/8.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 527.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (11\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (13!/4) Tj /F1 9 Tf ( - 13 letters with A and P each repeated twice: 13!/\(2! 2!\) = 13!/4.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 513.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (11\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (10!/24) Tj /F1 9 Tf ( - 10 letters: E twice, Y twice, D three times: 10!/\(2! 2! 3!\) = 10!/24.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 499.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (11\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (7!/4) Tj /F1 9 Tf ( - 7 letters: O twice, E twice: 7!/\(2! 2!\) = 7!/4.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 494.5354 cm
+Q
+q
+1 0 0 1 51.35433 482.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (12\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (1800) Tj /F1 9 Tf ( - Total = 7!/2! = 2520. Both A together: 6! = 720. Not together = 2520 - 720 = 1800.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 468.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (12\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (240) Tj /F1 9 Tf ( - Total = 6!/2! = 360. Together: 5! = 120. Not together = 360 - 120 = 240.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 454.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (12\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (240) Tj /F1 9 Tf ( - Total = 6!/2! = 360. Together: 5! = 120. Not together = 240.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 440.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (12\(D\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (15120) Tj /F1 9 Tf ( - Total = 8!/2! = 20160. Together: 7! = 5040. Not together = 20160 - 5040 = 15120.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 435.5354 cm
+Q
+q
+1 0 0 1 51.35433 411.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td -0.089202 Tw 12 TL /F2 9 Tf 0 0 0 rg (13\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (144) Tj /F1 9 Tf ( - 7 letters, even places = 2, 4, 6 \(3 places\). Vowels A, I, E: 3! = 6. Consonants R, T, C, L in the other 4 places:) Tj T* 0 Tw 14 0 Td (4! = 24. 6 \327 24 = 144.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 397.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (13\(B\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (144) Tj /F1 9 Tf ( - 7 letters, 3 even places. Vowels A, I, O: 3! = 6. Consonants R, N, B, W: 4! = 24. 6 \327 24 = 144.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 383.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (13\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (36) Tj /F1 9 Tf ( - 6 letters, 3 even places. Vowels O, I, E: 3! = 6. Consonants M, B, L: 3! = 6. 6 \327 6 = 36.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 357.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (13\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (720) Tj /F1 9 Tf ( - 7 letters, 3 even places. Vowels A, E in 2 of the 3 even places: ) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts (P) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 6. Five consonants in the remaining 5) Tj T* 14 0 Td (places: 5! = 120. 6 \327 120 = 720.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 352.5354 cm
+Q
+q
+1 0 0 1 51.35433 340.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (14\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (720) Tj /F1 9 Tf ( - Vowels E, A, I form one block: 5 units ) Tj /F3 9 Tf 12 TL (\256) Tj /F1 9 Tf 12 TL ( 5! = 120. Vowels inside the block: 3! = 6. 120 \327 6 = 720.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 326.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (14\(B\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (36) Tj /F1 9 Tf ( - Vowels A, E, A form a block; with P, P, R that is 4 units: 4!/2! = 12. Inside the block: 3!/2! = 3. 12 \327 3 = 36.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 300.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (14\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (10080) Tj /F1 9 Tf ( - Vowels I, A form a block; with 6 consonants that is 7 units: 7! = 5040. Inside the block: 2! = 2. 5040 \327 2 =) Tj T* 14 0 Td (10080.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 274.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td -0.060565 Tw 12 TL /F2 9 Tf 0 0 0 rg (14\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (1440) Tj /F1 9 Tf ( - Vowels A, I, A, E form a block; with L, M, N, T that is 5 units: 5! = 120. Inside the block: 4!/2! = 12. 120 \327 12) Tj T* 0 Tw 14 0 Td (= 1440.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 269.5354 cm
+Q
+q
+1 0 0 1 51.35433 257.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (15\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (5) Tj /F2 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( - Each letter can go into any of the 5 boxes, so the number of ways = 5) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 243.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (15\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (4) Tj /F2 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( - Each letter can go into any of the 4 boxes, so the number of ways = 4) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 229.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (15\(C\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (3) Tj /F2 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( - Each letter can go into any of the 3 boxes, so the number of ways = 3) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 215.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (15\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (6) Tj /F2 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts ( - Each letter can go into any of the 6 boxes, so the number of ways = 6) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 210.5354 cm
+Q
+q
+1 0 0 1 51.35433 186.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td -0.02511 Tw 12 TL /F2 9 Tf 0 0 0 rg (16\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (210) Tj /F1 9 Tf ( \206 - ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 35 \327 6 = 210. \(Book key counts selections only; arranging the letters as well would multiply by) Tj T* 0 Tw 14 0 Td (the factorial of the word length.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 160.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (16\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (560) Tj /F1 9 Tf ( \206 - ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 56 \327 10 = 560. \(Book key counts selections only; arranging the letters as well would multiply) Tj T* 14 0 Td (by the factorial of the word length.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 134.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td -0.02511 Tw 12 TL /F2 9 Tf 0 0 0 rg (16\(C\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (140) Tj /F1 9 Tf ( \206 - ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 35 \327 4 = 140. \(Book key counts selections only; arranging the letters as well would multiply by) Tj T* 0 Tw 14 0 Td (the factorial of the word length.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 108.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (16\(D\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (560) Tj /F1 9 Tf ( \206 - ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 56 \327 10 = 560. \(Book key counts selections only; arranging the letters as well would multiply) Tj T* 14 0 Td (by the factorial of the word length.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 103.5354 cm
+Q
+q
+1 0 0 1 51.35433 91.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (17\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (56) Tj /F1 9 Tf ( \206 - ) Tj /F1 7.2 Tf 4.5 Ts (12) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( + 1 = 66 - 10 + 1 = 57. The book key lists option 1 \(printed 56\), which does not match.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 77.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (17\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (64) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (13) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( + 1 = 78 - 15 + 1 = 64.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 63.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (17\(C\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (36) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (10) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( + 1 = 45 - 10 + 1 = 36.) Tj T* 14 0 Td ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 293.1898 34.01575 Tm (10) Tj T* ET
+q
+1 0 0 1 51.35433 778.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (17\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (69) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (13) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( + 1 = 78 - 10 + 1 = 69.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 773.5354 cm
+Q
+q
+1 0 0 1 51.35433 761.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (18\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (155) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (11) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 165 - 10 = 155.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 747.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (18\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (266) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (13) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 286 - 20 = 266.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 733.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (18\(C\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (210) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (12) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 220 - 10 = 210.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 719.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (18\(D\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (354) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (14) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 364 - 10 = 354.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 714.5354 cm
+Q
+q
+1 0 0 1 51.35433 702.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (19\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (54) Tj /F1 9 Tf ( - n\(n-3\)/2 = 12 \327 9/2 = 54.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 688.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (19\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (77) Tj /F1 9 Tf ( - n\(n-3\)/2 = 14 \327 11/2 = 77.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 674.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (19\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (104) Tj /F1 9 Tf ( - n\(n-3\)/2 = 16 \327 13/2 = 104.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 660.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (19\(D\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (90) Tj /F1 9 Tf ( - n\(n-3\)/2 = 15 \327 12/2 = 90.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 655.5354 cm
+Q
+q
+1 0 0 1 51.35433 643.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (20\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (246) Tj /F1 9 Tf ( - Total - no lady: ) Tj /F1 7.2 Tf 4.5 Ts (10) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( = 252 - 6 = 246.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 629.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (20\(B\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (65) Tj /F1 9 Tf ( - Total - no lady: ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 70 - 5 = 65.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 615.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (20\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (771) Tj /F1 9 Tf ( - Total - no lady: ) Tj /F1 7.2 Tf 4.5 Ts (12) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( = 792 - 21 = 771.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 601.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (20\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (209) Tj /F1 9 Tf ( - Total - no lady: ) Tj /F1 7.2 Tf 4.5 Ts (10) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( = 210 - 1 = 209.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 596.5354 cm
+Q
+q
+1 0 0 1 51.35433 584.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (21\(A\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (756) Tj /F1 9 Tf ( - 3B+2G: 35 \327 15 = 525. 4B+1G: 35 \327 6 = 210. 5B: 21. Total = 525 + 210 + 21 = 756.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 570.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (21\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (4830) Tj /F1 9 Tf ( - Total ) Tj /F1 7.2 Tf 4.5 Ts (15) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( = 5005. Subtract 0 boys: ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( = 7, and 1 boy: 8 \327 ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( = 8 \327 21 = 168. 5005 - 7 - 168 = 4830.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 556.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (21\(C\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (80) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (9) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 84 - 4 = 80.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 542.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (21\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (265) Tj /F1 9 Tf ( - Total ) Tj /F1 7.2 Tf 4.5 Ts (11) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 330. Subtract 0 boys: ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 5; 1 boy: 6 \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 60. 330 - 5 - 60 = 265.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 537.5354 cm
+Q
+q
+1 0 0 1 51.35433 525.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (22\(A\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (2002) Tj /F1 9 Tf ( - Choose the other 9 from 14: ) Tj /F1 7.2 Tf 4.5 Ts (14) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (9) Tj /F1 9 Tf 0 Ts ( = 2002.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 511.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (22\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (715) Tj /F1 9 Tf ( - Choose the other 9 from 13: ) Tj /F1 7.2 Tf 4.5 Ts (13) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (9) Tj /F1 9 Tf 0 Ts ( = 715.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 497.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (22\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (5005) Tj /F1 9 Tf ( - Choose the other 9 from 15: ) Tj /F1 7.2 Tf 4.5 Ts (15) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (9) Tj /F1 9 Tf 0 Ts ( = 5005.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 483.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (22\(D\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (11440) Tj /F1 9 Tf ( - Choose the other 9 from 16: ) Tj /F1 7.2 Tf 4.5 Ts (16) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (9) Tj /F1 9 Tf 0 Ts ( = 11440.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 478.5354 cm
+Q
+q
+1 0 0 1 51.35433 466.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (23\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (5040) Tj /F1 9 Tf ( - Circular arrangement: \(8-1\)! = 7! = 5040.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 452.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (23\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (720) Tj /F1 9 Tf ( - Circular arrangement: \(7-1\)! = 6! = 720.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 438.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (23\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (40320) Tj /F1 9 Tf ( - Circular arrangement: \(9-1\)! = 8! = 40320.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 424.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (23\(D\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (120) Tj /F1 9 Tf ( - Circular arrangement: \(6-1\)! = 5! = 120.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 419.5354 cm
+Q
+q
+1 0 0 1 51.35433 395.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (24\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (21) Tj /F1 9 Tf ( \206 - Book method: \(1/2\) \327 ) Tj /F1 7.2 Tf 4.5 Ts (11) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( / 11 = \(1/2\) \327 462/11 = 21. \(Counting necklaces that equal their own mirror) Tj T* 14 0 Td (image exactly gives 26, which is not among the options.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 369.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (24\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (7) Tj /F1 9 Tf ( \206 - Book method: \(1/2\) \327 ) Tj /F1 7.2 Tf 4.5 Ts (9) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( / 9 = \(1/2\) \327 126/9 = 7. \(Counting necklaces that equal their own mirror image) Tj T* 14 0 Td (exactly gives 10, which is not among the options.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 343.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (24\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (15) Tj /F1 9 Tf ( \206 - Book method: \(1/2\) \327 ) Tj /F1 7.2 Tf 4.5 Ts (11) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( / 11 = \(1/2\) \327 330/11 = 15. \(Counting necklaces that equal their own mirror) Tj T* 14 0 Td (image exactly gives 20, which is not among the options.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 317.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (24\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (7) Tj /F1 9 Tf ( \206 - Book method: \(1/2\) \327 ) Tj /F1 7.2 Tf 4.5 Ts (9) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( / 9 = \(1/2\) \327 126/9 = 7. \(Counting necklaces that equal their own mirror image) Tj T* 14 0 Td (exactly gives 10, which is not among the options.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 312.5354 cm
+Q
+q
+1 0 0 1 51.35433 300.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (25\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (2000) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 20 \327 10 \327 10 = 2000.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 286.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (25\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (15750) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( = 70 \327 15 \327 15 = 15750.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 272.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (25\(C\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (1500) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 15 \327 10 \327 10 = 1500.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 258.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (25\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (14000) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( = 35 \327 20 \327 20 = 14000.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 253.5354 cm
+Q
+q
+1 0 0 1 51.35433 241.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (26\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (441) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 21 \327 21 = 441.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 227.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (26\(B\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (100) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 10 \327 10 = 100.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 213.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (26\(C\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (225) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 15 \327 15 = 225.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 199.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (26\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (784) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 28 \327 28 = 784.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 194.5354 cm
+Q
+q
+1 0 0 1 51.35433 182.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (27\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (12!/\(4!\)) Tj /F2 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( - Each group gets 4 books: 12!/\(4! 4! 4!\) = 12!/\(4!\)) Tj /F1 7.2 Tf 4.5 Ts (3) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 168.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (27\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (15!/\(3!\)) Tj /F2 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( - Each group gets 3 books: 15!/\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 154.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (27\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (14!/\(7!\)) Tj /F2 7.2 Tf 4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( - Each group gets 7 books: 14!/\(7! 7!\) = 14!/\(7!\)) Tj /F1 7.2 Tf 4.5 Ts (2) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 140.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (27\(D\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (12!/\(3!\)) Tj /F2 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( - Each group gets 3 books: 12!/\(3!\)) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 135.5354 cm
+Q
+q
+1 0 0 1 51.35433 123.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (28\(A\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (462) Tj /F1 9 Tf ( - \(4R,2N\): ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 350 + \(5R,1N\): ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (1) Tj /F1 9 Tf 0 Ts ( = 105 + \(6R,0N\): ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (5) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (0) Tj /F1 9 Tf 0 Ts ( = 7. Total = 462.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 109.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (28\(B\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (186) Tj /F1 9 Tf ( - \(3R,2N\): ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (3) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 120 + \(4R,1N\): ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (4) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (1) Tj /F1 9 Tf 0 Ts ( = 60 + \(5R,0N\): ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (0) Tj /F1 9 Tf 0 Ts ( = 6. Total = 186.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 95.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (28\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (1016) Tj /F1 9 Tf ( - \(5R,2N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 840 + \(6R,1N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (1) Tj /F1 9 Tf 0 Ts ( = 168 + \(7R,0N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (7) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (6) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (0) Tj /F1 9 Tf 0 Ts ( = 8. Total = 1016.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 81.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (28\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (1380) Tj /F1 9 Tf ( - \(5R,2N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (5) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 1176 + \(6R,1N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (6) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (1) Tj /F1 9 Tf 0 Ts ( = 196 + \(7R,0N\): ) Tj /F1 7.2 Tf 4.5 Ts (8) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (7) Tj /F1 9 Tf 0 Ts ( \327 ) Tj /F1 7.2 Tf 4.5 Ts (7) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (0) Tj /F1 9 Tf 0 Ts ( = 8. Total = 1380.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 76.53543 cm
+Q
+q
+1 0 0 1 51.35433 64.53543 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (29\(A\).) Tj /F1 9 Tf ( \(4\) ) Tj /F2 9 Tf (2 x 6! x 6!) Tj /F1 9 Tf ( - Two patterns \(girl first or boy first\) \327 6! ways for girls \327 6! ways for boys = 2 \327 6! \327 6!.) Tj T* 14 0 Td ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 293.1898 34.01575 Tm (11) Tj T* ET
+q
+1 0 0 1 51.35433 778.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (29\(B\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (2 x 7! x 7!) Tj /F1 9 Tf ( - Two patterns \(girl first or boy first\) \327 7! ways for girls \327 7! ways for boys = 2 \327 7! \327 7!.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 764.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (29\(C\).) Tj /F1 9 Tf ( \(1\) ) Tj /F2 9 Tf (2 x 5! x 5!) Tj /F1 9 Tf ( - Two patterns \(girl first or boy first\) \327 5! ways for girls \327 5! ways for boys = 2 \327 5! \327 5!.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 750.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (29\(D\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (2 x 8! x 8!) Tj /F1 9 Tf ( - Two patterns \(girl first or boy first\) \327 8! ways for girls \327 8! ways for boys = 2 \327 8! \327 8!.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 745.5354 cm
+Q
+q
+1 0 0 1 51.35433 721.5354 cm
+q
+BT 1 0 0 1 14 15 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (30\(A\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (768) Tj /F1 9 Tf ( - White square: 32 ways. Its row and column contain 4 + 4 = 8 black squares, leaving 32 - 8 = 24. 32 \327 24 =) Tj T* 14 0 Td (768.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 707.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (30\(B\).) Tj /F1 9 Tf ( \(3\) ) Tj /F2 9 Tf (256) Tj /F1 9 Tf ( - White square: 32 ways; black squares in its row or column: 8. 32 \327 8 = 256.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 693.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (30\(C\).) Tj /F1 9 Tf ( \(5\) ) Tj /F2 9 Tf (15872) Tj /F1 9 Tf ( - ) Tj /F1 7.2 Tf 4.5 Ts (32) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( \327 32 = 496 \327 32 = 15872.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 679.5354 cm
+q
+BT 1 0 0 1 14 3 Tm -14 0 Td 12 TL /F2 9 Tf 0 0 0 rg (30\(D\).) Tj /F1 9 Tf ( \(2\) ) Tj /F2 9 Tf (192) Tj /F1 9 Tf ( - Each row has 4 white and 4 black squares: 4 \327 ) Tj /F1 7.2 Tf 4.5 Ts (4) Tj /F1 9 Tf 0 Ts (C) Tj /F1 7.2 Tf -4.5 Ts (2) Tj /F1 9 Tf 0 Ts ( = 24 per row. 8 rows \327 24 = 192.) Tj T* 14 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 674.5354 cm
+Q
+q
+1 0 0 1 51.35433 666.5354 cm
+Q
+q
+1 0 0 1 51.35433 640.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Notes on items marked \206) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 623.0354 cm
+q
+BT 1 0 0 1 10 3 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (5\(B\), 5\(D\):) Tj /F1 8.5 Tf ( the book key ignores the rule that a leading digit cannot be 0; the strictly correct values are 48 and 96.) Tj T* 10 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 598.0354 cm
+q
+BT 1 0 0 1 10 14.5 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (6\(B\), 6\(C\), 7\(D\):) Tj /F1 8.5 Tf ( the printed options are hard to read in the scan; values shown are computed. For 6\(C\) the book key \(option 2\)) Tj T* 10 0 Td (does not match the computed 120.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 584.5354 cm
+q
+BT 1 0 0 1 10 3 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (9\(B\):) Tj /F1 8.5 Tf ( 8P4 = 1680, but the book key points to a printed option of 6720.) Tj T* 10 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 571.0354 cm
+q
+BT 1 0 0 1 10 3 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (16\(A\)-\(D\):) Tj /F1 8.5 Tf ( the book key counts selections only \(no arrangement of the letters\).) Tj T* 10 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 557.5354 cm
+q
+BT 1 0 0 1 10 3 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (17\(A\):) Tj /F1 8.5 Tf ( computed 57; the book key lists option 1 \(printed 56\).) Tj T* 10 0 Td ET
+Q
+Q
+q
+1 0 0 1 51.35433 532.5354 cm
+q
+BT 1 0 0 1 10 14.5 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (24\(A\)-\(D\):) Tj /F1 8.5 Tf ( the book halves the number of rotation-distinct necklaces. A strict count of necklaces that can be flipped over gives 26,) Tj T* 10 0 Td (10, 20 and 10 respectively.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 507.5354 cm
+q
+BT 1 0 0 1 10 14.5 Tm -10 0 Td 11.5 TL /F1 8.5 Tf 0 0 0 rg (\177 ) Tj /F2 8.5 Tf (27\(A\)-\(D\):) Tj /F1 8.5 Tf ( the key treats the groups as distinguishable \(books divided ) Tj /F4 8.5 Tf (among) Tj /F1 8.5 Tf ( groups\). If the groups were identical, divide by the) Tj T* 10 0 Td (factorial of the number of groups.) Tj T* ET
+Q
+Q
+ 
+

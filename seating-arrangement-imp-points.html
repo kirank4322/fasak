@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seating Arrangement: Important Points</title>
+<style>
+:root{
+  --bg:#F3F6F9; --surface:#FFFFFF; --ink:#1B2740; --muted:#5B6783; --line:#DCE3EC;
+  --seat:#E6ECF3; --seat-line:#B9C5D6;
+  --a:#1B2740; --b:#0E8A8C; --c:#D9822B; --d:#7A5BC7;
+  --accent:#0E8A8C; --accent-soft:#DDF1F1; --warn:#B4452F; --warn-soft:#FBE6E0; --ok-soft:#E3F3E6;
+  --shadow:0 1px 2px rgba(27,39,64,.06);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1624; --surface:#172033; --ink:#E8EDF6; --muted:#9AA7C0; --line:#2A3650;
+    --seat:#212C44; --seat-line:#3C4B6B;
+    --a:#E8EDF6; --b:#3CC3C5; --c:#F0A458; --d:#A68CF0;
+    --accent:#3CC3C5; --accent-soft:#143A40; --warn:#F08C78; --warn-soft:#3A2420; --ok-soft:#173326;
+    --shadow:none; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1624; --surface:#172033; --ink:#E8EDF6; --muted:#9AA7C0; --line:#2A3650;
+  --seat:#212C44; --seat-line:#3C4B6B;
+  --a:#E8EDF6; --b:#3CC3C5; --c:#F0A458; --d:#A68CF0;
+  --accent:#3CC3C5; --accent-soft:#143A40; --warn:#F08C78; --warn-soft:#3A2420; --ok-soft:#173326;
+  --shadow:none; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 80px}
+
+header.top{padding:56px 0 24px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em;font-weight:750}
+.lead{max-width:60ch;color:var(--muted);margin:0 0 24px;font-size:1.05rem}
+
+.hero-strip{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:18px;background:var(--surface);
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.hero-note{flex-basis:100%;font-size:.92rem;color:var(--muted);margin:6px 0 0}
+
+nav{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);
+  margin:0 -20px 8px;padding-left:20px;padding-right:20px}
+nav .row{display:flex;gap:8px;overflow-x:auto;align-items:center;scrollbar-width:thin}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.9rem;font-weight:600;
+  padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.theme{margin-left:auto;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600;color:var(--muted);
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+
+section{margin-top:44px}
+h2{font-size:1.5rem;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 20px;max-width:62ch}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.card.wide{grid-column:1/-1}
+.card h3{margin:0 0 4px;font-size:1.05rem;line-height:1.35}
+.card p{margin:6px 0 0}
+.note{color:var(--muted);font-size:.93rem}
+.sep{height:1px;background:var(--line);margin:14px 0}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);margin-right:6px;vertical-align:middle}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+
+/* seat strip */
+.strip{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0 2px}
+.strip .lab{font-size:.82rem;color:var(--muted);margin-left:10px}
+.seat{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:1rem;
+  background:var(--seat);border:1.5px dashed var(--seat-line);color:transparent;flex:none}
+.seat.p{border:1.5px solid transparent;color:#fff}
+.seat.pA{background:var(--a);color:var(--bg)}
+.seat.pB{background:var(--b)}
+.seat.pC{background:var(--c)}
+.seat.pD{background:var(--d)}
+.seat.pX{background:var(--muted)}
+.arrow{font-size:1.1rem;color:var(--muted);margin-left:6px}
+.alt{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.8rem;margin:4px 0}
+.alt::before,.alt::after{content:"";height:1px;flex:1;background:var(--line);max-width:60px}
+
+.rule{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin-top:14px}
+.rule b{color:var(--accent)}
+.formula{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:.95rem}
+
+/* chips */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{min-width:38px;height:38px;border-radius:9px;display:grid;place-items:center;padding:0 8px;font-weight:700;
+  background:var(--seat);color:var(--muted);border:1.5px solid transparent}
+.chip.on{background:var(--b);color:#fff}
+.chip.edge{background:transparent;border:1.5px dashed var(--warn);color:var(--warn)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:14px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+
+/* keyword rules */
+.kw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+@media (max-width:760px){.kw{grid-template-columns:1fr}}
+.kw div{border-radius:12px;padding:14px 16px}
+.kw .in{background:var(--ok-soft)}
+.kw .out{background:var(--warn-soft)}
+.kw b{display:block;margin-bottom:2px}
+
+/* tables */
+table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font-size:.9rem;color:var(--muted);font-weight:700}
+td:first-child,th:first-child{text-align:left}
+td:last-child,th:last-child{text-align:right}
+tr:last-child td{border-bottom:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.three{grid-template-columns:1fr}}
+.alert{margin-top:16px;border-left:4px solid var(--warn);background:var(--warn-soft);padding:12px 16px;border-radius:0 12px 12px 0;font-size:.95rem}
+footer{margin-top:56px;color:var(--muted);font-size:.85rem}
+@media print{nav,.theme{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Seating arrangement: important points</h1>
+  <p class="lead">Quick reference for reading positions, gaps and number phrases in seating puzzles. Each pattern shows the seats so you can picture it before you solve.</p>
+  <div class="hero-strip" aria-label="Seat key">
+    <div class="seat p pA">A</div><div class="seat"></div><div class="seat"></div><div class="seat p pB">B</div>
+    <span class="hero-note">Filled seat = a person. Dashed seat = empty gap between them. Counting gaps is the whole game.</span>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <div class="row">
+    <a href="#position">Position terms</a>
+    <a href="#compound">And / who</a>
+    <a href="#numbers">At least / at most</a>
+    <a href="#away">Away &amp; apart</a>
+    <a href="#ratios">Gap ratios</a>
+    <button class="theme" id="themeBtn" type="button">Toggle theme</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- 1 -->
+<section id="position">
+  <h2>Position terms</h2>
+  <p class="sub">"Nth to the right/left" tells you how many gaps sit between two people.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><span class="tag">3rd</span>A is 3rd to the right of B (facing north)</h3>
+      <p class="note">3rd position = 2 seats between B and A.</p>
+      <div class="strip" data-s="B _ _ A"></div>
+    </div>
+    <div class="card">
+      <h3><span class="tag">4th</span>C is 4th to the left of D (facing south)</h3>
+      <p class="note">4th position = 3 seats between D and C.</p>
+      <div class="strip" data-s="D _ _ _ C"></div>
+    </div>
+    <div class="card wide">
+      <h3><span class="tag">2nd</span>A is 2nd to the right of B</h3>
+      <p class="note">2nd position = 1 seat between B and A. The picture flips with the direction B faces.</p>
+      <div class="strip" data-s="B _ A" data-l="B faces north"></div>
+      <div class="strip" data-s="A _ B" data-l="B faces south"></div>
+    </div>
+    <div class="card wide">
+      <h3>Rule for any position</h3>
+      <div class="rule"><b>nth position</b> means <b>n − 1</b> gaps between the two people.</div>
+      <div class="chips" style="margin-top:14px">
+        <div class="chip on" style="min-width:auto;padding:0 14px">2nd → 1 gap</div>
+        <div class="chip on" style="min-width:auto;padding:0 14px">3rd → 2 gaps</div>
+        <div class="chip on" style="min-width:auto;padding:0 14px">4th → 3 gaps</div>
+      </div>
+    </div>
+    <div class="card wide">
+      <h3><span class="tag warn">Order unknown</span>3 persons between A and B</h3>
+      <p class="note">3 people between them means they are 4 places apart. You don't know who is on which side, so draw both.</p>
+      <div class="strip" data-s="A _ _ _ B"></div>
+      <div class="alt">or</div>
+      <div class="strip" data-s="B _ _ _ A"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="compound">
+  <h2>Joined statements: "and/but" vs "who"</h2>
+  <p class="sub">The linking word decides which person the second clue is about.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>A is 3rd to the right of B <u>and/but</u> A is immediately left of C</h3>
+      <p class="note">"and/but" starts another statement about <b>A</b>. 2 seats between B and A; A sits immediately left of C.</p>
+      <div class="strip" data-s="B _ _ A C"></div>
+    </div>
+    <div class="card">
+      <h3>A is 3rd to the right of B, <u>who</u> is immediately left of C</h3>
+      <p class="note">"who" refers to <b>B</b>. 2 seats between B and A; B sits immediately left of C.</p>
+      <div class="strip" data-s="B C _ A"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="numbers">
+  <h2>At least, at most, more than, less than</h2>
+  <p class="sub">Check whether the number itself counts. Possible counts of persons shown below (A is the reference person).</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>More than 2 persons to the right of A</h3>
+      <p class="note">Count to A's right is greater than 2.</p>
+      <div class="chips" data-r="0-6" data-on="3-6" data-edge="2" data-more="1"></div>
+    </div>
+    <div class="card">
+      <h3>At least 3 persons to the left of A</h3>
+      <p class="note">Minimum 3 persons on A's left; 3 is included.</p>
+      <div class="chips" data-r="0-6" data-on="3-6" data-more="1"></div>
+    </div>
+    <div class="card">
+      <h3>Not more than 5 persons to the right of A</h3>
+      <p class="note">Maximum 5 persons on A's right; 5 is included.</p>
+      <div class="chips" data-r="0-6" data-on="0-5" data-edge="6"></div>
+    </div>
+    <div class="card">
+      <h3>At most 5 persons to the right of A</h3>
+      <p class="note">Same meaning as "not more than 5".</p>
+      <div class="chips" data-r="0-6" data-on="0-5" data-edge="6"></div>
+    </div>
+    <div class="card wide">
+      <h3>Less than 5 persons to the left of A</h3>
+      <p class="note">Count to A's left is below 5; 5 is not included.</p>
+      <div class="chips" data-r="0-6" data-on="0-4" data-edge="5"></div>
+      <div class="legend">
+        <span><i style="background:var(--b)"></i>Allowed</span>
+        <span><i style="background:var(--seat)"></i>Not allowed</span>
+        <span><i style="border:1.5px dashed var(--warn)"></i>Boundary number (check if it counts)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="kw">
+    <div class="in"><b>At least</b>Minimum. The number is included.</div>
+    <div class="in"><b>At most / Not more than</b>Maximum. The number is included.</div>
+    <div class="out"><b>More than / Less than</b>The number is not included.</div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="away">
+  <h2>"Seats away" vs "places away"</h2>
+  <p class="sub">The same number means different gaps depending on the wording.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><span class="tag">seats</span>A is 2 seats away from B</h3>
+      <p class="note">2 seats between A and B. Order unknown, so 2 ways.</p>
+      <div class="strip" data-s="A _ _ B"></div>
+      <div class="alt">or</div>
+      <div class="strip" data-s="B _ _ A"></div>
+    </div>
+    <div class="card">
+      <h3><span class="tag">places</span>A is 4 places away from B</h3>
+      <p class="note">4 places apart = 3 seats between A and B. Order unknown, so 2 ways.</p>
+      <div class="strip" data-s="A _ _ _ B"></div>
+      <div class="alt">or</div>
+      <div class="strip" data-s="B _ _ _ A"></div>
+    </div>
+  </div>
+  <div class="rule">
+    <b>Rule</b><br>
+    <span class="formula">n seats away → n gaps (seats between)</span><br>
+    <span class="formula">n places away → n − 1 gaps</span>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="ratios">
+  <h2>Gap comparisons</h2>
+  <p class="sub">Let <b>AB</b> = number of persons between A and B, and <b>CD</b> = number of persons between C and D.</p>
+  <div class="three">
+    <div class="card">
+      <h3>AB is twice CD</h3>
+      <p class="formula note">AB = 2 × CD<br>CD = AB ÷ 2</p>
+      <table>
+        <tr><th>AB</th><th>CD</th></tr>
+        <tr><td>2</td><td>1</td></tr>
+        <tr><td>4</td><td>2</td></tr>
+        <tr><td>6</td><td>3</td></tr>
+        <tr><td>10</td><td>5</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>AB is 2 more than CD</h3>
+      <p class="formula note">AB = CD + 2<br>CD = AB − 2</p>
+      <table>
+        <tr><th>AB</th><th>CD</th></tr>
+        <tr><td>2</td><td>0</td></tr>
+        <tr><td>3</td><td>1</td></tr>
+        <tr><td>4</td><td>2</td></tr>
+        <tr><td>5</td><td>3</td></tr>
+        <tr><td>10</td><td>8</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>AB is 1 less than CD</h3>
+      <p class="formula note">AB = CD − 1<br>CD = AB + 1</p>
+      <table>
+        <tr><th>AB</th><th>CD</th></tr>
+        <tr><td>0</td><td>1</td></tr>
+        <tr><td>1</td><td>2</td></tr>
+        <tr><td>2</td><td>3</td></tr>
+        <tr><td>3</td><td>4</td></tr>
+        <tr><td>7</td><td>8</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="alert">Person counts can't be negative or fractional. Mathematically, AB = 0 and CD = 0 also satisfy "AB is twice CD".</div>
+</section>
+
+</main>
+<footer>Seating arrangement quick notes</footer>
+</div>
+
+<script>
+(function(){
+  // Seat strips: "B _ _ A" -> seats
+  document.querySelectorAll('.strip[data-s]').forEach(function(el){
+    el.setAttribute('role','img');
+    var toks = el.dataset.s.split(' ');
+    el.setAttribute('aria-label','Seats: '+el.dataset.s.replace(/_/g,'empty'));
+    toks.forEach(function(t){
+      var d=document.createElement('div');
+      d.className='seat';
+      if(t!=='_'){d.className+=' p p'+(['A','B','C','D'].indexOf(t)>-1?t:'X');d.textContent=t;}
+      el.appendChild(d);
+    });
+    if(el.dataset.l){var s=document.createElement('span');s.className='lab';s.textContent=el.dataset.l;el.appendChild(s);}
+  });
+
+  // Number chips
+  function range(s){var p=s.split('-').map(Number);var a=[];for(var i=p[0];i<=p[1];i++)a.push(i);return a;}
+  document.querySelectorAll('.chips[data-r]').forEach(function(el){
+    var all=range(el.dataset.r);
+    var on=el.dataset.on?range(el.dataset.on):[];
+    var edge=el.dataset.edge?el.dataset.edge.split(',').map(Number):[];
+    all.forEach(function(n){
+      var c=document.createElement('div');
+      c.className='chip'+(on.indexOf(n)>-1?' on':'')+(edge.indexOf(n)>-1?' edge':'');
+      c.textContent=n;
+      el.appendChild(c);
+    });
+    if(el.dataset.more){var m=document.createElement('div');m.className='chip on';m.textContent='…';el.appendChild(m);}
+    el.setAttribute('role','img');
+    el.setAttribute('aria-label','Allowed counts: '+(on.length?on.join(', '):'none')+(el.dataset.more?' and above':''));
+  });
+
+  // Theme toggle
+  var root=document.documentElement,btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>

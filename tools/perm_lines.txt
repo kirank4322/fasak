@@ -1,0 +1,550 @@
+1
+Permutations and Combinations - Set 1
+30 questions (parts A-D) • Questions first, then answer key with solutions
+Questions
+1(A).  There are 15 non-stop buses running between Vijayawada and Guntur. In how many ways can a man go to Guntur and return by a different bus?
+1) 280         2) 310         3) 240         4) 210         5) 270
+1(B).  There are 12 non-stop buses running between two cities A and B. In how many ways can a man go to B and return by a different bus?
+1) 132         2) 144         3) 120         4) 288         5) 96
+1(C).  There are 8 non-stop buses running between two cities X and Y. In how many ways can a man go to Y and return by a different bus?
+1) 40         2) 56         3) 120         4) 105         5) 65
+1(D).  There are 14 non-stop buses running between two towns P and Q. In how many ways can a man go to Q and return by a different bus?
+1) 180         2) 210         3) 190         4) 182         5) 174
+2(A).  There are 6 candidates for 3 posts. In how many ways can the posts be filled?
+1) 120         2) 150         3) 144         4) 60         5) 180
+2(B).  There are 5 candidates for 2 posts. In how many ways can the posts be filled?
+1) 150         2) 90         3) 20         4) 50         5) 114
+2(C).  There are 7 candidates for 4 posts. In how many ways can the posts be filled?
+1) 420         2) 840         3) 340         4) 720         5) 210
+2(D).  There are 8 candidates for 3 posts. In how many ways can the posts be filled?
+1) 28         2) 56         3) 300         4) 240         5) 336
+3(A).  From among 36 teachers in a school, one principal and vice principal are to be appointed. In how many ways this can be done?
+1) 1360         2) 1260         3) 1060         4) 1160         5) 1080
+3(B).  From among 48 teachers in a school, one principal and vice principal are to be appointed. In how many ways this can be done?
+1) 2360         2) 2126         3) 2065         4) 2160         5) 2256
+3(C).  From among 28 teachers in a school, one principal and vice principal are to be appointed. In how many ways this can be done?
+1) 756         2) 626         3) 560         4) 960         5) 880
+3(D).  From among 40 teachers in a school, one principal and vice principal are to be appointed. In how many ways this can be done?
+1) 1440         2) 1240         3) 1560         4) 1060         5) 1380
+4(A).  A person has four notes of Rs.5, Rs.10, Rs.20 and Rs.50. The number of different sum of money he can form from them is:
+1) 16         2) 15         3) 12         4) 10         5) 8
+4(B).  A person has four notes of Rs.1, Rs.2, Rs.5 and Rs.10. The number of different sum of money he can form from them is:
+1) 10         2) 12         3) 15         4) 8         5) 16
+4(C).  A person has five notes of Rs.1, Rs.5, Rs.10, Rs.20 and Rs.50. The number of different sum of money he can form from them is:
+1) 15         2) 16         3) 22         4) 30         5) 31
+2
+4(D).  A person has four notes of Rs.10, Rs.20, Rs.50 and Rs.100. The number of different sum of money he can form from them is:
+1) 20         2) 12         3) 18         4) 15         5) 22
+5(A).  How many 3-digit numbers are there, with distinct digits, where each digit is odd?
+1) 120         2) 200         3) 60         4) 45         5) 90
+5(B).  How many 3-digit numbers are there, with distinct digits, where each digit is even?
+1) 80         2) 100         3) 60         4) 45         5) 90
+5(C).  How many 4-digit numbers are there, with distinct digits, where each digit is odd?
+1) 120         2) 150         3) 45         4) 450         5) 100
+5(D).  How many 4-digit numbers are there, with distinct digits, where each digit is even?
+1) 60         2) 450         3) 90         4) 120         5) 240
+6(A).  How many four digit numbers can be formed from the digits 2, 3, 5, 6, 7 and 9 which are divisible by 5 and none of the digits is repeated?
+1) 60         2) 120         3) 72         4) 100         5) 56
+6(B).  How many four digit numbers can be formed from the digits 3, 5, 6, 8 and 9 which are divisible by 5 and none of the digits is repeated?
+1) 10         2) 20         3) 7         4) 24         5) 5
+6(C).  How many four digit numbers can be formed from the digits 2, 3, 5, 6, 7, 8 and 9 which are divisible by 5 and none of the digits is repeated?
+1) 120         2) 20         3) 72         4) 100         5) 60
+6(D).  How many four digit numbers can be formed from the digits 2, 4, 5, 6, 8 and 9 which are divisible by 5 and none of the digits is repeated?
+1) 72         2) 56         3) 120         4) 60         5) 100
+7(A).  How many four digit numbers are there with two zeros ?
+1) 999         2) 900         3) 81         4) 243         5) 1000
+7(B).  How many three digit numbers are there with two zeros?
+1) 9         2) 27         3) 18         4) 45         5) 243
+7(C).  How many two digit numbers are there with one zero?
+1) 8         2) 3         3) 9         4) 5         5) 10
+7(D).  How many four digit numbers are there with three zeros?
+1) 2         2) 3         3) 4         4) 9         5) 0
+8(A).  How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5 and 6 and none of the digit is repeated.
+1) 300         2) 420         3) 360         4) 600         5) 540
+8(B).  How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5 and 8 and none of the digit is repeated.
+1) 210         2) 600         3) 360         4) 420         5) 240
+8(C).  How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5, 6 and 8 and none of the digit is repeated.
+1) 930         2) 840         3) 750         4) 710         5) 740
+8(D).  How many even numbers of four digits can be formed with the digits 0, 1, 2, 3, 4, 5, 6 and 7 and none of the digit is repeated.
+1) 700         2) 720         3) 750         4) 800         5) 910
+9(A).  How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 3, 5, 6, 7, 8, 9 with no digit being repeated?
+1) 940         2) 640         3) 840         4) 740         5) 540
+3
+9(B).  How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 2, 3, 5, 6, 7, 8, 9 with no digit being repeated?
+1) 6740         2) 6720         3) 7850         4) 7720         5) 6540
+9(C).  How many numbers lying between 10,000 and 100,000 can be formed by using the digits 1, 3, 5, 6, 7, 8, 9 with no digit being repeated?
+1) 1200         2) 1640         3) 1440         4) 2880         5) 2520
+9(D).  How many numbers lying between 1000 and 10,000 can be formed by using the digits 1, 3, 5, 6, 7, 8 with no digit being repeated?
+1) 360         2) 60         3) 180         4) 720         5) 90
+10(A).  In a party every person shakes hands with every other person. If there was a total of 210 shake hands, find the number of persons who were present in the party.
+1) 21         2) 24         3) 14         4) 20         5) 42
+10(B).  In a party every person shakes hands with every other person. If there was a total of 253 shake hands, find the number of persons who were present in the party.
+1) 22         2) 19         3) 13         4) 20         5) 23
+10(C).  In a party every person shakes hands with every other person. If there was a total of 435 shake hands, find the number of persons who were present in the party.
+1) 16         2) 32         3) 15         4) 30         5) 42
+10(D).  In a party every person shakes hands with every other person. If there was a total of 153 shake hands, find the number of persons who were present in the party.
+1) 21         2) 18         3) 35         4) 20         5) 51
+11(A).  In how many different ways can the letters of the word "MATHEMATICS" be arranged?
+1) 10!/2         2) 11!/2         3) 11!/4         4) 11!/8         5) 11!/16
+11(B).  In how many different ways can the letters of the word "APPROXIMATELY" be arranged?
+1) 11!/4         2) 13!/2         3) 13!/4         4) 13!/8         5) 11!/2
+11(C).  In how many different ways can the letters of the word "EVERYDADDY" be arranged?
+1) 10!/24         2) 7!/24         3) 10!         4) 7!/8         5) 10!/6
+11(D).  In how many different ways can the letters of the word "SOMEONE" be arranged?
+1) 10!/2         2) 12!/2         3) 11!/4         4) 7!/4         5) 10!/4
+12(A).  In how many ways can the letters of the word "ALGEBRA" be arranged where both 'A' do not come together?
+1) 1800         2) 1600         3) 1500         4) 2160         5) 2560
+12(B).  In how many ways can the letters of the word "ANGELA" be arranged where both 'A' do not come together?
+1) 363         2) 360         3) 125         4) 240         5) 120
+12(C).  In how many ways can the letters of the word "AGENDA" be arranged where both 'A' do not come together?
+1) 300         2) 240         3) 160         4) 224         5) 144
+12(D).  In how many ways can the letters of the word "AMBROSIA" be arranged where both 'A' do not come together?
+1) 11500         2) 10600         3) 15120         4) 12560         5) 12160
+13(A).  The number of words that can be formed out of the letters of the word "ARTICLE", so that the vowels occupy only even places is :
+1) 576         2) 360         3) 144         4) 288         5) 600
+13(B).  The number of words that can be formed out of the letters of the word "RAINBOW", so that the vowels occupy only even places is :
+1) 144         2) 288         3) 576         4) 120         5) 36
+13(C).  The number of words that can be formed out of the letters of the word "MOBILE", so that the vowels occupy only even places is :
+1) 576         2) 36         3) 144         4) 288         5) 600
+4
+13(D).  The number of words that can be formed out of the letters of the word "STRANGE", so that the vowels occupy only even places is :
+1) 376         2) 360         3) 120         4) 240         5) 720
+14(A).  In how many different ways can the letters of the word "LEADING" be arranged in such a way that the vowels always come together?
+1) 360         2) 480         3) 720         4) 1440         5) 5040
+14(B).  In how many different ways can the letters of the word "APPEAR" be arranged in such a way that the vowels always come together?
+1) 36         2) 48         3) 120         4) 144         5) 24
+14(C).  In how many different ways can the letters of the word "BRITHDAY" be arranged in such a way that the vowels always come together?
+1) 2520         2) 1440         3) 720         4) 5040         5) 10080
+14(D).  In how many different ways can the letters of the word "LAMINATE" be arranged in such a way that the vowels always come together?
+1) 360         2) 480         3) 720         4) 1440         5) 5040
+15(A).  In how many ways can 6 letters be posted in 5 letter boxes available in the locality?
+1) 5 6         2) 6 5         3) 6 6         4) 5 5         5) 625
+15(B).  In how many ways can 5 letters be posted in 4 letter boxes available in the locality?
+1) 4 4         2) 5 4         3) 5 5         4) 4 5         5) 125
+15(C).  In how many ways can 6 letters be posted in 3 letter boxes available in the locality?
+1) 3 3         2) 6 3         3) 3 6         4) 6 6         5) 36
+15(D).  In how many ways can 7 letters be posted in 6 letter boxes available in the locality?
+1) 5 6         2) 6 5         3) 6 6         4) 5 5         5) 6 7
+16(A).  Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?
+1) 210         2) 1050         3) 25200         4) 21400         5) 25600
+16(B).  Out of 8 consonants and 5 vowels, how many words of 3 consonants and 2 vowels can be formed?
+1) 105         2) 210         3) 21400         4) 25200         5) 560
+16(C).  Out of 7 consonants and 4 vowels, how many words of 4 consonants and 3 vowels can be formed?
+1) 120         2) 24         3) 252         4) 140         5) 256
+16(D).  Out of 8 consonants and 5 vowels, how many words of 5 consonants and 2 vowels can be formed?
+1) 210         2) 1050         3) 560         4) 21400         5) 25600
+17(A).  There are 12 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining them.
+1) 56         2) 57         3) 58         4) 60         5) 64
+17(B).  There are 13 points in a plane out of which 6 are collinear. Find the number of straight lines formed by joining them.
+1) 55         2) 67         3) 59         4) 64         5) 63
+17(C).  There are 10 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining them.
+1) 26         2) 36         3) 48         4) 50         5) 35
+17(D).  There are 13 points in a plane out of which 5 are collinear. Find the number of straight lines formed by joining them.
+1) 68         2) 71         3) 55         4) 63         5) 69
+18(A).  Find the number of triangles formed by the 11 points in a plane out of which 5 are collinear.
+1) 155         2) 165         3) 195         4) 220         5) 135
+18(B).  Find the number of triangles formed by the 13 points in a plane out of which 6 are collinear.
+1) 186         2) 175         3) 266         4) 270         5) 286
+5
+18(C).  Find the number of triangles formed by the 12 points in a plane out of which 5 are collinear.
+1) 255         2) 155         3) 190         4) 210         5) 220
+18(D).  Find the number of triangles formed by the 14 points in a plane out of which 5 are collinear.
+1) 452         2) 354         3) 295         4) 290         5) 365
+19(A).  Find the number of diagonals of a polygon of 12 sides.
+1) 64         2) 54         3) 44         4) 84         5) 60
+19(B).  Find the number of diagonals of a polygon of 14 sides.
+1) 68         2) 98         3) 77         4) 84         5) 70
+19(C).  Find the number of diagonals of a polygon of 16 sides.
+1) 117         2) 65         3) 96         4) 91         5) 104
+19(D).  Find the number of diagonals of a polygon of 15 sides.
+1) 90         2) 45         3) 75         4) 120         5) 60
+20(A).  A committee of 5 is to be formed from 6 gentlemen and 4 ladies, in how many ways this can be done, if the committee is to include at least one lady?
+1) 144         2) 244         3) 246         4) 256         5) 320
+20(B).  A committee of 4 is to be formed from 5 gentlemen and 3 ladies, in how many ways this can be done, if the committee is to include at least one lady?
+1) 35         2) 65         3) 46         4) 56         5) 70
+20(C).  A committee of 5 is to be formed from 7 gentlemen and 5 ladies, in how many ways this can be done, if the committee is to include at least one lady?
+1) 771         2) 191         3) 1013         4) 255         5) 878
+20(D).  A committee of 6 is to be formed from 6 gentlemen and 4 ladies, in how many ways this can be done, if the committee is to include at least one lady?
+1) 97         2) 119         3) 183         4) 209         5) 298
+21(A).  From a group of 7 boys and 6 girls, five children are to be selected to form a committee so that at least 3 boys are in the committee. In how many ways this can be done?
+1) 756         2) 564         3) 645         4) 720         5) 656
+21(B).  From a group of 8 boys and 7 girls, six children are to be selected to form a committee so that at least 2 boys are in the committee. In how many ways this can be done?
+1) 3760         2) 5640         3) 4830         4) 3720         5) 4650
+21(C).  From a group of 5 boys and 4 girls, three children are to be selected to form a committee so that at least one boy is in the committee. In how many ways this can be done?
+1) 70         2) 50         3) 60         4) 80         5) 65
+21(D).  From a group of 6 boys and 5 girls, four children are to be selected to form a committee so that at least 2 boys are in the committee. In how many ways this can be done?
+1) 375         2) 365         3) 245         4) 220         5) 265
+22(A).  In how many ways can a cricket team of 11 players be selected out of 16 players, if 2 particular players are always to be included?
+1) 2006         2) 2004         3) 2008         4) 2002         5) 2010
+22(B).  In how many ways can a cricket team of 11 players be selected out of 15 players, if 2 particular players are always to be included?
+1) 1065         2) 940         3) 1250         4) 895         5) 715
+22(C).  In how many ways can a cricket team of 11 players be selected out of 17 players, if 2 particular players are always to be included?
+1) 5005         2) 5340         3) 5260         4) 5890         5) 5150
+22(D).  In how many ways can a cricket team of 11 players be selected out of 18 players, if 2 particular players are always to be included?
+1) 12006         2) 11440         3) 10008         4) 11004         5) 12010
+6
+23(A).  In how many ways can eight people be seated at a round table?
+1) 2560         2) 5040         3) 1280         4) 5760         5) 3840
+23(B).  In how many ways can seven people be seated at a round table?
+1) 2520         2) 810         3) 720         4) 480         5) 2800
+23(C).  In how many ways can nine people be seated at a round table?
+1) 1440         2) 5040         3) 2520         4) 20160         5) 40320
+23(D).  In how many ways can six people be seated at a round table?
+1) 120         2) 720         3) 40320         4) 240         5) 5040
+24(A).  How many different necklaces can be formed with 6 white and 5 red beads?
+1) 18         2) 24         3) 21         4) 27         5) 30
+24(B).  How many different necklaces can be formed with 5 white and 4 red beads?
+1) 8         2) 13         3) 11         4) 7         5) 10
+24(C).  How many different necklaces can be formed with 7 white and 4 red beads?
+1) 15         2) 18         3) 21         4) 27         5) 11
+24(D).  How many different necklaces can be formed with 5 white and 4 red beads?
+1) 14         2) 21         3) 35         4) 28         5) 7
+25(A).  Find the number of ways of selecting 9 balls from 6 red balls, 5 white balls and 5 blue balls, if each selection consists of 3 balls of each colour?
+1) 3000         2) 1000         3) 2000         4) 4000         5) 2400
+25(B).  Find the number of ways of selecting 12 balls from 8 red balls, 6 white balls and 6 blue balls, if each selection consists of 4 balls of each colour?
+1) 13500         2) 31500         3) 22500         4) 14350         5) 15750
+25(C).  Find the number of ways of selecting 6 balls from 6 red balls, 5 white balls and 5 blue balls, if each selection consists of 2 balls of each colour?
+1) 2000         2) 3000         3) 1000         4) 1500         5) 2500
+25(D).  Find the number of ways of selecting 9 balls from 7 red balls, 6 white balls and 6 blue balls, if each selection consists of 3 balls of each colour?
+1) 13500         2) 11000         3) 12000         4) 14000         5) 12400
+26(A).  If 7 parallel lines are intersected by another 7 parallel lines, then find the number of parallelograms thus formed?
+1) 144         2) 441         3) 484         4) 784         5) 196
+26(B).  If 5 parallel lines are intersected by another 5 parallel lines, then find the number of parallelograms thus formed?
+1) 25         2) 400         3) 20         4) 50         5) 100
+26(C).  If 6 parallel lines are intersected by another 6 parallel lines, then find the number of parallelograms thus formed?
+1) 216         2) 36         3) 225         4) 250         5) 64
+26(D).  If 8 parallel lines are intersected by another 8 parallel lines, then find the number of parallelograms thus formed?
+1) 196         2) 484         3) 441         4) 784         5) 144
+27(A).  In how many ways can 12 different books be divided equally among 3 groups (or) sets?
+1) 12!/(3!(4!) 3 )         2) 12!/(4!(3!) 4 )         3) 12!/(4!) 3         4) 12!/(3!) 4         5) 12!/(3!4!)
+27(B).  In how many ways can 15 different books be divided equally among 5 groups (or) sets?
+1) 15!/(3!(5!) 3 )         2) 15!/(5!(3!) 4 )         3) 15!/(5!) 3         4) 15!/(3!) 5         5) 15!/(3!5!)
+27(C).  In how many ways can 14 different books be divided equally among 2 groups (or) sets?
+1) 14!/(3!4!2!)         2) 14!/(4!(3!) 7 )         3) 14!/(7!) 3         4) 14!/(2!) 7         5) 14!/(7!) 2
+7
+27(D).  In how many ways can 12 different books be divided equally among 4 groups (or) sets?
+1) 12!/(3!(4!) 3 )         2) 12!/(4!(3!) 4 )         3) 12!/(4!) 3         4) 12!/(3!) 4         5) 12!/(3!4!)
+28(A).  A person has 12 friends out of which 7 are relatives. In how many ways can be invited 6 friends such that at least 4 of them are relatives?
+1) 642         2) 246         3) 462         4) 426         5) 624
+28(B).  A person has 10 friends out of which 6 are relatives. In how many ways can be invited 5 friends such that at least 3 of them are relatives?
+1) 142         2) 242         3) 262         4) 186         5) 162
+28(C).  A person has 14 friends out of which 8 are relatives. In how many ways can be invited 7 friends such that at least 5 of them are relatives?
+1) 1016         2) 976         3) 1061         4) 796         5) 1124
+28(D).  A person has 15 friends out of which 8 are relatives. In how many ways can be invited 7 friends such that at least 5 of them are relatives?
+1) 1145         2) 1250         3) 1080         4) 1420         5) 1380
+29(A).  In how many ways, 6 girls and 6 boys can be seated in a row such that they are in alternate position?
+1) 6! x 5!         2) 6! x 6!         3) 7! x 6!         4) 2 x 6! x 6!         5) 8! x 6!
+29(B).  In how many ways, 7 girls and 7 boys can be seated in a row such that they are in alternate position?
+1) 7! x 8!         2) 2 x 7! x 7!         3) 6! x 7!         4) 7! x 7!         5) 8! x 6!
+29(C).  In how many ways, 5 girls and 5 boys can be seated in a row such that they are in alternate position?
+1) 2 x 5! x 5!         2) 5! x 6!         3) 5! x 7!         4) 7! x 6!         5) 5! x 5!
+29(D).  In how many ways, 8 girls and 8 boys can be seated in a row such that they are in alternate position?
+1) 8! x 7!         2) 8! x 6!         3) 8! x 8!         4) 7! x 6!         5) 2 x 8! x 8!
+30(A).  In how many ways it is possible to choose a white square and a black square on a chess board so that the squares do not lie in the same row (or) column?
+1) 896         2) 768         3) 786         4) 876         5) 678
+30(B).  In how many ways it is possible to choose a white square and a black square on a chess board so that the squares lie in the same row (or) column?
+1) 372         2) 368         3) 256         4) 512         5) 448
+30(C).  In how many ways it is possible to choose two white squares and one black square on a chess board?
+1) 15896         2) 15768         3) 15772         4) 16558         5) 15872
+30(D).  One white square and two black squares are selected from the chess board, then how many ways is it possible to choose all squares on the same row?
+1) 384         2) 192         3) 486         4) 276         5) 342
+8
+Answer Key
+Numbers show the option (1-5) that is correct for parts A, B, C and D of each question.
+Q.No
+A
+B
+C
+D
+Q.No
+A
+B
+C
+D
+Q.No
+A
+B
+C
+D
+1
+4
+1
+2
+4
+11
+4
+3
+1
+4
+21
+1
+3
+4
+5
+2
+1
+3
+2
+5
+12
+1
+4
+2
+3
+22
+4
+5
+1
+2
+3
+2
+5
+1
+3
+13
+3
+1
+2
+5
+23
+2
+3
+5
+1
+4
+2
+3
+5
+4
+14
+3
+1
+5
+4
+24
+3
+4
+1
+5
+5
+3
+3
+1
+4
+15
+1
+4
+3
+5
+25
+3
+5
+4
+4
+6
+1
+4
+2
+4
+16
+1
+5
+4
+3
+26
+2
+5
+3
+4
+7
+4
+1
+3
+4
+17
+1
+4
+2
+5
+27
+3
+4
+5
+4
+8
+2
+4
+1
+3
+18
+1
+3
+4
+2
+28
+3
+4
+1
+5
+9
+3
+2
+5
+1
+19
+2
+3
+5
+1
+29
+4
+2
+1
+5
+10
+1
+5
+4
+2
+20
+3
+2
+1
+4
+30
+2
+3
+5
+2
+Solutions
+1(A).  (4)  210  - Going: 15 ways. Returning by a different bus: 14 ways. 15 \327 14 = 210.
+1(B).  (1)  132  - Going: 12 ways. Returning by a different bus: 11 ways. 12 \327 11 = 132.
+1(C).  (2)  56  - Going: 8 ways. Returning by a different bus: 7 ways. 8 \327 7 = 56.
+1(D).  (4)  182  - Going: 14 ways. Returning by a different bus: 13 ways. 14 \327 13 = 182.
+2(A).  (1)  120  - Posts are distinct, so arrangements: 6P3 = 6 \327 5 \327 4 = 120.
+2(B).  (3)  20  - Posts are distinct, so arrangements: 5P2 = 5 \327 4 = 20.
+2(C).  (2)  840  - Posts are distinct, so arrangements: 7P4 = 7 \327 6 \327 5 \327 4 = 840.
+2(D).  (5)  336  - Posts are distinct, so arrangements: 8P3 = 8 \327 7 \327 6 = 336.
+3(A).  (2)  1260  - Principal: 36 ways; vice principal from the rest: 35 ways. 36 \327 35 = 1260.
+3(B).  (5)  2256  - Principal: 48 ways; vice principal from the rest: 47 ways. 48 \327 47 = 2256.
+3(C).  (1)  756  - Principal: 28 ways; vice principal from the rest: 27 ways. 28 \327 27 = 756.
+3(D).  (3)  1560  - Principal: 40 ways; vice principal from the rest: 39 ways. 40 \327 39 = 1560.
+4(A).  (2)  15  - Each note is taken or not: 2 4  - 1 (empty selection removed) = 15.
+4(B).  (3)  15  - 2 4  - 1 = 15.
+4(C).  (5)  31  - 2 5  - 1 = 31.
+4(D).  (4)  15  - 2 4  - 1 = 15.
+5(A).  (3)  60  - Odd digits: 1, 3, 5, 7, 9 (no zero problem). 5 \327 4 \327 3 = 60.
+5(B).  (3)  60  \206 - Book method:  5 P 3  = 5 \327 4 \327 3 = 60. Strictly, the hundreds digit cannot be 0, which gives 4 \327 4 \327 3 = 48 (not among the options).
+5(C).  (1)  120  - 5 \327 4 \327 3 \327 2 = 120.
+5(D).  (4)  120  \206 - Book method: 5 \327 4 \327 3 \327 2 = 120. Strictly, excluding a leading 0 gives 4 \327 4 \327 3 \327 2 = 96 (not among the options).
+6(A).  (1)  60  - Units digit must be 5. Remaining 3 places from the other 5 digits: 5 \327 4 \327 3 = 60.
+6(B).  (4)  24  \206 - Units digit 5; other 3 places from the 4 remaining digits: 4 \327 3 \327 2 = 24. (Option 4 is hard to read in the scan.)
+6(C).  (2)  20  \206 - Units digit 5; other 3 places from the 6 remaining digits: 6 \327 5 \327 4 = 120. The book key lists option 2, which does not match the printed options.
+6(D).  (4)  60  - Units digit 5; other 3 places from the 5 remaining digits: 5 \327 4 \327 3 = 60.
+7(A).  (4)  243  - Thousands digit is non-zero: 9 ways. Choose 2 of the other 3 places for zeros: 3 ways. The remaining place: 9 ways. 9 \327 3 \327 9 = 243.
+7(B).  (1)  9  - Only the first digit is non-zero: 9 numbers (100, 200, ..., 900).
+7(C).  (3)  9  - 10, 20, ..., 90: 9 numbers.
+7(D).  (4)  9  \206 - 1000, 2000, ..., 9000: 9 numbers. (Option 4 is hard to read in the scan.)
+9
+8(A).  (2)  420  - Units digit 0: 6 \327 5 \327 4 = 120. Units digit a non-zero even (3 choices): thousands digit 5 ways (not 0, not the units digit), then 5 \327 4 for the middle places: 3 \327 5 \327 5 \327 4 = 300. Total = 120 + 300 = 420.
+8(B).  (4)  420  - Units digit 0: 6 \327 5 \327 4 = 120. Units digit a non-zero even (3 choices): thousands digit 5 ways (not 0, not the units digit), then 5 \327 4 for the middle places: 3 \327 5 \327 5 \327 4 = 300. Total = 120 + 300 = 420.
+8(C).  (1)  930  - Units digit 0: 7 \327 6 \327 5 = 210. Units digit a non-zero even (4 choices): thousands digit 6 ways (not 0, not the units digit), then 6 \327 5 for the middle places: 4 \327 6 \327 6 \327 5 = 720. Total = 210 + 720 = 930.
+8(D).  (3)  750  - Units digit 0: 7 \327 6 \327 5 = 210. Units digit a non-zero even (3 choices): thousands digit 6 ways (not 0, not the units digit), then 6 \327 5 for the middle places: 3 \327 6 \327 6 \327 5 = 540. Total = 210 + 540 = 750.
+9(A).  (3)  840  - Between 1000 and 10,000 means 4-digit numbers.  7 P 4  = 7 \327 6 \327 5 \327 4 = 840.
+9(B).  (2)  6720  \206 - 4-digit numbers from 8 digits:  8 P 4  = 8 \327 7 \327 6 \327 5 = 1680. The book key points to option 2 (printed 6720), which does not match.
+9(C).  (5)  2520  - 5-digit numbers from 7 digits:  7 P 5  = 7 \327 6 \327 5 \327 4 \327 3 = 2520.
+9(D).  (1)  360  - 4-digit numbers from 6 digits:  6 P 4  = 6 \327 5 \327 4 \327 3 = 360.
+10(A).  (1)  21  - n(n-1)/2 = 210, so n(n-1) = 420 = 21 \327 20. n = 21.
+10(B).  (5)  23  - n(n-1)/2 = 253, so n(n-1) = 506 = 23 \327 22. n = 23.
+10(C).  (4)  30  - n(n-1)/2 = 435, so n(n-1) = 870 = 30 \327 29. n = 30.
+10(D).  (2)  18  - n(n-1)/2 = 153, so n(n-1) = 306 = 18 \327 17. n = 18.
+11(A).  (4)  11!/8  - 11 letters with M, A, T each repeated twice: 11!/(2! 2! 2!) = 11!/8.
+11(B).  (3)  13!/4  - 13 letters with A and P each repeated twice: 13!/(2! 2!) = 13!/4.
+11(C).  (1)  10!/24  - 10 letters: E twice, Y twice, D three times: 10!/(2! 2! 3!) = 10!/24.
+11(D).  (4)  7!/4  - 7 letters: O twice, E twice: 7!/(2! 2!) = 7!/4.
+12(A).  (1)  1800  - Total = 7!/2! = 2520. Both A together: 6! = 720. Not together = 2520 - 720 = 1800.
+12(B).  (4)  240  - Total = 6!/2! = 360. Together: 5! = 120. Not together = 360 - 120 = 240.
+12(C).  (2)  240  - Total = 6!/2! = 360. Together: 5! = 120. Not together = 240.
+12(D).  (3)  15120  - Total = 8!/2! = 20160. Together: 7! = 5040. Not together = 20160 - 5040 = 15120.
+13(A).  (3)  144  - 7 letters, even places = 2, 4, 6 (3 places). Vowels A, I, E: 3! = 6. Consonants R, T, C, L in the other 4 places: 4! = 24. 6 \327 24 = 144.
+13(B).  (1)  144  - 7 letters, 3 even places. Vowels A, I, O: 3! = 6. Consonants R, N, B, W: 4! = 24. 6 \327 24 = 144.
+13(C).  (2)  36  - 6 letters, 3 even places. Vowels O, I, E: 3! = 6. Consonants M, B, L: 3! = 6. 6 \327 6 = 36.
+13(D).  (5)  720  - 7 letters, 3 even places. Vowels A, E in 2 of the 3 even places:  3 P 2  = 6. Five consonants in the remaining 5 places: 5! = 120. 6 \327 120 = 720.
+14(A).  (3)  720  - Vowels E, A, I form one block: 5 units  \256  5! = 120. Vowels inside the block: 3! = 6. 120 \327 6 = 720.
+14(B).  (1)  36  - Vowels A, E, A form a block; with P, P, R that is 4 units: 4!/2! = 12. Inside the block: 3!/2! = 3. 12 \327 3 = 36.
+14(C).  (5)  10080  - Vowels I, A form a block; with 6 consonants that is 7 units: 7! = 5040. Inside the block: 2! = 2. 5040 \327 2 = 10080.
+14(D).  (4)  1440  - Vowels A, I, A, E form a block; with L, M, N, T that is 5 units: 5! = 120. Inside the block: 4!/2! = 12. 120 \327 12 = 1440.
+15(A).  (1)  5 6  - Each letter can go into any of the 5 boxes, so the number of ways = 5 6 .
+15(B).  (4)  4 5  - Each letter can go into any of the 4 boxes, so the number of ways = 4 5 .
+15(C).  (3)  3 6  - Each letter can go into any of the 3 boxes, so the number of ways = 3 6 .
+15(D).  (5)  6 7  - Each letter can go into any of the 6 boxes, so the number of ways = 6 7 .
+16(A).  (1)  210  \206 -  7 C 3  \327  4 C 2  = 35 \327 6 = 210. (Book key counts selections only; arranging the letters as well would multiply by the factorial of the word length.)
+16(B).  (5)  560  \206 -  8 C 3  \327  5 C 2  = 56 \327 10 = 560. (Book key counts selections only; arranging the letters as well would multiply by the factorial of the word length.)
+16(C).  (4)  140  \206 -  7 C 4  \327  4 C 3  = 35 \327 4 = 140. (Book key counts selections only; arranging the letters as well would multiply by the factorial of the word length.)
+16(D).  (3)  560  \206 -  8 C 5  \327  5 C 2  = 56 \327 10 = 560. (Book key counts selections only; arranging the letters as well would multiply by the factorial of the word length.)
+17(A).  (1)  56  \206 -  12 C 2  -  5 C 2  + 1 = 66 - 10 + 1 = 57. The book key lists option 1 (printed 56), which does not match.
+17(B).  (4)  64  -  13 C 2  -  6 C 2  + 1 = 78 - 15 + 1 = 64.
+17(C).  (2)  36  -  10 C 2  -  5 C 2  + 1 = 45 - 10 + 1 = 36.
+10
+17(D).  (5)  69  -  13 C 2  -  5 C 2  + 1 = 78 - 10 + 1 = 69.
+18(A).  (1)  155  -  11 C 3  -  5 C 3  = 165 - 10 = 155.
+18(B).  (3)  266  -  13 C 3  -  6 C 3  = 286 - 20 = 266.
+18(C).  (4)  210  -  12 C 3  -  5 C 3  = 220 - 10 = 210.
+18(D).  (2)  354  -  14 C 3  -  5 C 3  = 364 - 10 = 354.
+19(A).  (2)  54  - n(n-3)/2 = 12 \327 9/2 = 54.
+19(B).  (3)  77  - n(n-3)/2 = 14 \327 11/2 = 77.
+19(C).  (5)  104  - n(n-3)/2 = 16 \327 13/2 = 104.
+19(D).  (1)  90  - n(n-3)/2 = 15 \327 12/2 = 90.
+20(A).  (3)  246  - Total - no lady:  10 C 5  -  6 C 5  = 252 - 6 = 246.
+20(B).  (2)  65  - Total - no lady:  8 C 4  -  5 C 4  = 70 - 5 = 65.
+20(C).  (1)  771  - Total - no lady:  12 C 5  -  7 C 5  = 792 - 21 = 771.
+20(D).  (4)  209  - Total - no lady:  10 C 6  -  6 C 6  = 210 - 1 = 209.
+21(A).  (1)  756  - 3B+2G: 35 \327 15 = 525. 4B+1G: 35 \327 6 = 210. 5B: 21. Total = 525 + 210 + 21 = 756.
+21(B).  (3)  4830  - Total  15 C 6  = 5005. Subtract 0 boys:  7 C 6  = 7, and 1 boy: 8 \327  7 C 5  = 8 \327 21 = 168. 5005 - 7 - 168 = 4830.
+21(C).  (4)  80  -  9 C 3  -  4 C 3  = 84 - 4 = 80.
+21(D).  (5)  265  - Total  11 C 4  = 330. Subtract 0 boys:  5 C 4  = 5; 1 boy: 6 \327  5 C 3  = 60. 330 - 5 - 60 = 265.
+22(A).  (4)  2002  - Choose the other 9 from 14:  14 C 9  = 2002.
+22(B).  (5)  715  - Choose the other 9 from 13:  13 C 9  = 715.
+22(C).  (1)  5005  - Choose the other 9 from 15:  15 C 9  = 5005.
+22(D).  (2)  11440  - Choose the other 9 from 16:  16 C 9  = 11440.
+23(A).  (2)  5040  - Circular arrangement: (8-1)! = 7! = 5040.
+23(B).  (3)  720  - Circular arrangement: (7-1)! = 6! = 720.
+23(C).  (5)  40320  - Circular arrangement: (9-1)! = 8! = 40320.
+23(D).  (1)  120  - Circular arrangement: (6-1)! = 5! = 120.
+24(A).  (3)  21  \206 - Book method: (1/2) \327  11 C 5  / 11 = (1/2) \327 462/11 = 21. (Counting necklaces that equal their own mirror image exactly gives 26, which is not among the options.)
+24(B).  (4)  7  \206 - Book method: (1/2) \327  9 C 4  / 9 = (1/2) \327 126/9 = 7. (Counting necklaces that equal their own mirror image exactly gives 10, which is not among the options.)
+24(C).  (1)  15  \206 - Book method: (1/2) \327  11 C 4  / 11 = (1/2) \327 330/11 = 15. (Counting necklaces that equal their own mirror image exactly gives 20, which is not among the options.)
+24(D).  (5)  7  \206 - Book method: (1/2) \327  9 C 4  / 9 = (1/2) \327 126/9 = 7. (Counting necklaces that equal their own mirror image exactly gives 10, which is not among the options.)
+25(A).  (3)  2000  -  6 C 3  \327  5 C 3  \327  5 C 3  = 20 \327 10 \327 10 = 2000.
+25(B).  (5)  15750  -  8 C 4  \327  6 C 4  \327  6 C 4  = 70 \327 15 \327 15 = 15750.
+25(C).  (4)  1500  -  6 C 2  \327  5 C 2  \327  5 C 2  = 15 \327 10 \327 10 = 1500.
+25(D).  (4)  14000  -  7 C 3  \327  6 C 3  \327  6 C 3  = 35 \327 20 \327 20 = 14000.
+26(A).  (2)  441  -  7 C 2  \327  7 C 2  = 21 \327 21 = 441.
+26(B).  (5)  100  -  5 C 2  \327  5 C 2  = 10 \327 10 = 100.
+26(C).  (3)  225  -  6 C 2  \327  6 C 2  = 15 \327 15 = 225.
+26(D).  (4)  784  -  8 C 2  \327  8 C 2  = 28 \327 28 = 784.
+27(A).  (3)  12!/(4!) 3  - Each group gets 4 books: 12!/(4! 4! 4!) = 12!/(4!) 3 .
+27(B).  (4)  15!/(3!) 5  - Each group gets 3 books: 15!/(3!) 5 .
+27(C).  (5)  14!/(7!) 2  - Each group gets 7 books: 14!/(7! 7!) = 14!/(7!) 2 .
+27(D).  (4)  12!/(3!) 4  - Each group gets 3 books: 12!/(3!) 4 .
+28(A).  (3)  462  - (4R,2N):  7 C 4  \327  5 C 2  = 350 + (5R,1N):  7 C 5  \327  5 C 1  = 105 + (6R,0N):  7 C 6  \327  5 C 0  = 7. Total = 462.
+28(B).  (4)  186  - (3R,2N):  6 C 3  \327  4 C 2  = 120 + (4R,1N):  6 C 4  \327  4 C 1  = 60 + (5R,0N):  6 C 5  \327  4 C 0  = 6. Total = 186.
+28(C).  (1)  1016  - (5R,2N):  8 C 5  \327  6 C 2  = 840 + (6R,1N):  8 C 6  \327  6 C 1  = 168 + (7R,0N):  8 C 7  \327  6 C 0  = 8. Total = 1016.
+28(D).  (5)  1380  - (5R,2N):  8 C 5  \327  7 C 2  = 1176 + (6R,1N):  8 C 6  \327  7 C 1  = 196 + (7R,0N):  8 C 7  \327  7 C 0  = 8. Total = 1380.
+29(A).  (4)  2 x 6! x 6!  - Two patterns (girl first or boy first) \327 6! ways for girls \327 6! ways for boys = 2 \327 6! \327 6!.
+11
+29(B).  (2)  2 x 7! x 7!  - Two patterns (girl first or boy first) \327 7! ways for girls \327 7! ways for boys = 2 \327 7! \327 7!.
+29(C).  (1)  2 x 5! x 5!  - Two patterns (girl first or boy first) \327 5! ways for girls \327 5! ways for boys = 2 \327 5! \327 5!.
+29(D).  (5)  2 x 8! x 8!  - Two patterns (girl first or boy first) \327 8! ways for girls \327 8! ways for boys = 2 \327 8! \327 8!.
+30(A).  (2)  768  - White square: 32 ways. Its row and column contain 4 + 4 = 8 black squares, leaving 32 - 8 = 24. 32 \327 24 = 768.
+30(B).  (3)  256  - White square: 32 ways; black squares in its row or column: 8. 32 \327 8 = 256.
+30(C).  (5)  15872  -  32 C 2  \327 32 = 496 \327 32 = 15872.
+30(D).  (2)  192  - Each row has 4 white and 4 black squares: 4 \327  4 C 2  = 24 per row. 8 rows \327 24 = 192.
+Notes on items marked \206
+•  5(B), 5(D):  the book key ignores the rule that a leading digit cannot be 0; the strictly correct values are 48 and 96.
+•  6(B), 6(C), 7(D):  the printed options are hard to read in the scan; values shown are computed. For 6(C) the book key (option 2) does not match the computed 120.
+•  9(B):  8P4 = 1680, but the book key points to a printed option of 6720.
+•  16(A)-(D):  the book key counts selections only (no arrangement of the letters).
+•  17(A):  computed 57; the book key lists option 1 (printed 56).
+•  24(A)-(D):  the book halves the number of rotation-distinct necklaces. A strict count of necklaces that can be flipped over gives 26, 10, 20 and 10 respectively.
+•  27(A)-(D):  the key treats the groups as distinguishable (books divided  among  groups). If the groups were identical, divide by the factorial of the number of groups.

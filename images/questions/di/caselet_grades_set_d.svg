@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 275" width="100%" height="auto" style="max-width: 424px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; margin: 12px 0;">
+    <rect width="424" height="275" fill="#f8fafc" rx="12" />
+    <rect x="0" y="0" width="424" height="50" fill="#ffffff" rx="12" />
+    <line x1="0" y1="50" x2="424" y2="50" stroke="#e2e8f0" stroke-width="1.5" />
+    <text x="24" y="32" font-size="15" font-weight="700" fill="#0f172a">Grade A & Grade B Employees (Set D)</text>
+    <g>
+      
+    <rect x="20" y="70" width="384" height="36" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" />
+  <text x="36" y="93" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Company</text><text x="184" y="93" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Grade A</text><text x="272" y="93" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Grade B</text><text x="360" y="93" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Total Employees</text>
+      <rect x="20" y="106" width="384" height="36" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+    <text x="36" y="129" font-size="12" font-weight="600" fill="#1e293b" text-anchor="start">Company J</text><text x="184" y="129" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">150</text><text x="272" y="129" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">210</text><text x="360" y="129" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">360</text>
+      <rect x="20" y="142" width="384" height="36" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <text x="36" y="165" font-size="12" font-weight="600" fill="#1e293b" text-anchor="start">Company K</text><text x="184" y="165" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">300</text><text x="272" y="165" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">330</text><text x="360" y="165" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">630</text>
+      <rect x="20" y="178" width="384" height="36" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+    <text x="36" y="201" font-size="12" font-weight="600" fill="#1e293b" text-anchor="start">Company L</text><text x="184" y="201" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">360</text><text x="272" y="201" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">270</text><text x="360" y="201" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">630</text>
+      <rect x="20" y="214" width="384" height="36" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <text x="36" y="237" font-size="12" font-weight="600" fill="#1e293b" text-anchor="start">Total</text><text x="184" y="237" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">810</text><text x="272" y="237" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">810</text><text x="360" y="237" font-size="12" font-weight="500" fill="#1e293b" text-anchor="middle">1620</text>
+    </g>
+  </svg>

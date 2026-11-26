@@ -1,0 +1,6846 @@
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 1) Tj T* ET
+q
+1 0 0 1 62.69291 760.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Probability - Set 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 16 Tm /F1 10 Tf 13 TL (140 questions \177 Questions first, then answer key with solutions \177 Question numbers in [ ] refer to) Tj T* (Sreedhar's CCE, Ch. 23) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 702.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Questions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 681.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (1.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([1-A]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 8 times. The probability of getting exactly 4 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 666.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 35/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 654.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 35/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 641.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 35/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 629.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 616.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 597.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (2.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([1-B]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 6 times. The probability of getting exactly 4 tails is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 582.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 15/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 570.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 25/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 557.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 15/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 545.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 532.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 513.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (3.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([1-C]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 4 times. The probability of getting exactly 2 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 486.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 473.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 461.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 448.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 3/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 429.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (4.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([1-D]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 5 times. The probability of getting exactly 2 tails is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 414.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 402.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 389.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 377.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 364.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 345.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (5.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([2-A]) Tj /F1 10 Tf 0 0 0 rg ( 9 fair coins are tossed at a time. The probability of getting at least 7 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 330.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 35/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 318.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 23/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 305.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 9/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 293.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 280.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 261.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (6.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([2-B]) Tj /F1 10 Tf 0 0 0 rg ( 6 fair coins are tossed at a time. The probability of getting at least 4 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 246.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 11/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 234.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 221.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 22/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 209.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 196.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 22/75) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 177.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (7.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([2-C]) Tj /F1 10 Tf 0 0 0 rg ( 5 fair coins are tossed at a time. The probability of getting at least 3 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 162.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 150.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 137.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 125.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 112.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/2) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 2) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (8.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([2-D]) Tj /F1 10 Tf 0 0 0 rg ( 4 fair coins are tossed at a time. The probability of getting at least 2 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 9/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 11/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 7/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 687.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (9.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([3-A]) Tj /F1 10 Tf 0 0 0 rg ( 7 fair coins are tossed at a time. The probability of getting at most 2 tails is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 21/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 23/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 647.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 29/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 15/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 622.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 31/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (10.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([3-B]) Tj /F1 10 Tf 0 0 0 rg ( 6 fair coins are tossed at a time. The probability of getting at most 3 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 588.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 25/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 21/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 563.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 21/128) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 21/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 538.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 21/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 519.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (11.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([3-C]) Tj /F1 10 Tf 0 0 0 rg ( 4 fair coins are tossed at a time. The probability of getting at most 2 tails is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 504.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 15/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 479.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 21/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 467.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 454.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 11/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 435.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (12.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([3-D]) Tj /F1 10 Tf 0 0 0 rg ( 3 fair coins are tossed at a time. The probability of getting at most 2 heads is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 420.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 7/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 408.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 395.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 383.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 370.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 351.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (13.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([4-A]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 10 times. The probability of getting no head is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 336.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1023/1024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 324.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 311.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 299.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/1024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 286.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/1023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 267.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (14.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([4-B]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 8 times. The probability of getting no tail is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 252.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 255/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 240.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 227.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/255) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 215.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 183.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (15.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([4-C]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 6 times. The probability of getting no head is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 168.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 156.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 63/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 143.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/63) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 118.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/8) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 3) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (16.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([4-D]) Tj /F1 10 Tf 0 0 0 rg ( A fair coin is tossed 4 times. The probability of getting no tail is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 15/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 687.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (17.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([5-A]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown. What is the probability that the number shown is not divisible by 3?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 647.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 622.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (18.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([5-B]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown. What is the probability that the number shown is not divisible by 2?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 588.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 563.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 538.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 519.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (19.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([5-C]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown. What is the probability that the number shown is not divisible by 4?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 504.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 479.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 467.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 454.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 435.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (20.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([5-D]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown. What is the probability that the number shown is not divisible by 6?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 420.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 408.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 395.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 383.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 370.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 351.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (21.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([6-A]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown once. Find the probability of getting a number lying between 2 and 6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 336.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 324.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 311.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 299.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 286.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 267.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (22.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([6-B]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown once. Find the probability of getting a prime number lying between 1 and 6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 252.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 240.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 227.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 215.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 183.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (23.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([6-C]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown once. Find the probability of getting an odd number lying between 1 and 6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 168.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 156.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 143.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 118.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 4) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (24.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([6-D]) Tj /F1 10 Tf 0 0 0 rg ( A dice is thrown once. Find the probability of getting a square number lying between 1 and 6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 687.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (25.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([7-A]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the sum of numbers appeared is <) Tj (= 8?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 647.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 13/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 622.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 2/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 603.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (26.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([7-B]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the sum of numbers appeared is <) Tj (= 9?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 588.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 563.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 538.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 519.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (27.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([7-C]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the sum of numbers appeared is <) Tj (= 10?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 504.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 479.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 467.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 454.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 7/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 435.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (28.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([7-D]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the sum of numbers appeared is <) Tj (= 11?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 420.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 17/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 408.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 395.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 383.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 35/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 370.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 19/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 351.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (29.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([8-A]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the numbers shown are equal?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 336.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 324.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 311.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 13/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 299.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 286.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 2/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 267.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (30.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([8-B]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the numbers shown are > 4?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 252.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 240.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 227.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 215.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 183.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (31.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([8-C]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the numbers shown are prime numbers?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 168.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 156.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 143.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 118.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/6) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 5) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (32.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([8-D]) Tj /F1 10 Tf 0 0 0 rg ( When two dice are thrown, what is the probability that the numbers shown are odd numbers?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 673.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.054812 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (33.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([9-A]) Tj /F1 10 Tf 0 0 0 rg ( One card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that the) Tj T* 0 Tw (card is either a red card or a king?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 659.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 646.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 634.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 10/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 621.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 609.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.125738 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (34.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([9-B]) Tj /F1 10 Tf 0 0 0 rg ( One card is drawn at random from a pack of 52 cards. What is the probability that the card is either) Tj T* 0 Tw (a '2' of spades or a jack?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 549.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 9/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 11/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 524.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 511.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 478.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (35.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([9-C]) Tj /F1 10 Tf 0 0 0 rg ( One card is drawn at random from a pack of 52 cards. What is the probability that the card is) Tj T* (either a queen of black colour or a card of diamond?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 464.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 17/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 439.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 15/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 426.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 414.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 2/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 381.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (36.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([9-D]) Tj /F1 10 Tf 0 0 0 rg ( One card is drawn at random from a pack of 52 cards. What is the probability that the card is) Tj T* (either a king or a queen?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 366.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 51/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 354.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 341.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 329.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 316.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 283.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (37.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([10-A]) Tj /F1 10 Tf 0 0 0 rg ( What is the probability that a card drawn at random from a pack of 52 cards is either a king or a) Tj T* (number card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 269.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 17/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 256.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 244.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 231.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 219.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 10/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 186.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (38.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([10-B]) Tj /F1 10 Tf 0 0 0 rg ( What is the probability that a card drawn at random from a pack of 52 cards is either a jack or a) Tj T* (non face card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 171.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 159.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 146.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 134.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 121.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 11/13) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 6) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (39.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([10-C]) Tj /F1 10 Tf 0 0 0 rg ( What is the probability that a card drawn at random from a pack of 52 cards is either a black face) Tj T* (or a black card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 8/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 7/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (40.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([10-D]) Tj /F1 10 Tf 0 0 0 rg ( What is the probability that a card drawn at random from a pack of 52 cards is either a non ace) Tj T* (card of red colour or non face card of black colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 21/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (41.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([11-A]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has both the Aces is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 549.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 32/24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 20/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 524.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 8/663) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 511.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 105/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (42.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([11-B]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has both the number cards is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 477.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 7/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 17/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 452.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 95/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 440.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 220/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 427.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 105/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 394.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (43.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([11-C]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. The probability that all of them are black colour) Tj T* (cards is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 380.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 355.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 342.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 330.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 51/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 310.8661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (44.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([11-D]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. The probability that all of them are queen cards is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 296.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5524/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 283.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 224/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 271.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 258.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 246.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 226.8661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (45.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([12-A]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has no honours card is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 212.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 199.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 32/24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 187.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 20/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 174.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 8/663) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 162.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 105/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 142.8661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (46.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([12-B]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has no face card is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 128.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 10/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 115.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 15/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 103.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 9/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 90.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 8/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 78.36614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/17) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 7) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (47.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([12-C]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has no number card is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 20/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 91/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 25/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 81/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 687.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (48.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([12-D]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 2 cards are drawn. The probability that it has no spade card is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 13/34) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/221) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 647.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 19/34) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 441/442) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 622.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 21/34) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 589.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (49.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([13-A]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one Ace, one King) Tj T* (and one Queen?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 575.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4324/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 550.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 16/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 537.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 6/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 525.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 252/1105) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.000193 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (50.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([13-B]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one face card, one) Tj T* 0 Tw (number card and one Ace card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 477.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 432/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 108/2275) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 452.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 274/5525) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 440.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 252/2275) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 427.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1323/2275) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 394.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (51.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([13-C]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one heart, one) Tj T* (diamond and one club?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 380.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/1700) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 159/1700) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 355.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 169/1700) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 342.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 121/1700) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 330.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1699/1700) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 297.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (52.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([13-D]) Tj /F1 10 Tf 0 0 0 rg ( From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one black card,) Tj T* (one face card and one black face card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 282.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/425) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 22/425) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 257.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 424/425) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 245.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 36/425) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 232.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 21/425) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 199.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.000212 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (53.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([14-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 3 red, 5 yellow and 4 green balls. 3 balls are drawn randomly. The probability that) Tj T* 0 Tw (the drawn balls are of different colours is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 185.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 12/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 160.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 147.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 8/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 135.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 37/44) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 8) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (54.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([14-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 4 blue, 6 orange and 5 red balls. 3 balls are drawn randomly. The probability that) Tj T* (the drawn balls are of different colours is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 90/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 24/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 15/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 35/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.105712 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (55.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([14-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 5 pink, 7 purple and 5 black balls. 3 balls are drawn randomly. The probability that) Tj T* 0 Tw (the drawn balls are of different colours is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 27/136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 47/136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 35/136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 19/136) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.050212 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (56.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([14-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 8 green, 9 black and 7 grey balls. 3 balls are drawn randomly. The probability that) Tj T* 0 Tw (the drawn balls are of different colours is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 252/253) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/253) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 84/253) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 37/253) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 63/253) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (57.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([15-A]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 4 black balls, 3 red balls and 5 green balls. 2 balls are drawn at random. What is) Tj T* (the probability that both are of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 47/68) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 19/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (58.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([15-B]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 5 pink, 4 orange and 6 yellow balls. 3 balls are drawn at random. What is the) Tj T* (probability that all of them are of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 34/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 454/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 47/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (59.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([15-C]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 6 blue, 5 green and 7 black balls. 4 balls are drawn at random. What is the) Tj T* (probability that all of them are of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 47/612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 61/612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.045647 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (60.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([15-D]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 7 red, 6 blue and 8 pink balls. 5 balls are drawn at random. What is the probability) Tj T* 0 Tw (that all of them are of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/6783) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 6782/6783) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 67/6783) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 22/20349) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 247.9058 28.34646 Tm (Probability - Set 1  |  Page 9) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (61.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([16-A]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 5 green, 4 yellow and 3 white marbles. 3 marbles are drawn at random. What is) Tj T* (the probability that they are not of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 13/44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 41/44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 13/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 12/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (62.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([16-B]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 4 black, 3 blue and 2 red marbles. 2 marbles are drawn at random. What is the) Tj T* (probability that they are not of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 13/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 17/18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (63.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([16-C]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 6 yellow, 5 green and 4 white marbles. 2 marbles are drawn at random. What is) Tj T* (the probability that they are not of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/105) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 29/105) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 104/105) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 74/105) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (64.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([16-D]) Tj /F1 10 Tf 0 0 0 rg ( A box contains 7 red, 6 blue and 5 orange marbles. 3 marbles are drawn at random. What is the) Tj T* (probability that they are not of the same colour?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 751/816) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 715/816) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/816) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 815/816) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 354.3661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (65.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([17-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 5 red and 8 black balls. Two draws of three balls each are made, the balls being) Tj T* (replaced after the first draw. What is the chance that the balls were red in the first draw and black in the) Tj T* (second?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 339.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 140/20449) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 327.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 56/143) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 314.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 28/143) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 302.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/143) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 289.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 33/143) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (66.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([17-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 4 yellow and 7 pink balls. Two draws of three balls each are made, with) Tj T* (replacement after the first draw. What is the chance that the balls were yellow in the first draw and pink in) Tj T* (the second?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 228.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 37/5445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 216.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 48/5445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 203.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5444/5445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 191.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/5445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 178.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 28/5445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 132.3661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (67.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([17-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 6 red and 5 green balls. Two draws of three balls each are made, with) Tj T* (replacement after the first draw. What is the chance that the balls were red in the first draw and green in) Tj T* (the second?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 117.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 105.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 14/33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 92.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 8/1089) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 80.36614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/1089) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 67.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1088/1089) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 10) Tj T* ET
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (68.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([17-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 4 purple and 6 black balls. Two draws of three balls each are made, with) Tj T* (replacement after the first draw. What is the chance that the balls were purple in the first draw and black in) Tj T* (the second?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 729.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 717.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 23/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 704.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 179/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 692.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 17/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 679.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 37/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 646.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (69.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([18-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 6 red and 3 white balls. Four balls are drawn out one by one, not replaced. What) Tj T* (is the probability that they are alternately of different colours?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 632.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 619.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/84) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 607.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 594.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 582.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 549.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (70.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([18-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 7 pink and 4 orange balls. Five balls are drawn out one by one, not replaced.) Tj T* (What is the probability that they are alternately of different colours?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 534.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/110) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 522.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 509.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 497.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 484.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 7/110) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (71.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([18-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 8 yellow and 5 blue balls. Three balls are drawn out one by one, not replaced.) Tj T* (What is the probability that they are alternately of different colours?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 437.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 424.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 10/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 412.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 399.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 17/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 387.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 38/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 354.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (72.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([18-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 9 white and 6 black balls. Three balls are drawn out one by one, not replaced.) Tj T* (What is the probability that they are alternately of different colours?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 339.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 9/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 327.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 314.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 2/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 302.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 107/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 289.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 4/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 256.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (73.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([19-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 11 white balls and some red balls. If the probability of drawing a red ball is double) Tj T* (that of a white ball, find the number of red balls in the bag.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 242.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 229.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 217.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 204.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 192.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 159.3661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.028712 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (74.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([19-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 12 pink balls and some orange balls. If the probability of drawing an orange ball is) Tj T* 0 Tw (triple that of a pink ball, find the number of orange balls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 144.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 132.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 119.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 107.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 94.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 11) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (75.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([19-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 13 green balls and some yellow balls. If the probability of drawing a yellow ball is) Tj T* (double that of a green ball, find the number of yellow balls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 65) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (76.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([19-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 14 purple balls and some white balls. If the probability of drawing a white ball is) Tj T* (triple that of a purple ball, find the number of white balls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (77.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([20-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains four blue shirts, five red shirts and six yellow shirts. Three shirts are drawn) Tj T* (randomly. What is the probability that exactly one of them is blue?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 36/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 40/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 44/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 48/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 31/91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (78.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([20-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains five black shirts, six white shirts and seven green shirts. Four shirts are drawn) Tj T* (randomly. What is the probability that exactly one of them is black?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 143/306) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/306) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 111/306) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 113/306) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 305/306) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (79.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([20-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains six yellow shirts, seven red shirts and eight pink shirts. Three shirts are drawn) Tj T* (randomly. What is the probability that exactly one of them is yellow?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 15/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 18/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 9/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/38) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (80.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([20-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains seven white shirts, eight black shirts and nine green shirts. Four shirts are drawn) Tj T* (randomly. What is the probability that exactly one of them is white?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 340/759) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/759) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 68/759) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 351/759) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 111/759) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.113712 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (81.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([21-A]) Tj /F1 10 Tf 0 0 0 rg ( In a box carrying one dozen of oranges, one-third have become bad. If 3 oranges are taken out at) Tj T* 0 Tw (random, what is the probability that at least one is good?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 54/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 45/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 3/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 12) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (82.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([21-B]) Tj /F1 10 Tf 0 0 0 rg ( In a box carrying two dozen apples, one-sixth have become bad. If 4 apples are taken out at) Tj T* (random, what is the probability that at least one is good?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2125/5313) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/5313) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/10626) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 10625/10626) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.114433 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (83.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([21-C]) Tj /F1 10 Tf 0 0 0 rg ( In a box carrying one dozen bananas, one-fourth have become bad. If 3 bananas are taken out at) Tj T* 0 Tw (random, what is the probability that at least one is good?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 219/220) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 111/220) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 169/220) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 113/220) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (84.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([21-D]) Tj /F1 10 Tf 0 0 0 rg ( In a box carrying two dozen oranges, one-third have become bad. If 2 oranges are taken out at) Tj T* (random, what is the probability that at least one is good?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/69) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 62/69) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 31/69) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 21/69) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (85.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([22-A]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 63 cards \(numbered 1 to 63\). Two cards are picked at random, one after another) Tj T* (without replacement. What is the probability that the sum of the numbers on both cards is even?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 11/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 34/63) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/63) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) Other than those given as option) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (86.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([22-B]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 21 cards \(numbered 1 to 21\). Two cards are picked at random without) Tj T* (replacement. What is the probability that the sum of the numbers is even?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 10/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 17/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) Other than those given as option) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (87.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([22-C]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 35 cards \(numbered 1 to 35\). Two cards are picked at random without) Tj T* (replacement. What is the probability that the sum of the numbers is even?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 17/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 33/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 12/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) Other than those given as option) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (88.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([22-D]) Tj /F1 10 Tf 0 0 0 rg ( A bag contains 43 cards \(numbered 1 to 43\). Two cards are picked at random without) Tj T* (replacement. What is the probability that the sum of the numbers is even?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/43) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 12/43) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 21/43) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 33/43) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) Other than those given as option) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 13) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (89.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([23-A]) Tj /F1 10 Tf 0 0 0 rg ( Let E be the set of all integers with 1 at their unit place. The probability that a number chosen) Tj T* (from {2, 3, 4, ..., 50} is an element of E is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/49) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/49) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/49) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/49) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 10/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (90.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([23-B]) Tj /F1 10 Tf 0 0 0 rg ( Let P be the set of all integers with 2 at their unit place. The probability that a number chosen) Tj T* (from {2, 3, 4, ..., 60} is an element of P is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 6/59) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/59) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 10/37) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 8/59) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/59) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (91.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([23-C]) Tj /F1 10 Tf 0 0 0 rg ( Let Q be the set of all prime numbers. The probability that a number chosen from {2, 3, 4, ..., 40}) Tj T* (is an element of Q is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 4/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 3/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (92.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([23-D]) Tj /F1 10 Tf 0 0 0 rg ( Let S be the set of all multiples of 5. The probability that a number chosen from {2, 3, 4, ..., 30} is) Tj T* (an element of S is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 3/29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 6/29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (93.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([24-A]) Tj /F1 10 Tf 0 0 0 rg ( There are 4 boys and 4 girls. They sit in a row randomly. What is the chance that all the girls do) Tj T* (not sit together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 13/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (94.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([24-B]) Tj /F1 10 Tf 0 0 0 rg ( There are 3 boys and 3 girls. They sit in a row randomly. What is the chance that all the girls do) Tj T* (not sit together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (95.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([24-C]) Tj /F1 10 Tf 0 0 0 rg ( There are 2 boys and 2 girls. They sit in a row randomly. What is the chance that all the boys do) Tj T* (not sit together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1/3) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 14) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (96.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([24-D]) Tj /F1 10 Tf 0 0 0 rg ( There are 5 boys and 5 girls. They sit in a row randomly. What is the chance that all the boys do) Tj T* (not sit together?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 37/42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 41/42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 7/8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (97.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([25-A]) Tj /F1 10 Tf 0 0 0 rg ( A positive integer is selected at random and is divided by 7. The probability that the remainder is) Tj T* (1 is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 6/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (98.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([25-B]) Tj /F1 10 Tf 0 0 0 rg ( A composite number is selected at random from the first 30 natural numbers and it is divisible by) Tj T* (6. The probability that the remainder is ....) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 18/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 12/19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (99.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([25-C]) Tj /F1 10 Tf 0 0 0 rg ( A positive integer is selected at random and is divided by 5. The probability that the remainder is) Tj T* (2 is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 3/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm -0.138644 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (100.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([25-D]) Tj /F1 10 Tf 0 0 0 rg ( A composite number is selected at random from the first 20 natural numbers and it is divisible by) Tj T* 0 Tw (5. The probability that the remainder is ....) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 9/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 13/22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 3/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 10/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (101.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([26-A]) Tj /F1 10 Tf 0 0 0 rg ( A number is selected at random from 1 to 50 natural numbers. The probability that it is a prime) Tj T* (number is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 7/10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 49/50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (102.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([26-B]) Tj /F1 10 Tf 0 0 0 rg ( A number is selected at random from 1 to 40 natural numbers. The probability that it is an even) Tj T* (number is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 4/5) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 15) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (103.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([26-C]) Tj /F1 10 Tf 0 0 0 rg ( A number is selected at random from 1 to 50 natural numbers. The probability that it is a) Tj T* (composite number is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 11/15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 17/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 11/25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 17/25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 11/25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (104.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([26-D]) Tj /F1 10 Tf 0 0 0 rg ( A number is selected at random from 1 to 20 natural numbers. The probability that it is an odd) Tj T* (number is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 3/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (105.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([27-A]) Tj /F1 10 Tf 0 0 0 rg ( There are 36 tickets numbered from 1 to 36. If two tickets are drawn at random without) Tj T* (replacement one by one, find the probability that both have a number which is a multiple of 5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (106.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([27-B]) Tj /F1 10 Tf 0 0 0 rg ( There are 40 tickets numbered from 1 to 40. If two tickets are drawn at random without) Tj T* (replacement, find the probability that both have a number which is a multiple of 6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (107.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([27-C]) Tj /F1 10 Tf 0 0 0 rg ( There are 20 tickets numbered from 1 to 20. If two tickets are drawn at random without) Tj T* (replacement, find the probability that both have a number which is a multiple of 7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/190) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/160) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/180) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (108.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([27-D]) Tj /F1 10 Tf 0 0 0 rg ( There are 25 tickets numbered from 1 to 25. If two tickets are drawn at random without) Tj T* (replacement, find the probability that both have a number which is a multiple of 3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/75) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 19/75) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/75) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 23/75) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (109.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([28-A]) Tj /F1 10 Tf 0 0 0 rg ( Out of five girls and three boys, four children are to be randomly selected for a quiz contest.) Tj T* (What is the probability that all the selected children are girls?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 16) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (110.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([28-B]) Tj /F1 10 Tf 0 0 0 rg ( Out of six girls and seven boys, five children are to be randomly selected for a quiz contest.) Tj T* (What is the probability that all the selected children are boys?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/429) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 23/429) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 7/429) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 55/429) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (111.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([28-C]) Tj /F1 10 Tf 0 0 0 rg ( Out of four girls and three boys, two children are to be randomly selected for a quiz contest.) Tj T* (What is the probability that all the selected children are girls?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (112.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([28-D]) Tj /F1 10 Tf 0 0 0 rg ( Out of six girls and five boys, four children are to be randomly selected for a quiz contest. What) Tj T* (is the probability that all the selected children are boys?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.8661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (113.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([29-A]) Tj /F1 10 Tf 0 0 0 rg ( A problem in arithmetic is given to three students A, B and C whose chances of solving it are) Tj T* (1/2, 3/4 and 1/4 respectively. The probability that the problem will be solved if all of them try independently) Tj T* (is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 437.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 29/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 424.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 3/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 412.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 399.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 387.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (114.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([29-B]) Tj /F1 10 Tf 0 0 0 rg ( A problem in arithmetic is given to three students K, L and M whose chances of solving it are) Tj T* (1/3, 2/3 and 1/6 respectively. The probability that the problem will be solved if all of them try independently) Tj T* (is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 326.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 26/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 313.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 301.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 2/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 288.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 22/27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 276.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 229.8661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (115.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([29-C]) Tj /F1 10 Tf 0 0 0 rg ( A problem in arithmetic is given to three students X, Y and Z whose chances of solving it are) Tj T* (1/4, 5/6 and 1/3 respectively. The probability that the problem will be solved if all of them try independently) Tj T* (is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 215.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 190.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 11/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 177.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 165.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 17) Tj T* ET
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (116.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([29-D]) Tj /F1 10 Tf 0 0 0 rg ( A problem in arithmetic is given to three students Q, R and S whose chances of solving it are) Tj T* (1/5, 6/7 and 1/7 respectively. The probability that the problem will be solved if all of them try independently) Tj T* (is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 729.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/245) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 717.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 221/245) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 704.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 219/245) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 692.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 117/245) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 679.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (117.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([30-A]) Tj /F1 10 Tf 0 0 0 rg ( In a leap year the probability of getting 53 Sundays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (118.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([30-B]) Tj /F1 10 Tf 0 0 0 rg ( In a non-leap year the probability of getting 53 Mondays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 549.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 524.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 511.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (119.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([30-C]) Tj /F1 10 Tf 0 0 0 rg ( In a leap year the probability of getting 53 Tuesdays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 477.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 452.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 440.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 427.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 408.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (120.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([30-D]) Tj /F1 10 Tf 0 0 0 rg ( In a non-leap year the probability of getting 53 Wednesdays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 393.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 381.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 368.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 356.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 343.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 324.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (121.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([31-A]) Tj /F1 10 Tf 0 0 0 rg ( In a non-leap year the probability of getting exactly 52 Mondays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 309.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 6/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 297.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 284.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 272.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 259.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 240.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (122.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([31-B]) Tj /F1 10 Tf 0 0 0 rg ( In a leap year the probability of getting exactly 52 Thursdays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 225.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 213.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 200.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 188.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 175.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 156.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (123.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([31-C]) Tj /F1 10 Tf 0 0 0 rg ( In a non-leap year the probability of getting exactly 52 Fridays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 141.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 6/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 129.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 116.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 104.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 91.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 18) Tj T* ET
+q
+1 0 0 1 62.69291 771.3661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (124.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([31-D]) Tj /F1 10 Tf 0 0 0 rg ( In a leap year the probability of getting exactly 52 Saturdays is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 744.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 719.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 673.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (125.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([32-A]) Tj /F1 10 Tf 0 0 0 rg ( In a school there are 200 children born between 1st January 1999 and 30th June 1999 \(end) Tj T* (dates included\). The probability that no two children have the same birthday is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 659.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 646.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 634.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 363/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 621.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 2/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 609.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 576.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (126.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([32-B]) Tj /F1 10 Tf 0 0 0 rg ( In a school there are 150 children born between 2nd March 2020 and 3rd July 2020 \(end dates) Tj T* (included\). The probability that no two children have the same birthday is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 549.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 36/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 524.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 511.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 478.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (127.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([32-C]) Tj /F1 10 Tf 0 0 0 rg ( In a school there are 180 children born between 1st January 2021 and 31st May 2021 \(end) Tj T* (dates included\). The probability that no two children have the same birthday is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 464.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 4/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 439.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 426.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 7/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 414.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 381.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (128.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([32-D]) Tj /F1 10 Tf 0 0 0 rg ( In a school there are 250 children born between 1st January 1998 and 30th June 1998 \(end) Tj T* (dates included\). The probability that no two children have the same birthday is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 366.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 354.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 341.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 363/365) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 329.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 316.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 283.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (129.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([33-A]) Tj /F1 10 Tf 0 0 0 rg ( A committee of 5 people is to be formed among 4 girls and 5 boys. What is the probability that) Tj T* (the committee will have fewer boys than girls?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 269.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 256.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 7/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 244.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 3/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 231.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 219.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 186.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (130.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([33-B]) Tj /F1 10 Tf 0 0 0 rg ( A committee of 4 people is to be formed among 5 girls and 6 boys. What is the probability that) Tj T* (the committee will have fewer boys than girls?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 171.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 13/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 159.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 5/11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 146.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 6/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 134.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 7/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 121.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 19) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (131.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([33-C]) Tj /F1 10 Tf 0 0 0 rg ( A committee of 3 people is to be formed among 7 girls and 8 boys. What is the probability that) Tj T* (the committee will have fewer girls than boys?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 252/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 33/65) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 247/455) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (132.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([33-D]) Tj /F1 10 Tf 0 0 0 rg ( A committee of 5 people is to be formed among 5 girls and 4 boys. What is the probability that) Tj T* (the committee will have fewer girls than boys?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 9/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (133.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([34-A]) Tj /F1 10 Tf 0 0 0 rg ( Three mangoes and three apples are kept in a box. If two fruits are chosen at random, find the) Tj T* (probability that one is a mango and the other is an apple.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 4/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 3/5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 465.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (134.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([34-B]) Tj /F1 10 Tf 0 0 0 rg ( Four oranges and four pineapples are kept in a box. If three fruits are chosen at random, find) Tj T* (the probability that two of them are oranges and the other is a pineapple.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 3/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 2/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 5/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 413.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 1/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 6/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (135.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([34-C]) Tj /F1 10 Tf 0 0 0 rg ( Five mangoes and five apples are kept in a box. If four fruits are chosen at random, find the) Tj T* (probability that one is a mango and the other fruits are apples.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 353.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 1/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 340.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 13/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 19/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 5/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 303.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 11/21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 270.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (136.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([34-D]) Tj /F1 10 Tf 0 0 0 rg ( Six oranges and six pineapples are kept in a box. If five fruits are chosen at random, find the) Tj T* (probability that three of them are oranges and the other fruits are pineapples.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 255.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 37/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 243.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 25/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 15/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 218.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 19/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 205.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) 41/66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (137.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([35-A]) Tj /F1 10 Tf 0 0 0 rg ( Out of 15 students in a class, 7 are from Maharashtra, 5 from Karnataka and 3 from Goa. Four) Tj T* (students are selected at random. What are the chances that at least one is from Karnataka?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 158.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 12/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 145.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 11/13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 100/15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 51/15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 108.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 20) Tj T* ET
+q
+1 0 0 1 62.69291 757.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (138.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([35-B]) Tj /F1 10 Tf 0 0 0 rg ( Out of 20 students in a class, 8 are from Telangana, 6 from AP and 6 from Gujarat. Three) Tj T* (students are selected at random. What are the chances that at least one is from Telangana?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 2/57) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 25/57) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 718.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 1/57) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 705.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 46/57) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (139.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([35-C]) Tj /F1 10 Tf 0 0 0 rg ( Out of 10 students in a class, 2 are from Maharashtra, 4 from Karnataka and 4 from Goa. Four) Tj T* (students are selected at random. What are the chances that at least one is from Karnataka?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 645.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 5/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 633.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 620.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 13/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 11/14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 595.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (140.) Tj /F1 10 Tf ( ) Tj /F1 8 Tf .466667 .466667 .466667 rg ([35-D]) Tj /F1 10 Tf 0 0 0 rg ( Out of 25 students in a class, 10 are from Telangana, 7 from AP and 8 from Gujarat. Three) Tj T* (students are selected at random. What are the chances that at least one is from Telangana?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(A\) 369/460) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 535.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(B\) 1/460) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 523.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(C\) 117/460) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 510.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(D\) 127/460) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 498.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.5 Tm /F1 10 Tf 12.5 TL (\(E\) None) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 21) Tj T* ET
+q
+1 0 0 1 62.69291 766.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 743.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (1) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (2) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (3) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (4) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (5) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (6) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (7) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (8) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (9) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (10) Tj /F1 10 Tf (-B) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 728.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (11) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (12) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (13) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (14) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (15) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (16) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (17) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (18) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (19) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (20) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 713.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (21) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (22) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (23) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (24) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (25) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (26) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (27) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (28) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (29) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (30) Tj /F1 10 Tf (-E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 698.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (31) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (32) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (33) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (34) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (35) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (36) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (37) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (38) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (39) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (40) Tj /F1 10 Tf (-B) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 683.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (41) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (42) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (43) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (44) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (45) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (46) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (47) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (48) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (49) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (50) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 668.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (51) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (52) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (53) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (54) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (55) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (56) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (57) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (58) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (59) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (60) Tj /F1 10 Tf (-E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 653.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (61) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (62) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (63) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (64) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (65) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (66) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (67) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (68) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (69) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (70) Tj /F1 10 Tf (-E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 638.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (71) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (72) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (73) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (74) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (75) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (76) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (77) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (78) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (79) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (80) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 623.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (81) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (82) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (83) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (84) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (85) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (86) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (87) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (88) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (89) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (90) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 608.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (91) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (92) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (93) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (94) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (95) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (96) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (97) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (98) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (99) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (100) Tj /F1 10 Tf (-D) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 593.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (101) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (102) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (103) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (104) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (105) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (106) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (107) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (108) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (109) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (110) Tj /F1 10 Tf (-C) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 578.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (111) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (112) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (113) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (114) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (115) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (116) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (117) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (118) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (119) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (120) Tj /F1 10 Tf (-B) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 563.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (121) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (122) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (123) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (124) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (125) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (126) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (127) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (128) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (129) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (130) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 548.8661 cm
+q
+BT 1 0 0 1 0 5 Tm 15 TL /F2 10 Tf 0 0 0 rg (131) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (132) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (133) Tj /F1 10 Tf (-E) Tj ( ) Tj ( ) Tj /F2 10 Tf (134) Tj /F1 10 Tf (-A) Tj ( ) Tj ( ) Tj /F2 10 Tf (135) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (136) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (137) Tj /F1 10 Tf (-B) Tj ( ) Tj ( ) Tj /F2 10 Tf (138) Tj /F1 10 Tf (-D) Tj ( ) Tj ( ) Tj /F2 10 Tf (139) Tj /F1 10 Tf (-C) Tj ( ) Tj ( ) Tj /F2 10 Tf (140) Tj /F1 10 Tf (-A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 538.8661 cm
+Q
+q
+1 0 0 1 62.69291 514.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Solutions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 494.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (1. \(A\) 35/128) Tj /F1 9.5 Tf ( - 8C4 / 2^8 = 70/256 = 35/128.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 477.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (2. \(C\) 15/64) Tj /F1 9.5 Tf ( - 6C4 / 2^6 = 15/64.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 461.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (3. \(E\) 3/8) Tj /F1 9.5 Tf ( - 4C2 / 2^4 = 6/16 = 3/8.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 444.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (4. \(D\) 5/16) Tj /F1 9.5 Tf ( - 5C2 / 2^5 = 10/32 = 5/16.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 428.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (5. \(B\) 23/256) Tj /F1 9.5 Tf ( - \(9C7 + 9C8 + 9C9\) / 2^9 = \(36 + 9 + 1\)/512 = 46/512 = 23/256.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 411.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (6. \(A\) 11/32) Tj /F1 9.5 Tf ( - \(6C4 + 6C5 + 6C6\) / 64 = \(15 + 6 + 1\)/64 = 22/64 = 11/32.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 395.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (7. \(E\) 1/2) Tj /F1 9.5 Tf ( - \(10 + 5 + 1\)/32 = 16/32 = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 378.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (8. \(C\) 11/16) Tj /F1 9.5 Tf ( - \(6 + 4 + 1\)/16 = 11/16.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 362.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (9. \(C\) 29/128) Tj /F1 9.5 Tf ( - \(7C0 + 7C1 + 7C2\) / 128 = \(1 + 7 + 21\)/128 = 29/128.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 345.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (10. \(B\) 21/32) Tj /F1 9.5 Tf ( - \(1 + 6 + 15 + 20\)/64 = 42/64 = 21/32.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 329.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (11. \(E\) 11/16) Tj /F1 9.5 Tf ( - \(1 + 4 + 6\)/16 = 11/16.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 312.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (12. \(B\) 7/8) Tj /F1 9.5 Tf ( - 1 - P\(3 heads\) = 1 - 1/8 = 7/8.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 296.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (13. \(D\) 1/1024) Tj /F1 9.5 Tf ( - \(1/2\)^10 = 1/1024.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 279.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (14. \(B\) 1/256) Tj /F1 9.5 Tf ( - \(1/2\)^8 = 1/256.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 263.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (15. \(A\) 1/64) Tj /F1 9.5 Tf ( - \(1/2\)^6 = 1/64.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 246.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (16. \(C\) 1/16) Tj /F1 9.5 Tf ( - \(1/2\)^4 = 1/16.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (17. \(C\) 2/3) Tj /F1 9.5 Tf ( - Divisible by 3: {3, 6}. Not divisible = 4 outcomes, 4/6 = 2/3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 213.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (18. \(A\) 1/2) Tj /F1 9.5 Tf ( - Odd numbers {1, 3, 5}: 3/6 = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 197.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (19. \(E\) 5/6) Tj /F1 9.5 Tf ( - Only 4 is divisible by 4. Favourable = 5, so 5/6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 180.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (20. \(A\) 5/6) Tj /F1 9.5 Tf ( - Only 6 is divisible by 6. Favourable = 5, so 5/6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 164.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (21. \(C\) 1/2) Tj /F1 9.5 Tf ( - Numbers: 3, 4, 5. 3/6 = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 147.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (22. \(B\) 1/2) Tj /F1 9.5 Tf ( - Prime numbers on a dice: 2, 3, 5. 3/6 = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (23. \(C\) 1/3) Tj /F1 9.5 Tf ( - Between 1 and 6: 2, 3, 4, 5. Odd: 3, 5. Sample space is 6, so 2/6 = 1/3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 114.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (24. \(A\) 1/6) Tj /F1 9.5 Tf ( - Between 1 and 6, only 4 is a square. 1/6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 98.36614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (25. \(C\) 13/18) Tj /F1 9.5 Tf ( - Sum >) Tj (= 9: 4 + 3 + 2 + 1 = 10 ways. 1 - 10/36 = 26/36 = 13/18.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 81.86614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (26. \(E\) 5/6) Tj /F1 9.5 Tf ( - Sum >) Tj (= 10: 3 + 2 + 1 = 6 ways. 1 - 6/36 = 30/36 = 5/6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 65.36614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (27. \(D\) 11/12) Tj /F1 9.5 Tf ( - Sum >) Tj (= 11: 2 + 1 = 3 ways. 1 - 3/36 = 33/36 = 11/12.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 22) Tj T* ET
+q
+1 0 0 1 62.69291 772.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (28. \(D\) 35/36) Tj /F1 9.5 Tf ( - Only sum 12 is excluded \(1 way\). 1 - 1/36 = 35/36.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 755.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (29. \(B\) 1/6) Tj /F1 9.5 Tf ( - Doubles: 6 outcomes. 6/36 = 1/6.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 739.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (30. \(E\) 1/9) Tj /F1 9.5 Tf ( - Both numbers in {5, 6}: 2 x 2 = 4. 4/36 = 1/9.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 722.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (31. \(B\) 1/4) Tj /F1 9.5 Tf ( - Both in {2, 3, 5}: 3 x 3 = 9. 9/36 = 1/4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (32. \(E\) 1/4) Tj /F1 9.5 Tf ( - Both in {1, 3, 5}: 3 x 3 = 9. 9/36 = 1/4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 689.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (33. \(B\) 7/13) Tj /F1 9.5 Tf ( - Red = 26, kings = 4, red kings = 2. \(26 + 4 - 2\)/52 = 28/52 = 7/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 673.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (34. \(E\) 5/52) Tj /F1 9.5 Tf ( - 1 + 4 = 5 cards. 5/52.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 656.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (35. \(C\) 15/52) Tj /F1 9.5 Tf ( - Black queens = 2, diamonds = 13. \(2 + 13\)/52 = 15/52.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 640.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (36. \(B\) 2/13) Tj /F1 9.5 Tf ( - 4 + 4 = 8. 8/52 = 2/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 623.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (37. \(E\) 10/13) Tj /F1 9.5 Tf ( - Kings = 4, number cards \(2 to 10\) = 36. 40/52 = 10/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 607.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (38. \(E\) 11/13) Tj /F1 9.5 Tf ( - Jacks = 4, non face cards = 40 \(no overlap\). 44/52 = 11/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 578.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (39. \(A\) 8/13) Tj /F1 9.5 Tf ( - As per the book's key, read as 'black card or face card': black = 26, red face cards = 6. 32/52 =) Tj T* (8/13. \(Read literally, 'black face or black card' would be 26/52 = 1/2, which is not an option.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (40. \(B\) 11/13) Tj /F1 9.5 Tf ( - Red non-aces = 26 - 2 = 24. Black non-face = 26 - 6 = 20. 44/52 = 11/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 545.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (41. \(A\) 1/221) Tj /F1 9.5 Tf ( - 4C2 / 52C2 = 6/1326 = 1/221.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 528.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (42. \(E\) 105/221) Tj /F1 9.5 Tf ( - 36C2 / 52C2 = 630/1326 = 105/221.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 512.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (43. \(B\) 2/17) Tj /F1 9.5 Tf ( - 26C3 / 52C3 = 2600/22100 = 2/17.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 495.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (44. \(C\) 1/5525) Tj /F1 9.5 Tf ( - 4C3 / 52C3 = 4/22100 = 1/5525.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 466.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (45. \(E\) 105/221) Tj /F1 9.5 Tf ( - Following the book, honours = A, K, Q, J \(16 cards\). Non-honours = 36. 36C2 / 52C2 =) Tj T* (630/1326 = 105/221.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (46. \(A\) 10/17) Tj /F1 9.5 Tf ( - Non face cards = 40. 40C2 / 52C2 = 780/1326 = 10/17.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 433.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (47. \(B\) 20/221) Tj /F1 9.5 Tf ( - Non number cards \(A, K, Q, J\) = 16. 16C2 / 52C2 = 120/1326 = 20/221.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 417.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (48. \(C\) 19/34) Tj /F1 9.5 Tf ( - Non-spades = 39. 39C2 / 52C2 = 741/1326 = 19/34.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (49. \(C\) 16/5525) Tj /F1 9.5 Tf ( - 4 x 4 x 4 / 52C3 = 64/22100 = 16/5525.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 384.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (50. \(A\) 432/5525) Tj /F1 9.5 Tf ( - 12 x 36 x 4 / 22100 = 1728/22100 = 432/5525.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (51. \(C\) 169/1700) Tj /F1 9.5 Tf ( - 13 x 13 x 13 / 22100 = 2197/22100 = 169/1700.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 338.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (52. \(D\) 36/425) Tj /F1 9.5 Tf ( - Book's method: 26 x 12 x 6 / 52C3 = 1872/22100 = 36/425. \(This treats the three roles as) Tj T* (independent choices; the book's key follows it.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 322.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (53. \(A\) 3/11) Tj /F1 9.5 Tf ( - 3 x 5 x 4 / 12C3 = 60/220 = 3/11.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 305.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (54. \(C\) 24/91) Tj /F1 9.5 Tf ( - 4 x 6 x 5 / 15C3 = 120/455 = 24/91.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 289.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (55. \(D\) 35/136) Tj /F1 9.5 Tf ( - 5 x 7 x 5 / 17C3 = 175/680 = 35/136.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 272.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (56. \(E\) 63/253) Tj /F1 9.5 Tf ( - 8 x 9 x 7 / 24C3 = 504/2024 = 63/253.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 256.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (57. \(C\) 19/66) Tj /F1 9.5 Tf ( - \(4C2 + 3C2 + 5C2\) / 12C2 = \(6 + 3 + 10\)/66 = 19/66.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 239.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (58. \(A\) 34/455) Tj /F1 9.5 Tf ( - \(5C3 + 4C3 + 6C3\) / 15C3 = \(10 + 4 + 20\)/455 = 34/455.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 223.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (59. \(B\) 11/612) Tj /F1 9.5 Tf ( - \(6C4 + 5C4 + 7C4\) / 18C4 = \(15 + 5 + 35\)/3060 = 55/3060 = 11/612.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 206.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (60. \(E\) None) Tj /F1 9.5 Tf ( - \(7C5 + 6C5 + 8C5\) / 21C5 = \(21 + 6 + 56\)/20349 = 83/20349, which is not listed, so None.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 190.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (61. \(B\) 41/44) Tj /F1 9.5 Tf ( - Same colour = \(10 + 4 + 1\)/220 = 3/44. Not same = 1 - 3/44 = 41/44.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 173.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (62. \(C\) 13/18) Tj /F1 9.5 Tf ( - Same colour = \(6 + 3 + 1\)/36 = 10/36. Not same = 26/36 = 13/18.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 157.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (63. \(D\) 74/105) Tj /F1 9.5 Tf ( - Same colour = \(15 + 10 + 6\)/105 = 31/105. Not same = 74/105.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 140.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (64. \(A\) 751/816) Tj /F1 9.5 Tf ( - Same colour = \(35 + 20 + 10\)/816 = 65/816. Not same = 751/816.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 124.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (65. \(A\) 140/20449) Tj /F1 9.5 Tf ( - [5C3/13C3] x [8C3/13C3] = \(10/286\) x \(56/286\) = 560/81796 = 140/20449.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 107.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (66. \(E\) 28/5445) Tj /F1 9.5 Tf ( - \(4C3/11C3\) x \(7C3/11C3\) = \(4/165\) x \(35/165\) = 140/27225 = 28/5445.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 91.36614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (67. \(C\) 8/1089) Tj /F1 9.5 Tf ( - \(6C3/11C3\) x \(5C3/11C3\) = \(20/165\) x \(10/165\) = 200/27225 = 8/1089.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.86614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (68. \(A\) 1/180) Tj /F1 9.5 Tf ( - \(4C3/10C3\) x \(6C3/10C3\) = \(4/120\) x \(20/120\) = 80/14400 = 1/180.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 58.36614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (69. \(A\) 5/42) Tj /F1 9.5 Tf ( - RWRW = 6/9 x 3/8 x 5/7 x 2/6 = 5/84. WRWR = 3/9 x 6/8 x 2/7 x 5/6 = 5/84. Total = 10/84 = 5/42.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 23) Tj T* ET
+q
+1 0 0 1 62.69291 759.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (70. \(E\) 7/110) Tj /F1 9.5 Tf ( - PO POP = 7/11 x 4/10 x 6/9 x 3/8 x 5/7 = 1/22. OPOPO = 4/11 x 7/10 x 3/9 x 6/8 x 2/7 = 1/55.) Tj T* (Total = 1/22 + 1/55 = 7/110.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 730.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (71. \(B\) 10/39) Tj /F1 9.5 Tf ( - YBY = 8/13 x 5/12 x 7/11 = 280/1716. BYB = 5/13 x 8/12 x 4/11 = 160/1716. Total = 440/1716 =) Tj T* (10/39.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 701.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (72. \(A\) 9/35) Tj /F1 9.5 Tf ( - WBW = 9/15 x 6/14 x 8/13 = 432/2730. BWB = 6/15 x 9/14 x 5/13 = 270/2730. Total = 702/2730 =) Tj T* (9/35.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 685.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (73. \(A\) 22) Tj /F1 9.5 Tf ( - Probability is proportional to count, so red = 2 x 11 = 22.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 668.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (74. \(B\) 36) Tj /F1 9.5 Tf ( - Orange = 3 x 12 = 36.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 652.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (75. \(C\) 26) Tj /F1 9.5 Tf ( - Yellow = 2 x 13 = 26.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (76. \(D\) 42) Tj /F1 9.5 Tf ( - White = 3 x 14 = 42.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 619.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (77. \(C\) 44/91) Tj /F1 9.5 Tf ( - 4C1 x 11C2 / 15C3 = 4 x 55/455 = 220/455 = 44/91.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 602.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (78. \(A\) 143/306) Tj /F1 9.5 Tf ( - 5C1 x 13C3 / 18C4 = 5 x 286/3060 = 1430/3060 = 143/306.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 586.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (79. \(D\) 9/19) Tj /F1 9.5 Tf ( - 6C1 x 15C2 / 21C3 = 6 x 105/1330 = 630/1330 = 9/19.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 569.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (80. \(A\) 340/759) Tj /F1 9.5 Tf ( - 7C1 x 17C3 / 24C4 = 7 x 680/10626 = 4760/10626 = 340/759.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 553.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (81. \(B\) 54/55) Tj /F1 9.5 Tf ( - Bad = 4. P\(all bad\) = 4C3/12C3 = 4/220 = 1/55. Required = 54/55.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (82. \(D\) 10625/10626) Tj /F1 9.5 Tf ( - Bad = 4. P\(all bad\) = 4C4/24C4 = 1/10626. Required = 10625/10626.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 520.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (83. \(A\) 219/220) Tj /F1 9.5 Tf ( - Bad = 3. P\(all bad\) = 1/12C3 = 1/220. Required = 219/220.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 503.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (84. \(B\) 62/69) Tj /F1 9.5 Tf ( - Bad = 8. P\(both bad\) = 8C2/24C2 = 28/276 = 7/69. Required = 62/69.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 474.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (85. \(E\) Other than those given as option) Tj /F1 9.5 Tf ( - Odd = 32, even = 31. Sum even = both odd or both even: \(32C2 +) Tj T* (31C2\)/63C2 = \(496 + 465\)/1953 = 961/1953 = 31/63, not listed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 458.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (86. \(A\) 10/21) Tj /F1 9.5 Tf ( - Odd = 11, even = 10. \(11C2 + 10C2\)/21C2 = \(55 + 45\)/210 = 10/21.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 441.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (87. \(B\) 17/35) Tj /F1 9.5 Tf ( - Odd = 18, even = 17. \(18C2 + 17C2\)/35C2 = \(153 + 136\)/595 = 289/595 = 17/35.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 425.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (88. \(C\) 21/43) Tj /F1 9.5 Tf ( - Odd = 22, even = 21. \(22C2 + 21C2\)/43C2 = \(231 + 210\)/903 = 441/903 = 21/43.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 408.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (89. \(B\) 4/49) Tj /F1 9.5 Tf ( - Total = 49 numbers. Ending in 1: 11, 21, 31, 41 \(1 is not in the set\). 4/49.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 392.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (90. \(A\) 6/59) Tj /F1 9.5 Tf ( - Total = 59 numbers. Ending in 2: 2, 12, 22, 32, 42, 52. 6/59.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 375.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (91. \(C\) 4/13) Tj /F1 9.5 Tf ( - Total = 39. Primes up to 40: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37 = 12. 12/39 = 4/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 359.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (92. \(E\) 6/29) Tj /F1 9.5 Tf ( - Total = 29. Multiples of 5: 5, 10, 15, 20, 25, 30 = 6. 6/29.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 342.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (93. \(A\) 13/14) Tj /F1 9.5 Tf ( - Girls together = 5! x 4!/8! = 2880/40320 = 1/14. Required = 1 - 1/14 = 13/14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 326.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (94. \(D\) 4/5) Tj /F1 9.5 Tf ( - Girls together = 4! x 3!/6! = 144/720 = 1/5. Required = 4/5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 309.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (95. \(C\) 1/2) Tj /F1 9.5 Tf ( - Boys together = 3! x 2!/4! = 12/24 = 1/2. Required = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 293.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (96. \(D\) 41/42) Tj /F1 9.5 Tf ( - Boys together = 6! x 5!/10! = 1/42. Required = 41/42.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 276.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (97. \(B\) 1/7) Tj /F1 9.5 Tf ( - Remainders 0 to 6 are equally likely. 1/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 247.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (98. \(A\) 5/19) Tj /F1 9.5 Tf ( - Taken as remainder 0 \(as per the book's key\). Composites in 1 to 30 = 30 - 1 - 10 primes = 19.) Tj T* (Multiples of 6: 6, 12, 18, 24, 30 = 5. 5/19.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 231.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (99. \(C\) 1/5) Tj /F1 9.5 Tf ( - Five equally likely remainders. 1/5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (100. \(D\) 3/11) Tj /F1 9.5 Tf ( - Taken as remainder 0 \(as per the book's key\). Composites in 1 to 20 = 20 - 1 - 8 primes = 11.) Tj T* (Composite multiples of 5: 10, 15, 20 = 3. 3/11.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 185.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (101. \(A\) 3/10) Tj /F1 9.5 Tf ( - Primes up to 50 = 15. 15/50 = 3/10.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 169.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (102. \(B\) 1/2) Tj /F1 9.5 Tf ( - Half the numbers are even. 20/40 = 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 152.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (103. \(D\) 17/25) Tj /F1 9.5 Tf ( - Composites = 50 - 1 - 15 = 34. 34/50 = 17/25.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 136.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (104. \(B\) 1/2) Tj /F1 9.5 Tf ( - 10 odd numbers out of 20. 1/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 119.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (105. \(D\) 1/30) Tj /F1 9.5 Tf ( - Multiples of 5: 5, 10, ..., 35 = 7. 7C2/36C2 = 21/630 = 1/30.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 103.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (106. \(C\) 1/52) Tj /F1 9.5 Tf ( - Multiples of 6: 6, 12, ..., 36 = 6. 6C2/40C2 = 15/780 = 1/52.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 86.86614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (107. \(A\) 1/190) Tj /F1 9.5 Tf ( - Multiples of 7: 7, 14 = 2. 2C2/20C2 = 1/190.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 70.36614 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (108. \(C\) 7/75) Tj /F1 9.5 Tf ( - Multiples of 3: 3, 6, ..., 24 = 8. 8C2/25C2 = 28/300 = 7/75.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.4 g
+BT 1 0 0 1 245.6818 28.34646 Tm (Probability - Set 1  |  Page 24) Tj T* ET
+q
+1 0 0 1 62.69291 772.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (109. \(A\) 1/14) Tj /F1 9.5 Tf ( - 5C4/8C4 = 5/70 = 1/14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 755.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (110. \(C\) 7/429) Tj /F1 9.5 Tf ( - 7C5/13C5 = 21/1287 = 7/429.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 739.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (111. \(D\) 2/7) Tj /F1 9.5 Tf ( - 4C2/7C2 = 6/21 = 2/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 722.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (112. \(B\) 1/66) Tj /F1 9.5 Tf ( - 5C4/11C4 = 5/330 = 1/66.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 706.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (113. \(A\) 29/32) Tj /F1 9.5 Tf ( - P\(none solves\) = 1/2 x 1/4 x 3/4 = 3/32. Solved = 1 - 3/32 = 29/32.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 689.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (114. \(D\) 22/27) Tj /F1 9.5 Tf ( - P\(none\) = 2/3 x 1/3 x 5/6 = 10/54 = 5/27. Solved = 22/27.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 673.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (115. \(C\) 11/12) Tj /F1 9.5 Tf ( - P\(none\) = 3/4 x 1/6 x 2/3 = 1/12. Solved = 11/12.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 656.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (116. \(B\) 221/245) Tj /F1 9.5 Tf ( - P\(none\) = 4/5 x 1/7 x 6/7 = 24/245. Solved = 221/245.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 627.8661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (117. \(D\) 2/7) Tj /F1 9.5 Tf ( - Leap year = 52 weeks + 2 extra days. Of the 7 equally likely pairs of extra days, 2 contain a) Tj T* (Sunday. 2/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 611.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (118. \(A\) 1/7) Tj /F1 9.5 Tf ( - Non-leap year = 52 weeks + 1 extra day. 1/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 594.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (119. \(C\) 2/7) Tj /F1 9.5 Tf ( - 52 weeks + 2 extra days: 2/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 578.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (120. \(B\) 1/7) Tj /F1 9.5 Tf ( - 52 weeks + 1 extra day: 1/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (121. \(A\) 6/7) Tj /F1 9.5 Tf ( - 1 - 1/7 = 6/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 545.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (122. \(C\) 5/7) Tj /F1 9.5 Tf ( - 1 - 2/7 = 5/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 528.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (123. \(A\) 6/7) Tj /F1 9.5 Tf ( - 1 - 1/7 = 6/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 512.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (124. \(C\) 5/7) Tj /F1 9.5 Tf ( - 1 - 2/7 = 5/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 483.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (125. \(A\) 0) Tj /F1 9.5 Tf ( - Days available = 31 + 28 + 31 + 30 + 31 + 30 = 181. Since 200 > 181, two must share a birthday) Tj T* (\(pigeonhole\). Probability = 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 466.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (126. \(D\) 0) Tj /F1 9.5 Tf ( - Days = 30 + 30 + 31 + 30 + 3 = 124. Since 150 > 124, probability = 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (127. \(B\) 0) Tj /F1 9.5 Tf ( - Days = 31 + 28 + 31 + 30 + 31 = 151. Since 180 > 151, probability = 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 433.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (128. \(D\) 0) Tj /F1 9.5 Tf ( - Days = 181. Since 250 > 181, probability = 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 417.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (129. \(D\) 5/14) Tj /F1 9.5 Tf ( - Girls must be 3 or 4: \(4C3 x 5C2\) + \(4C4 x 5C1\) = 40 + 5 = 45. 45/9C5 = 45/126 = 5/14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 400.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (130. \(A\) 13/66) Tj /F1 9.5 Tf ( - Girls must be 3 or 4: \(5C3 x 6C1\) + 5C4 = 60 + 5 = 65. 65/11C4 = 65/330 = 13/66.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 384.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (131. \(B\) 252/455) Tj /F1 9.5 Tf ( - Girls 0 or 1: 8C3 + \(7C1 x 8C2\) = 56 + 196 = 252. 252/15C3 = 252/455.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 367.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (132. \(C\) 5/14) Tj /F1 9.5 Tf ( - Girls 2 or 1: \(5C2 x 4C3\) + \(5C1 x 4C4\) = 40 + 5 = 45. 45/9C5 = 45/126 = 5/14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 351.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (133. \(E\) 3/5) Tj /F1 9.5 Tf ( - \(3C1 x 3C1\)/6C2 = 9/15 = 3/5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 334.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (134. \(A\) 3/7) Tj /F1 9.5 Tf ( - \(4C2 x 4C1\)/8C3 = 24/56 = 3/7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 318.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (135. \(D\) 5/21) Tj /F1 9.5 Tf ( - \(5C1 x 5C3\)/10C4 = 50/210 = 5/21.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 301.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (136. \(B\) 25/66) Tj /F1 9.5 Tf ( - \(6C3 x 6C2\)/12C5 = \(20 x 15\)/792 = 300/792 = 25/66.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 285.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (137. \(B\) 11/13) Tj /F1 9.5 Tf ( - P\(none from Karnataka\) = 10C4/15C4 = 210/1365 = 2/13. Required = 11/13.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 268.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (138. \(D\) 46/57) Tj /F1 9.5 Tf ( - P\(none\) = 12C3/20C3 = 220/1140 = 11/57. Required = 46/57.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 252.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (139. \(C\) 13/14) Tj /F1 9.5 Tf ( - P\(none\) = 6C4/10C4 = 15/210 = 1/14. Required = 13/14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 235.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (140. \(A\) 369/460) Tj /F1 9.5 Tf ( - P\(none\) = 15C3/25C3 = 455/2300 = 91/460. Required = 369/460.) Tj T* ET
+Q
+Q
+ 
+

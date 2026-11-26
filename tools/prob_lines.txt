@@ -1,0 +1,1023 @@
+Probability - Set 1  |  Page 1
+Probability - Set 1
+140 questions • Questions first, then answer key with solutions • Question numbers in [ ] refer to Sreedhar's CCE, Ch. 23
+Questions
+1.   [1-A]  A fair coin is tossed 8 times. The probability of getting exactly 4 heads is:
+(A) 35/128
+(B) 35/256
+(C) 35/64
+(D) 1/2
+(E) 1/4
+2.   [1-B]  A fair coin is tossed 6 times. The probability of getting exactly 4 tails is:
+(A) 15/128
+(B) 25/256
+(C) 15/64
+(D) 1/3
+(E) 1/6
+3.   [1-C]  A fair coin is tossed 4 times. The probability of getting exactly 2 heads is:
+(A) 5/8
+(B) 2/7
+(C) 5/64
+(D) 1/5
+(E) 3/8
+4.   [1-D]  A fair coin is tossed 5 times. The probability of getting exactly 2 tails is:
+(A) 2/9
+(B) 7/12
+(C) 3/25
+(D) 5/16
+(E) 4/7
+5.   [2-A]  9 fair coins are tossed at a time. The probability of getting at least 7 heads is:
+(A) 35/128
+(B) 23/256
+(C) 9/64
+(D) 1/2
+(E) 1/4
+6.   [2-B]  6 fair coins are tossed at a time. The probability of getting at least 4 heads is:
+(A) 11/32
+(B) 11/16
+(C) 22/39
+(D) 11/17
+(E) 22/75
+7.   [2-C]  5 fair coins are tossed at a time. The probability of getting at least 3 heads is:
+(A) 1/64
+(B) 1/32
+(C) 1/16
+(D) 1/8
+(E) 1/2
+Probability - Set 1  |  Page 2
+8.   [2-D]  4 fair coins are tossed at a time. The probability of getting at least 2 heads is:
+(A) 9/16
+(B) 5/16
+(C) 11/16
+(D) 7/8
+(E) 1/4
+9.   [3-A]  7 fair coins are tossed at a time. The probability of getting at most 2 tails is:
+(A) 21/128
+(B) 23/128
+(C) 29/128
+(D) 15/64
+(E) 31/128
+10.   [3-B]  6 fair coins are tossed at a time. The probability of getting at most 3 heads is:
+(A) 25/64
+(B) 21/32
+(C) 21/128
+(D) 21/64
+(E) 21/256
+11.   [3-C]  4 fair coins are tossed at a time. The probability of getting at most 2 tails is:
+(A) 15/64
+(B) 11/32
+(C) 21/64
+(D) 11/64
+(E) 11/16
+12.   [3-D]  3 fair coins are tossed at a time. The probability of getting at most 2 heads is:
+(A) 7/16
+(B) 7/8
+(C) 7/32
+(D) 1/4
+(E) 1/2
+13.   [4-A]  A fair coin is tossed 10 times. The probability of getting no head is:
+(A) 1023/1024
+(B) 1/2
+(C) 1/3
+(D) 1/1024
+(E) 1/1023
+14.   [4-B]  A fair coin is tossed 8 times. The probability of getting no tail is:
+(A) 255/256
+(B) 1/256
+(C) 1/255
+(D) 1/2
+(E) 1/5
+15.   [4-C]  A fair coin is tossed 6 times. The probability of getting no head is:
+(A) 1/64
+(B) 63/64
+(C) 1/3
+(D) 1/63
+(E) 1/8
+Probability - Set 1  |  Page 3
+16.   [4-D]  A fair coin is tossed 4 times. The probability of getting no tail is:
+(A) 1/15
+(B) 15/16
+(C) 1/16
+(D) 1/8
+(E) 1/2
+17.   [5-A]  A dice is thrown. What is the probability that the number shown is not divisible by 3?
+(A) 1/3
+(B) 1/6
+(C) 2/3
+(D) 1/4
+(E) 1/2
+18.   [5-B]  A dice is thrown. What is the probability that the number shown is not divisible by 2?
+(A) 1/2
+(B) 1/4
+(C) 1/3
+(D) 1/6
+(E) 2/3
+19.   [5-C]  A dice is thrown. What is the probability that the number shown is not divisible by 4?
+(A) 1/6
+(B) 2/5
+(C) 1/5
+(D) 1/2
+(E) 5/6
+20.   [5-D]  A dice is thrown. What is the probability that the number shown is not divisible by 6?
+(A) 5/6
+(B) 4/5
+(C) 1/6
+(D) 1/3
+(E) 1/2
+21.   [6-A]  A dice is thrown once. Find the probability of getting a number lying between 2 and 6.
+(A) 1/6
+(B) 1/4
+(C) 1/2
+(D) 1
+(E) None
+22.   [6-B]  A dice is thrown once. Find the probability of getting a prime number lying between 1 and 6.
+(A) 1
+(B) 1/2
+(C) 1/5
+(D) 1/4
+(E) None
+23.   [6-C]  A dice is thrown once. Find the probability of getting an odd number lying between 1 and 6.
+(A) 1/2
+(B) 1/4
+(C) 1/3
+(D) 1/6
+(E) None
+Probability - Set 1  |  Page 4
+24.   [6-D]  A dice is thrown once. Find the probability of getting a square number lying between 1 and 6.
+(A) 1/6
+(B) 1/3
+(C) 1
+(D) 1/2
+(E) None
+25.   [7-A]  When two dice are thrown, what is the probability that the sum of numbers appeared is < = 8?
+(A) 5/36
+(B) 1/6
+(C) 13/18
+(D) 1/3
+(E) 2/9
+26.   [7-B]  When two dice are thrown, what is the probability that the sum of numbers appeared is < = 9?
+(A) 1/6
+(B) 7/36
+(C) 5/18
+(D) 2/3
+(E) 5/6
+27.   [7-C]  When two dice are thrown, what is the probability that the sum of numbers appeared is < = 10?
+(A) 1/6
+(B) 1/36
+(C) 1/18
+(D) 11/12
+(E) 7/12
+28.   [7-D]  When two dice are thrown, what is the probability that the sum of numbers appeared is < = 11?
+(A) 17/36
+(B) 11/18
+(C) 1/12
+(D) 35/36
+(E) 19/36
+29.   [8-A]  When two dice are thrown, what is the probability that the numbers shown are equal?
+(A) 5/36
+(B) 1/6
+(C) 13/18
+(D) 1/3
+(E) 2/9
+30.   [8-B]  When two dice are thrown, what is the probability that the numbers shown are > 4?
+(A) 2/9
+(B) 1/36
+(C) 5/36
+(D) 2/3
+(E) 1/9
+31.   [8-C]  When two dice are thrown, what is the probability that the numbers shown are prime numbers?
+(A) 2/3
+(B) 1/4
+(C) 1/12
+(D) 5/18
+(E) 5/6
+Probability - Set 1  |  Page 5
+32.   [8-D]  When two dice are thrown, what is the probability that the numbers shown are odd numbers?
+(A) 1/3
+(B) 1/18
+(C) 5/9
+(D) 2/3
+(E) 1/4
+33.   [9-A]  One card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that the card is either a red card or a king?
+(A) 1/13
+(B) 7/13
+(C) 10/13
+(D) 5/13
+(E) None
+34.   [9-B]  One card is drawn at random from a pack of 52 cards. What is the probability that the card is either a '2' of spades or a jack?
+(A) 1/12
+(B) 9/13
+(C) 11/13
+(D) 1/13
+(E) 5/52
+35.   [9-C]  One card is drawn at random from a pack of 52 cards. What is the probability that the card is either a queen of black colour or a card of diamond?
+(A) 17/52
+(B) 1/13
+(C) 15/52
+(D) 1/26
+(E) 2/13
+36.   [9-D]  One card is drawn at random from a pack of 52 cards. What is the probability that the card is either a king or a queen?
+(A) 51/52
+(B) 2/13
+(C) 1/52
+(D) 1/27
+(E) 1/13
+37.   [10-A]  What is the probability that a card drawn at random from a pack of 52 cards is either a king or a number card?
+(A) 17/52
+(B) 4/13
+(C) 3/13
+(D) 1/4
+(E) 10/13
+38.   [10-B]  What is the probability that a card drawn at random from a pack of 52 cards is either a jack or a non face card?
+(A) 3/52
+(B) 11/52
+(C) 1/52
+(D) 1/13
+(E) 11/13
+Probability - Set 1  |  Page 6
+39.   [10-C]  What is the probability that a card drawn at random from a pack of 52 cards is either a black face or a black card?
+(A) 8/13
+(B) 5/13
+(C) 1/52
+(D) 1/26
+(E) 7/52
+40.   [10-D]  What is the probability that a card drawn at random from a pack of 52 cards is either a non ace card of red colour or non face card of black colour?
+(A) 21/52
+(B) 11/13
+(C) 7/13
+(D) 1/52
+(E) 1/26
+41.   [11-A]  From a pack of 52 cards, 2 cards are drawn. The probability that it has both the Aces is:
+(A) 1/221
+(B) 32/24
+(C) 20/221
+(D) 8/663
+(E) 105/221
+42.   [11-B]  From a pack of 52 cards, 2 cards are drawn. The probability that it has both the number cards is:
+(A) 7/221
+(B) 17/221
+(C) 95/221
+(D) 220/221
+(E) 105/221
+43.   [11-C]  From a pack of 52 cards, 3 cards are drawn. The probability that all of them are black colour cards is:
+(A) 3/17
+(B) 2/17
+(C) 1/52
+(D) 1/26
+(E) 51/52
+44.   [11-D]  From a pack of 52 cards, 3 cards are drawn. The probability that all of them are queen cards is:
+(A) 5524/5525
+(B) 224/5525
+(C) 1/5525
+(D) 1/52
+(E) 1/26
+45.   [12-A]  From a pack of 52 cards, 2 cards are drawn. The probability that it has no honours card is:
+(A) 1/221
+(B) 32/24
+(C) 20/221
+(D) 8/663
+(E) 105/221
+46.   [12-B]  From a pack of 52 cards, 2 cards are drawn. The probability that it has no face card is:
+(A) 10/17
+(B) 15/17
+(C) 9/17
+(D) 8/17
+(E) 1/17
+Probability - Set 1  |  Page 7
+47.   [12-C]  From a pack of 52 cards, 2 cards are drawn. The probability that it has no number card is:
+(A) 1/221
+(B) 20/221
+(C) 91/221
+(D) 25/221
+(E) 81/221
+48.   [12-D]  From a pack of 52 cards, 2 cards are drawn. The probability that it has no spade card is:
+(A) 13/34
+(B) 1/221
+(C) 19/34
+(D) 441/442
+(E) 21/34
+49.   [13-A]  From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one Ace, one King and one Queen?
+(A) 1/5525
+(B) 4324/5525
+(C) 16/5525
+(D) 6/5525
+(E) 252/1105
+50.   [13-B]  From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one face card, one number card and one Ace card?
+(A) 432/5525
+(B) 108/2275
+(C) 274/5525
+(D) 252/2275
+(E) 1323/2275
+51.   [13-C]  From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one heart, one diamond and one club?
+(A) 1/1700
+(B) 159/1700
+(C) 169/1700
+(D) 121/1700
+(E) 1699/1700
+52.   [13-D]  From a pack of 52 cards, 3 cards are drawn. What is the probability that it has one black card, one face card and one black face card?
+(A) 1/425
+(B) 22/425
+(C) 424/425
+(D) 36/425
+(E) 21/425
+53.   [14-A]  A bag contains 3 red, 5 yellow and 4 green balls. 3 balls are drawn randomly. The probability that the drawn balls are of different colours is:
+(A) 3/11
+(B) 12/55
+(C) 7/44
+(D) 8/11
+(E) 37/44
+Probability - Set 1  |  Page 8
+54.   [14-B]  A bag contains 4 blue, 6 orange and 5 red balls. 3 balls are drawn randomly. The probability that the drawn balls are of different colours is:
+(A) 1/91
+(B) 90/91
+(C) 24/91
+(D) 15/91
+(E) 35/91
+55.   [14-C]  A bag contains 5 pink, 7 purple and 5 black balls. 3 balls are drawn randomly. The probability that the drawn balls are of different colours is:
+(A) 1/136
+(B) 27/136
+(C) 47/136
+(D) 35/136
+(E) 19/136
+56.   [14-D]  A bag contains 8 green, 9 black and 7 grey balls. 3 balls are drawn randomly. The probability that the drawn balls are of different colours is:
+(A) 252/253
+(B) 1/253
+(C) 84/253
+(D) 37/253
+(E) 63/253
+57.   [15-A]  A box contains 4 black balls, 3 red balls and 5 green balls. 2 balls are drawn at random. What is the probability that both are of the same colour?
+(A) 47/68
+(B) 1/6
+(C) 19/66
+(D) 2/11
+(E) None
+58.   [15-B]  A box contains 5 pink, 4 orange and 6 yellow balls. 3 balls are drawn at random. What is the probability that all of them are of the same colour?
+(A) 34/455
+(B) 1/455
+(C) 454/455
+(D) 47/455
+(E) None
+59.   [15-C]  A box contains 6 blue, 5 green and 7 black balls. 4 balls are drawn at random. What is the probability that all of them are of the same colour?
+(A) 1/612
+(B) 11/612
+(C) 47/612
+(D) 61/612
+(E) None
+60.   [15-D]  A box contains 7 red, 6 blue and 8 pink balls. 5 balls are drawn at random. What is the probability that all of them are of the same colour?
+(A) 1/6783
+(B) 6782/6783
+(C) 67/6783
+(D) 22/20349
+(E) None
+Probability - Set 1  |  Page 9
+61.   [16-A]  A box contains 5 green, 4 yellow and 3 white marbles. 3 marbles are drawn at random. What is the probability that they are not of the same colour?
+(A) 13/44
+(B) 41/44
+(C) 13/55
+(D) 12/55
+(E) None
+62.   [16-B]  A box contains 4 black, 3 blue and 2 red marbles. 2 marbles are drawn at random. What is the probability that they are not of the same colour?
+(A) 1/18
+(B) 5/18
+(C) 13/18
+(D) 17/18
+(E) None
+63.   [16-C]  A box contains 6 yellow, 5 green and 4 white marbles. 2 marbles are drawn at random. What is the probability that they are not of the same colour?
+(A) 1/105
+(B) 29/105
+(C) 104/105
+(D) 74/105
+(E) None
+64.   [16-D]  A box contains 7 red, 6 blue and 5 orange marbles. 3 marbles are drawn at random. What is the probability that they are not of the same colour?
+(A) 751/816
+(B) 715/816
+(C) 1/816
+(D) 815/816
+(E) None
+65.   [17-A]  A bag contains 5 red and 8 black balls. Two draws of three balls each are made, the balls being replaced after the first draw. What is the chance that the balls were red in the first draw and black in the second?
+(A) 140/20449
+(B) 56/143
+(C) 28/143
+(D) 5/143
+(E) 33/143
+66.   [17-B]  A bag contains 4 yellow and 7 pink balls. Two draws of three balls each are made, with replacement after the first draw. What is the chance that the balls were yellow in the first draw and pink in the second?
+(A) 37/5445
+(B) 48/5445
+(C) 5444/5445
+(D) 1/5445
+(E) 28/5445
+67.   [17-C]  A bag contains 6 red and 5 green balls. Two draws of three balls each are made, with replacement after the first draw. What is the chance that the balls were red in the first draw and green in the second?
+(A) 1/33
+(B) 14/33
+(C) 8/1089
+(D) 1/1089
+(E) 1088/1089
+Probability - Set 1  |  Page 10
+68.   [17-D]  A bag contains 4 purple and 6 black balls. Two draws of three balls each are made, with replacement after the first draw. What is the chance that the balls were purple in the first draw and black in the second?
+(A) 1/180
+(B) 23/180
+(C) 179/180
+(D) 17/180
+(E) 37/180
+69.   [18-A]  A bag contains 6 red and 3 white balls. Four balls are drawn out one by one, not replaced. What is the probability that they are alternately of different colours?
+(A) 5/42
+(B) 5/84
+(C) 1/2
+(D) 1/4
+(E) 1/3
+70.   [18-B]  A bag contains 7 pink and 4 orange balls. Five balls are drawn out one by one, not replaced. What is the probability that they are alternately of different colours?
+(A) 3/110
+(B) 1/55
+(C) 1/21
+(D) 1/11
+(E) 7/110
+71.   [18-C]  A bag contains 8 yellow and 5 blue balls. Three balls are drawn out one by one, not replaced. What is the probability that they are alternately of different colours?
+(A) 1/39
+(B) 10/39
+(C) 5/39
+(D) 17/39
+(E) 38/39
+72.   [18-D]  A bag contains 9 white and 6 black balls. Three balls are drawn out one by one, not replaced. What is the probability that they are alternately of different colours?
+(A) 9/35
+(B) 1/455
+(C) 2/35
+(D) 107/455
+(E) 4/35
+73.   [19-A]  A bag contains 11 white balls and some red balls. If the probability of drawing a red ball is double that of a white ball, find the number of red balls in the bag.
+(A) 22
+(B) 18
+(C) 20
+(D) 19
+(E) None
+74.   [19-B]  A bag contains 12 pink balls and some orange balls. If the probability of drawing an orange ball is triple that of a pink ball, find the number of orange balls.
+(A) 24
+(B) 36
+(C) 18
+(D) 48
+(E) None
+Probability - Set 1  |  Page 11
+75.   [19-C]  A bag contains 13 green balls and some yellow balls. If the probability of drawing a yellow ball is double that of a green ball, find the number of yellow balls.
+(A) 39
+(B) 52
+(C) 26
+(D) 65
+(E) None
+76.   [19-D]  A bag contains 14 purple balls and some white balls. If the probability of drawing a white ball is triple that of a purple ball, find the number of white balls.
+(A) 28
+(B) 36
+(C) 21
+(D) 42
+(E) None
+77.   [20-A]  A bag contains four blue shirts, five red shirts and six yellow shirts. Three shirts are drawn randomly. What is the probability that exactly one of them is blue?
+(A) 36/91
+(B) 40/91
+(C) 44/91
+(D) 48/91
+(E) 31/91
+78.   [20-B]  A bag contains five black shirts, six white shirts and seven green shirts. Four shirts are drawn randomly. What is the probability that exactly one of them is black?
+(A) 143/306
+(B) 1/306
+(C) 111/306
+(D) 113/306
+(E) 305/306
+79.   [20-C]  A bag contains six yellow shirts, seven red shirts and eight pink shirts. Three shirts are drawn randomly. What is the probability that exactly one of them is yellow?
+(A) 1/19
+(B) 15/19
+(C) 18/19
+(D) 9/19
+(E) 1/38
+80.   [20-D]  A bag contains seven white shirts, eight black shirts and nine green shirts. Four shirts are drawn randomly. What is the probability that exactly one of them is white?
+(A) 340/759
+(B) 1/759
+(C) 68/759
+(D) 351/759
+(E) 111/759
+81.   [21-A]  In a box carrying one dozen of oranges, one-third have become bad. If 3 oranges are taken out at random, what is the probability that at least one is good?
+(A) 1/55
+(B) 54/55
+(C) 45/55
+(D) 3/55
+(E) None
+Probability - Set 1  |  Page 12
+82.   [21-B]  In a box carrying two dozen apples, one-sixth have become bad. If 4 apples are taken out at random, what is the probability that at least one is good?
+(A) 2125/5313
+(B) 1/5313
+(C) 1/10626
+(D) 10625/10626
+(E) None
+83.   [21-C]  In a box carrying one dozen bananas, one-fourth have become bad. If 3 bananas are taken out at random, what is the probability that at least one is good?
+(A) 219/220
+(B) 111/220
+(C) 169/220
+(D) 113/220
+(E) None
+84.   [21-D]  In a box carrying two dozen oranges, one-third have become bad. If 2 oranges are taken out at random, what is the probability that at least one is good?
+(A) 1/69
+(B) 62/69
+(C) 31/69
+(D) 21/69
+(E) None
+85.   [22-A]  A bag contains 63 cards (numbered 1 to 63). Two cards are picked at random, one after another without replacement. What is the probability that the sum of the numbers on both cards is even?
+(A) 11/21
+(B) 34/63
+(C) 7/11
+(D) 11/63
+(E) Other than those given as option
+86.   [22-B]  A bag contains 21 cards (numbered 1 to 21). Two cards are picked at random without replacement. What is the probability that the sum of the numbers is even?
+(A) 10/21
+(B) 1/21
+(C) 5/21
+(D) 17/21
+(E) Other than those given as option
+87.   [22-C]  A bag contains 35 cards (numbered 1 to 35). Two cards are picked at random without replacement. What is the probability that the sum of the numbers is even?
+(A) 1/35
+(B) 17/35
+(C) 33/35
+(D) 12/35
+(E) Other than those given as option
+88.   [22-D]  A bag contains 43 cards (numbered 1 to 43). Two cards are picked at random without replacement. What is the probability that the sum of the numbers is even?
+(A) 1/43
+(B) 12/43
+(C) 21/43
+(D) 33/43
+(E) Other than those given as option
+Probability - Set 1  |  Page 13
+89.   [23-A]  Let E be the set of all integers with 1 at their unit place. The probability that a number chosen from {2, 3, 4, ..., 50} is an element of E is:
+(A) 5/49
+(B) 4/49
+(C) 3/49
+(D) 2/49
+(E) 10/13
+90.   [23-B]  Let P be the set of all integers with 2 at their unit place. The probability that a number chosen from {2, 3, 4, ..., 60} is an element of P is:
+(A) 6/59
+(B) 7/59
+(C) 10/37
+(D) 8/59
+(E) 5/59
+91.   [23-C]  Let Q be the set of all prime numbers. The probability that a number chosen from {2, 3, 4, ..., 40} is an element of Q is:
+(A) 2/13
+(B) 5/13
+(C) 4/13
+(D) 1/13
+(E) 3/13
+92.   [23-D]  Let S be the set of all multiples of 5. The probability that a number chosen from {2, 3, 4, ..., 30} is an element of S is:
+(A) 1/29
+(B) 3/29
+(C) 7/29
+(D) 11/29
+(E) 6/29
+93.   [24-A]  There are 4 boys and 4 girls. They sit in a row randomly. What is the chance that all the girls do not sit together?
+(A) 13/14
+(B) 1/14
+(C) 1/2
+(D) 1/4
+(E) 1/8
+94.   [24-B]  There are 3 boys and 3 girls. They sit in a row randomly. What is the chance that all the girls do not sit together?
+(A) 2/5
+(B) 1/5
+(C) 3/5
+(D) 4/5
+(E) 1
+95.   [24-C]  There are 2 boys and 2 girls. They sit in a row randomly. What is the chance that all the boys do not sit together?
+(A) 1
+(B) 2/3
+(C) 1/2
+(D) 4/5
+(E) 1/3
+Probability - Set 1  |  Page 14
+96.   [24-D]  There are 5 boys and 5 girls. They sit in a row randomly. What is the chance that all the boys do not sit together?
+(A) 37/42
+(B) 1
+(C) 7/33
+(D) 41/42
+(E) 7/8
+97.   [25-A]  A positive integer is selected at random and is divided by 7. The probability that the remainder is 1 is:
+(A) 6/7
+(B) 1/7
+(C) 3/7
+(D) 4/7
+(E) 5/7
+98.   [25-B]  A composite number is selected at random from the first 30 natural numbers and it is divisible by 6. The probability that the remainder is ....
+(A) 5/19
+(B) 1/19
+(C) 7/19
+(D) 18/19
+(E) 12/19
+99.   [25-C]  A positive integer is selected at random and is divided by 5. The probability that the remainder is 2 is:
+(A) 2/5
+(B) 4/5
+(C) 1/5
+(D) 3/5
+(E) 1
+100.   [25-D]  A composite number is selected at random from the first 20 natural numbers and it is divisible by 5. The probability that the remainder is ....
+(A) 9/11
+(B) 13/22
+(C) 1/22
+(D) 3/11
+(E) 10/11
+101.   [26-A]  A number is selected at random from 1 to 50 natural numbers. The probability that it is a prime number is:
+(A) 3/10
+(B) 7/25
+(C) 1/2
+(D) 7/10
+(E) 49/50
+102.   [26-B]  A number is selected at random from 1 to 40 natural numbers. The probability that it is an even number is:
+(A) 2/5
+(B) 1/2
+(C) 4/7
+(D) 2/3
+(E) 4/5
+Probability - Set 1  |  Page 15
+103.   [26-C]  A number is selected at random from 1 to 50 natural numbers. The probability that it is a composite number is:
+(A) 11/15
+(B) 17/35
+(C) 11/25
+(D) 17/25
+(E) 11/25
+104.   [26-D]  A number is selected at random from 1 to 20 natural numbers. The probability that it is an odd number is:
+(A) 1
+(B) 1/2
+(C) 1/5
+(D) 4/5
+(E) 3/5
+105.   [27-A]  There are 36 tickets numbered from 1 to 36. If two tickets are drawn at random without replacement one by one, find the probability that both have a number which is a multiple of 5.
+(A) 1/40
+(B) 1/48
+(C) 1/28
+(D) 1/30
+(E) None
+106.   [27-B]  There are 40 tickets numbered from 1 to 40. If two tickets are drawn at random without replacement, find the probability that both have a number which is a multiple of 6.
+(A) 1/35
+(B) 1/27
+(C) 1/52
+(D) 1/48
+(E) None
+107.   [27-C]  There are 20 tickets numbered from 1 to 20. If two tickets are drawn at random without replacement, find the probability that both have a number which is a multiple of 7.
+(A) 1/190
+(B) 1/160
+(C) 1/180
+(D) 1/20
+(E) None
+108.   [27-D]  There are 25 tickets numbered from 1 to 25. If two tickets are drawn at random without replacement, find the probability that both have a number which is a multiple of 3.
+(A) 1/75
+(B) 19/75
+(C) 7/75
+(D) 23/75
+(E) None
+109.   [28-A]  Out of five girls and three boys, four children are to be randomly selected for a quiz contest. What is the probability that all the selected children are girls?
+(A) 1/14
+(B) 1/7
+(C) 5/17
+(D) 2/17
+(E) None
+Probability - Set 1  |  Page 16
+110.   [28-B]  Out of six girls and seven boys, five children are to be randomly selected for a quiz contest. What is the probability that all the selected children are boys?
+(A) 1/429
+(B) 23/429
+(C) 7/429
+(D) 55/429
+(E) None
+111.   [28-C]  Out of four girls and three boys, two children are to be randomly selected for a quiz contest. What is the probability that all the selected children are girls?
+(A) 5/7
+(B) 3/7
+(C) 1/7
+(D) 2/7
+(E) None
+112.   [28-D]  Out of six girls and five boys, four children are to be randomly selected for a quiz contest. What is the probability that all the selected children are boys?
+(A) 1/55
+(B) 1/66
+(C) 1/44
+(D) 1/22
+(E) None
+113.   [29-A]  A problem in arithmetic is given to three students A, B and C whose chances of solving it are 1/2, 3/4 and 1/4 respectively. The probability that the problem will be solved if all of them try independently is:
+(A) 29/32
+(B) 3/32
+(C) 1/16
+(D) 1/32
+(E) None
+114.   [29-B]  A problem in arithmetic is given to three students K, L and M whose chances of solving it are 1/3, 2/3 and 1/6 respectively. The probability that the problem will be solved if all of them try independently is:
+(A) 26/27
+(B) 1/27
+(C) 2/27
+(D) 22/27
+(E) None
+115.   [29-C]  A problem in arithmetic is given to three students X, Y and Z whose chances of solving it are 1/4, 5/6 and 1/3 respectively. The probability that the problem will be solved if all of them try independently is:
+(A) 1/12
+(B) 7/12
+(C) 11/12
+(D) 5/12
+(E) None
+Probability - Set 1  |  Page 17
+116.   [29-D]  A problem in arithmetic is given to three students Q, R and S whose chances of solving it are 1/5, 6/7 and 1/7 respectively. The probability that the problem will be solved if all of them try independently is:
+(A) 1/245
+(B) 221/245
+(C) 219/245
+(D) 117/245
+(E) None
+117.   [30-A]  In a leap year the probability of getting 53 Sundays is:
+(A) 3/7
+(B) 4/7
+(C) 1/7
+(D) 2/7
+(E) None
+118.   [30-B]  In a non-leap year the probability of getting 53 Mondays is:
+(A) 1/7
+(B) 2/7
+(C) 3/7
+(D) 4/7
+(E) None
+119.   [30-C]  In a leap year the probability of getting 53 Tuesdays is:
+(A) 3/7
+(B) 1/7
+(C) 2/7
+(D) 5/7
+(E) None
+120.   [30-D]  In a non-leap year the probability of getting 53 Wednesdays is:
+(A) 5/7
+(B) 1/7
+(C) 4/7
+(D) 2/7
+(E) None
+121.   [31-A]  In a non-leap year the probability of getting exactly 52 Mondays is:
+(A) 6/7
+(B) 1/7
+(C) 3/7
+(D) 4/7
+(E) None
+122.   [31-B]  In a leap year the probability of getting exactly 52 Thursdays is:
+(A) 3/7
+(B) 4/7
+(C) 5/7
+(D) 2/7
+(E) None
+123.   [31-C]  In a non-leap year the probability of getting exactly 52 Fridays is:
+(A) 6/7
+(B) 1/7
+(C) 3/7
+(D) 4/7
+(E) None
+Probability - Set 1  |  Page 18
+124.   [31-D]  In a leap year the probability of getting exactly 52 Saturdays is:
+(A) 3/7
+(B) 4/7
+(C) 5/7
+(D) 2/7
+(E) None
+125.   [32-A]  In a school there are 200 children born between 1st January 1999 and 30th June 1999 (end dates included). The probability that no two children have the same birthday is:
+(A) 0
+(B) 1
+(C) 363/365
+(D) 2/365
+(E) None
+126.   [32-B]  In a school there are 150 children born between 2nd March 2020 and 3rd July 2020 (end dates included). The probability that no two children have the same birthday is:
+(A) 1
+(B) 36/365
+(C) 1/365
+(D) 0
+(E) None
+127.   [32-C]  In a school there are 180 children born between 1st January 2021 and 31st May 2021 (end dates included). The probability that no two children have the same birthday is:
+(A) 4/365
+(B) 0
+(C) 1
+(D) 7/365
+(E) None
+128.   [32-D]  In a school there are 250 children born between 1st January 1998 and 30th June 1998 (end dates included). The probability that no two children have the same birthday is:
+(A) 2/365
+(B) 1
+(C) 363/365
+(D) 0
+(E) None
+129.   [33-A]  A committee of 5 people is to be formed among 4 girls and 5 boys. What is the probability that the committee will have fewer boys than girls?
+(A) 3/14
+(B) 7/13
+(C) 3/5
+(D) 5/14
+(E) None
+130.   [33-B]  A committee of 4 people is to be formed among 5 girls and 6 boys. What is the probability that the committee will have fewer boys than girls?
+(A) 13/66
+(B) 5/11
+(C) 6/13
+(D) 7/66
+(E) None
+Probability - Set 1  |  Page 19
+131.   [33-C]  A committee of 3 people is to be formed among 7 girls and 8 boys. What is the probability that the committee will have fewer girls than boys?
+(A) 1/455
+(B) 252/455
+(C) 33/65
+(D) 247/455
+(E) None
+132.   [33-D]  A committee of 5 people is to be formed among 5 girls and 4 boys. What is the probability that the committee will have fewer girls than boys?
+(A) 1/14
+(B) 9/14
+(C) 5/14
+(D) 11/14
+(E) None
+133.   [34-A]  Three mangoes and three apples are kept in a box. If two fruits are chosen at random, find the probability that one is a mango and the other is an apple.
+(A) 2/3
+(B) 4/5
+(C) 1/3
+(D) 1/5
+(E) 3/5
+134.   [34-B]  Four oranges and four pineapples are kept in a box. If three fruits are chosen at random, find the probability that two of them are oranges and the other is a pineapple.
+(A) 3/7
+(B) 2/7
+(C) 5/7
+(D) 1/7
+(E) 6/7
+135.   [34-C]  Five mangoes and five apples are kept in a box. If four fruits are chosen at random, find the probability that one is a mango and the other fruits are apples.
+(A) 1/21
+(B) 13/21
+(C) 19/21
+(D) 5/21
+(E) 11/21
+136.   [34-D]  Six oranges and six pineapples are kept in a box. If five fruits are chosen at random, find the probability that three of them are oranges and the other fruits are pineapples.
+(A) 37/66
+(B) 25/66
+(C) 15/66
+(D) 19/66
+(E) 41/66
+137.   [35-A]  Out of 15 students in a class, 7 are from Maharashtra, 5 from Karnataka and 3 from Goa. Four students are selected at random. What are the chances that at least one is from Karnataka?
+(A) 12/13
+(B) 11/13
+(C) 100/15
+(D) 51/15
+(E) None
+Probability - Set 1  |  Page 20
+138.   [35-B]  Out of 20 students in a class, 8 are from Telangana, 6 from AP and 6 from Gujarat. Three students are selected at random. What are the chances that at least one is from Telangana?
+(A) 2/57
+(B) 25/57
+(C) 1/57
+(D) 46/57
+(E) None
+139.   [35-C]  Out of 10 students in a class, 2 are from Maharashtra, 4 from Karnataka and 4 from Goa. Four students are selected at random. What are the chances that at least one is from Karnataka?
+(A) 5/14
+(B) 1/14
+(C) 13/14
+(D) 11/14
+(E) None
+140.   [35-D]  Out of 25 students in a class, 10 are from Telangana, 7 from AP and 8 from Gujarat. Three students are selected at random. What are the chances that at least one is from Telangana?
+(A) 369/460
+(B) 1/460
+(C) 117/460
+(D) 127/460
+(E) None
+Probability - Set 1  |  Page 21
+Answer Key
+1 -A     2 -C     3 -E     4 -D     5 -B     6 -A     7 -E     8 -C     9 -C     10 -B
+11 -E     12 -B     13 -D     14 -B     15 -A     16 -C     17 -C     18 -A     19 -E     20 -A
+21 -C     22 -B     23 -C     24 -A     25 -C     26 -E     27 -D     28 -D     29 -B     30 -E
+31 -B     32 -E     33 -B     34 -E     35 -C     36 -B     37 -E     38 -E     39 -A     40 -B
+41 -A     42 -E     43 -B     44 -C     45 -E     46 -A     47 -B     48 -C     49 -C     50 -A
+51 -C     52 -D     53 -A     54 -C     55 -D     56 -E     57 -C     58 -A     59 -B     60 -E
+61 -B     62 -C     63 -D     64 -A     65 -A     66 -E     67 -C     68 -A     69 -A     70 -E
+71 -B     72 -A     73 -A     74 -B     75 -C     76 -D     77 -C     78 -A     79 -D     80 -A
+81 -B     82 -D     83 -A     84 -B     85 -E     86 -A     87 -B     88 -C     89 -B     90 -A
+91 -C     92 -E     93 -A     94 -D     95 -C     96 -D     97 -B     98 -A     99 -C     100 -D
+101 -A     102 -B     103 -D     104 -B     105 -D     106 -C     107 -A     108 -C     109 -A     110 -C
+111 -D     112 -B     113 -A     114 -D     115 -C     116 -B     117 -D     118 -A     119 -C     120 -B
+121 -A     122 -C     123 -A     124 -C     125 -A     126 -D     127 -B     128 -D     129 -D     130 -A
+131 -B     132 -C     133 -E     134 -A     135 -D     136 -B     137 -B     138 -D     139 -C     140 -A
+Solutions
+1. (A) 35/128  - 8C4 / 2^8 = 70/256 = 35/128.
+2. (C) 15/64  - 6C4 / 2^6 = 15/64.
+3. (E) 3/8  - 4C2 / 2^4 = 6/16 = 3/8.
+4. (D) 5/16  - 5C2 / 2^5 = 10/32 = 5/16.
+5. (B) 23/256  - (9C7 + 9C8 + 9C9) / 2^9 = (36 + 9 + 1)/512 = 46/512 = 23/256.
+6. (A) 11/32  - (6C4 + 6C5 + 6C6) / 64 = (15 + 6 + 1)/64 = 22/64 = 11/32.
+7. (E) 1/2  - (10 + 5 + 1)/32 = 16/32 = 1/2.
+8. (C) 11/16  - (6 + 4 + 1)/16 = 11/16.
+9. (C) 29/128  - (7C0 + 7C1 + 7C2) / 128 = (1 + 7 + 21)/128 = 29/128.
+10. (B) 21/32  - (1 + 6 + 15 + 20)/64 = 42/64 = 21/32.
+11. (E) 11/16  - (1 + 4 + 6)/16 = 11/16.
+12. (B) 7/8  - 1 - P(3 heads) = 1 - 1/8 = 7/8.
+13. (D) 1/1024  - (1/2)^10 = 1/1024.
+14. (B) 1/256  - (1/2)^8 = 1/256.
+15. (A) 1/64  - (1/2)^6 = 1/64.
+16. (C) 1/16  - (1/2)^4 = 1/16.
+17. (C) 2/3  - Divisible by 3: {3, 6}. Not divisible = 4 outcomes, 4/6 = 2/3.
+18. (A) 1/2  - Odd numbers {1, 3, 5}: 3/6 = 1/2.
+19. (E) 5/6  - Only 4 is divisible by 4. Favourable = 5, so 5/6.
+20. (A) 5/6  - Only 6 is divisible by 6. Favourable = 5, so 5/6.
+21. (C) 1/2  - Numbers: 3, 4, 5. 3/6 = 1/2.
+22. (B) 1/2  - Prime numbers on a dice: 2, 3, 5. 3/6 = 1/2.
+23. (C) 1/3  - Between 1 and 6: 2, 3, 4, 5. Odd: 3, 5. Sample space is 6, so 2/6 = 1/3.
+24. (A) 1/6  - Between 1 and 6, only 4 is a square. 1/6.
+25. (C) 13/18  - Sum > = 9: 4 + 3 + 2 + 1 = 10 ways. 1 - 10/36 = 26/36 = 13/18.
+26. (E) 5/6  - Sum > = 10: 3 + 2 + 1 = 6 ways. 1 - 6/36 = 30/36 = 5/6.
+27. (D) 11/12  - Sum > = 11: 2 + 1 = 3 ways. 1 - 3/36 = 33/36 = 11/12.
+Probability - Set 1  |  Page 22
+28. (D) 35/36  - Only sum 12 is excluded (1 way). 1 - 1/36 = 35/36.
+29. (B) 1/6  - Doubles: 6 outcomes. 6/36 = 1/6.
+30. (E) 1/9  - Both numbers in {5, 6}: 2 x 2 = 4. 4/36 = 1/9.
+31. (B) 1/4  - Both in {2, 3, 5}: 3 x 3 = 9. 9/36 = 1/4.
+32. (E) 1/4  - Both in {1, 3, 5}: 3 x 3 = 9. 9/36 = 1/4.
+33. (B) 7/13  - Red = 26, kings = 4, red kings = 2. (26 + 4 - 2)/52 = 28/52 = 7/13.
+34. (E) 5/52  - 1 + 4 = 5 cards. 5/52.
+35. (C) 15/52  - Black queens = 2, diamonds = 13. (2 + 13)/52 = 15/52.
+36. (B) 2/13  - 4 + 4 = 8. 8/52 = 2/13.
+37. (E) 10/13  - Kings = 4, number cards (2 to 10) = 36. 40/52 = 10/13.
+38. (E) 11/13  - Jacks = 4, non face cards = 40 (no overlap). 44/52 = 11/13.
+39. (A) 8/13  - As per the book's key, read as 'black card or face card': black = 26, red face cards = 6. 32/52 = 8/13. (Read literally, 'black face or black card' would be 26/52 = 1/2, which is not an option.)
+40. (B) 11/13  - Red non-aces = 26 - 2 = 24. Black non-face = 26 - 6 = 20. 44/52 = 11/13.
+41. (A) 1/221  - 4C2 / 52C2 = 6/1326 = 1/221.
+42. (E) 105/221  - 36C2 / 52C2 = 630/1326 = 105/221.
+43. (B) 2/17  - 26C3 / 52C3 = 2600/22100 = 2/17.
+44. (C) 1/5525  - 4C3 / 52C3 = 4/22100 = 1/5525.
+45. (E) 105/221  - Following the book, honours = A, K, Q, J (16 cards). Non-honours = 36. 36C2 / 52C2 = 630/1326 = 105/221.
+46. (A) 10/17  - Non face cards = 40. 40C2 / 52C2 = 780/1326 = 10/17.
+47. (B) 20/221  - Non number cards (A, K, Q, J) = 16. 16C2 / 52C2 = 120/1326 = 20/221.
+48. (C) 19/34  - Non-spades = 39. 39C2 / 52C2 = 741/1326 = 19/34.
+49. (C) 16/5525  - 4 x 4 x 4 / 52C3 = 64/22100 = 16/5525.
+50. (A) 432/5525  - 12 x 36 x 4 / 22100 = 1728/22100 = 432/5525.
+51. (C) 169/1700  - 13 x 13 x 13 / 22100 = 2197/22100 = 169/1700.
+52. (D) 36/425  - Book's method: 26 x 12 x 6 / 52C3 = 1872/22100 = 36/425. (This treats the three roles as independent choices; the book's key follows it.)
+53. (A) 3/11  - 3 x 5 x 4 / 12C3 = 60/220 = 3/11.
+54. (C) 24/91  - 4 x 6 x 5 / 15C3 = 120/455 = 24/91.
+55. (D) 35/136  - 5 x 7 x 5 / 17C3 = 175/680 = 35/136.
+56. (E) 63/253  - 8 x 9 x 7 / 24C3 = 504/2024 = 63/253.
+57. (C) 19/66  - (4C2 + 3C2 + 5C2) / 12C2 = (6 + 3 + 10)/66 = 19/66.
+58. (A) 34/455  - (5C3 + 4C3 + 6C3) / 15C3 = (10 + 4 + 20)/455 = 34/455.
+59. (B) 11/612  - (6C4 + 5C4 + 7C4) / 18C4 = (15 + 5 + 35)/3060 = 55/3060 = 11/612.
+60. (E) None  - (7C5 + 6C5 + 8C5) / 21C5 = (21 + 6 + 56)/20349 = 83/20349, which is not listed, so None.
+61. (B) 41/44  - Same colour = (10 + 4 + 1)/220 = 3/44. Not same = 1 - 3/44 = 41/44.
+62. (C) 13/18  - Same colour = (6 + 3 + 1)/36 = 10/36. Not same = 26/36 = 13/18.
+63. (D) 74/105  - Same colour = (15 + 10 + 6)/105 = 31/105. Not same = 74/105.
+64. (A) 751/816  - Same colour = (35 + 20 + 10)/816 = 65/816. Not same = 751/816.
+65. (A) 140/20449  - [5C3/13C3] x [8C3/13C3] = (10/286) x (56/286) = 560/81796 = 140/20449.
+66. (E) 28/5445  - (4C3/11C3) x (7C3/11C3) = (4/165) x (35/165) = 140/27225 = 28/5445.
+67. (C) 8/1089  - (6C3/11C3) x (5C3/11C3) = (20/165) x (10/165) = 200/27225 = 8/1089.
+68. (A) 1/180  - (4C3/10C3) x (6C3/10C3) = (4/120) x (20/120) = 80/14400 = 1/180.
+69. (A) 5/42  - RWRW = 6/9 x 3/8 x 5/7 x 2/6 = 5/84. WRWR = 3/9 x 6/8 x 2/7 x 5/6 = 5/84. Total = 10/84 = 5/42.
+Probability - Set 1  |  Page 23
+70. (E) 7/110  - PO POP = 7/11 x 4/10 x 6/9 x 3/8 x 5/7 = 1/22. OPOPO = 4/11 x 7/10 x 3/9 x 6/8 x 2/7 = 1/55. Total = 1/22 + 1/55 = 7/110.
+71. (B) 10/39  - YBY = 8/13 x 5/12 x 7/11 = 280/1716. BYB = 5/13 x 8/12 x 4/11 = 160/1716. Total = 440/1716 = 10/39.
+72. (A) 9/35  - WBW = 9/15 x 6/14 x 8/13 = 432/2730. BWB = 6/15 x 9/14 x 5/13 = 270/2730. Total = 702/2730 = 9/35.
+73. (A) 22  - Probability is proportional to count, so red = 2 x 11 = 22.
+74. (B) 36  - Orange = 3 x 12 = 36.
+75. (C) 26  - Yellow = 2 x 13 = 26.
+76. (D) 42  - White = 3 x 14 = 42.
+77. (C) 44/91  - 4C1 x 11C2 / 15C3 = 4 x 55/455 = 220/455 = 44/91.
+78. (A) 143/306  - 5C1 x 13C3 / 18C4 = 5 x 286/3060 = 1430/3060 = 143/306.
+79. (D) 9/19  - 6C1 x 15C2 / 21C3 = 6 x 105/1330 = 630/1330 = 9/19.
+80. (A) 340/759  - 7C1 x 17C3 / 24C4 = 7 x 680/10626 = 4760/10626 = 340/759.
+81. (B) 54/55  - Bad = 4. P(all bad) = 4C3/12C3 = 4/220 = 1/55. Required = 54/55.
+82. (D) 10625/10626  - Bad = 4. P(all bad) = 4C4/24C4 = 1/10626. Required = 10625/10626.
+83. (A) 219/220  - Bad = 3. P(all bad) = 1/12C3 = 1/220. Required = 219/220.
+84. (B) 62/69  - Bad = 8. P(both bad) = 8C2/24C2 = 28/276 = 7/69. Required = 62/69.
+85. (E) Other than those given as option  - Odd = 32, even = 31. Sum even = both odd or both even: (32C2 + 31C2)/63C2 = (496 + 465)/1953 = 961/1953 = 31/63, not listed.
+86. (A) 10/21  - Odd = 11, even = 10. (11C2 + 10C2)/21C2 = (55 + 45)/210 = 10/21.
+87. (B) 17/35  - Odd = 18, even = 17. (18C2 + 17C2)/35C2 = (153 + 136)/595 = 289/595 = 17/35.
+88. (C) 21/43  - Odd = 22, even = 21. (22C2 + 21C2)/43C2 = (231 + 210)/903 = 441/903 = 21/43.
+89. (B) 4/49  - Total = 49 numbers. Ending in 1: 11, 21, 31, 41 (1 is not in the set). 4/49.
+90. (A) 6/59  - Total = 59 numbers. Ending in 2: 2, 12, 22, 32, 42, 52. 6/59.
+91. (C) 4/13  - Total = 39. Primes up to 40: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37 = 12. 12/39 = 4/13.
+92. (E) 6/29  - Total = 29. Multiples of 5: 5, 10, 15, 20, 25, 30 = 6. 6/29.
+93. (A) 13/14  - Girls together = 5! x 4!/8! = 2880/40320 = 1/14. Required = 1 - 1/14 = 13/14.
+94. (D) 4/5  - Girls together = 4! x 3!/6! = 144/720 = 1/5. Required = 4/5.
+95. (C) 1/2  - Boys together = 3! x 2!/4! = 12/24 = 1/2. Required = 1/2.
+96. (D) 41/42  - Boys together = 6! x 5!/10! = 1/42. Required = 41/42.
+97. (B) 1/7  - Remainders 0 to 6 are equally likely. 1/7.
+98. (A) 5/19  - Taken as remainder 0 (as per the book's key). Composites in 1 to 30 = 30 - 1 - 10 primes = 19. Multiples of 6: 6, 12, 18, 24, 30 = 5. 5/19.
+99. (C) 1/5  - Five equally likely remainders. 1/5.
+100. (D) 3/11  - Taken as remainder 0 (as per the book's key). Composites in 1 to 20 = 20 - 1 - 8 primes = 11. Composite multiples of 5: 10, 15, 20 = 3. 3/11.
+101. (A) 3/10  - Primes up to 50 = 15. 15/50 = 3/10.
+102. (B) 1/2  - Half the numbers are even. 20/40 = 1/2.
+103. (D) 17/25  - Composites = 50 - 1 - 15 = 34. 34/50 = 17/25.
+104. (B) 1/2  - 10 odd numbers out of 20. 1/2.
+105. (D) 1/30  - Multiples of 5: 5, 10, ..., 35 = 7. 7C2/36C2 = 21/630 = 1/30.
+106. (C) 1/52  - Multiples of 6: 6, 12, ..., 36 = 6. 6C2/40C2 = 15/780 = 1/52.
+107. (A) 1/190  - Multiples of 7: 7, 14 = 2. 2C2/20C2 = 1/190.
+108. (C) 7/75  - Multiples of 3: 3, 6, ..., 24 = 8. 8C2/25C2 = 28/300 = 7/75.
+Probability - Set 1  |  Page 24
+109. (A) 1/14  - 5C4/8C4 = 5/70 = 1/14.
+110. (C) 7/429  - 7C5/13C5 = 21/1287 = 7/429.
+111. (D) 2/7  - 4C2/7C2 = 6/21 = 2/7.
+112. (B) 1/66  - 5C4/11C4 = 5/330 = 1/66.
+113. (A) 29/32  - P(none solves) = 1/2 x 1/4 x 3/4 = 3/32. Solved = 1 - 3/32 = 29/32.
+114. (D) 22/27  - P(none) = 2/3 x 1/3 x 5/6 = 10/54 = 5/27. Solved = 22/27.
+115. (C) 11/12  - P(none) = 3/4 x 1/6 x 2/3 = 1/12. Solved = 11/12.
+116. (B) 221/245  - P(none) = 4/5 x 1/7 x 6/7 = 24/245. Solved = 221/245.
+117. (D) 2/7  - Leap year = 52 weeks + 2 extra days. Of the 7 equally likely pairs of extra days, 2 contain a Sunday. 2/7.
+118. (A) 1/7  - Non-leap year = 52 weeks + 1 extra day. 1/7.
+119. (C) 2/7  - 52 weeks + 2 extra days: 2/7.
+120. (B) 1/7  - 52 weeks + 1 extra day: 1/7.
+121. (A) 6/7  - 1 - 1/7 = 6/7.
+122. (C) 5/7  - 1 - 2/7 = 5/7.
+123. (A) 6/7  - 1 - 1/7 = 6/7.
+124. (C) 5/7  - 1 - 2/7 = 5/7.
+125. (A) 0  - Days available = 31 + 28 + 31 + 30 + 31 + 30 = 181. Since 200 > 181, two must share a birthday (pigeonhole). Probability = 0.
+126. (D) 0  - Days = 30 + 30 + 31 + 30 + 3 = 124. Since 150 > 124, probability = 0.
+127. (B) 0  - Days = 31 + 28 + 31 + 30 + 31 = 151. Since 180 > 151, probability = 0.
+128. (D) 0  - Days = 181. Since 250 > 181, probability = 0.
+129. (D) 5/14  - Girls must be 3 or 4: (4C3 x 5C2) + (4C4 x 5C1) = 40 + 5 = 45. 45/9C5 = 45/126 = 5/14.
+130. (A) 13/66  - Girls must be 3 or 4: (5C3 x 6C1) + 5C4 = 60 + 5 = 65. 65/11C4 = 65/330 = 13/66.
+131. (B) 252/455  - Girls 0 or 1: 8C3 + (7C1 x 8C2) = 56 + 196 = 252. 252/15C3 = 252/455.
+132. (C) 5/14  - Girls 2 or 1: (5C2 x 4C3) + (5C1 x 4C4) = 40 + 5 = 45. 45/9C5 = 45/126 = 5/14.
+133. (E) 3/5  - (3C1 x 3C1)/6C2 = 9/15 = 3/5.
+134. (A) 3/7  - (4C2 x 4C1)/8C3 = 24/56 = 3/7.
+135. (D) 5/21  - (5C1 x 5C3)/10C4 = 50/210 = 5/21.
+136. (B) 25/66  - (6C3 x 6C2)/12C5 = (20 x 15)/792 = 300/792 = 25/66.
+137. (B) 11/13  - P(none from Karnataka) = 10C4/15C4 = 210/1365 = 2/13. Required = 11/13.
+138. (D) 46/57  - P(none) = 12C3/20C3 = 220/1140 = 11/57. Required = 46/57.
+139. (C) 13/14  - P(none) = 6C4/10C4 = 15/210 = 1/14. Required = 13/14.
+140. (A) 369/460  - P(none) = 15C3/25C3 = 455/2300 = 91/460. Required = 369/460.

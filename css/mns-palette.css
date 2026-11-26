@@ -1,0 +1,577 @@
+/* ==========================================================================
+   Missing Number Series (MNS) Question Screen & Palette Styles
+   Clean, modern, premium styling matching BankPrep Pro theme
+   ========================================================================== */
+
+/* Outer Question Container */
+.mns-q-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Direction Heading Block */
+.mns-dir-heading {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #6366f1;
+  border-radius: var(--radius-sm, 6px);
+  padding: 10px 14px;
+}
+
+.mns-dir-heading strong {
+  color: #818cf8;
+  font-weight: 700;
+}
+
+/* Series Block (Monospace numbers with generous spacing, clean card) */
+.mns-series-strip {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(168, 85, 247, 0.04));
+  border: 1.5px solid rgba(99, 102, 241, 0.25);
+  border-left: 5px solid #6366f1;
+  border-radius: var(--radius-md, 8px);
+  padding: 14px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.mns-series-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #818cf8;
+  margin-bottom: 8px;
+}
+
+.mns-series-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.mns-series-token {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface, rgba(255, 255, 255, 0.05));
+  border: 1px solid var(--border-color);
+}
+
+.mns-series-token.unknown {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.4);
+  font-weight: 800;
+}
+
+.mns-series-token.variable {
+  background: rgba(245, 158, 11, 0.12);
+  color: #f59e0b;
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+/* Question Ask / Prompt Block */
+.mns-ask-block {
+  background: rgba(245, 158, 11, 0.08);
+  border: 1.5px solid rgba(245, 158, 11, 0.3);
+  border-left: 4px solid #d97706;
+  border-radius: var(--radius-sm, 6px);
+  padding: 12px 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Complete series starting line */
+.mns-complete-start-strip {
+  display: flex;
+  flex-direction: column;
+  background: rgba(14, 165, 233, 0.08);
+  border: 1.5px solid rgba(14, 165, 233, 0.3);
+  border-left: 4px solid #0284c7;
+  border-radius: var(--radius-sm, 6px);
+  padding: 12px 18px;
+}
+
+.mns-complete-start-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0284c7;
+  margin-bottom: 6px;
+}
+
+.mns-complete-start-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Rules / Steps Block (56-60) */
+.mns-rules-steps-block {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md, 8px);
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mns-rules-steps-title {
+  font-weight: 800;
+  color: #818cf8;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 2px;
+}
+
+.mns-step-line {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.mns-step-line b {
+  color: #a5b4fc;
+  font-weight: 700;
+}
+
+/* 2-row x 3-column Grid for Rules (56-60) */
+.mns-grid-table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md, 8px);
+}
+
+.mns-grid-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mns-grid-row-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  width: 60px;
+  text-transform: uppercase;
+}
+
+.mns-grid-cells {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(65px, 100px));
+  gap: 10px;
+}
+
+.mns-grid-cell {
+  background: var(--bg-surface, #ffffff);
+  border: 1.5px solid var(--border-color);
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.mns-grid-cell.highlight {
+  color: #f59e0b;
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+}
+
+/* Multi-Series lines (68-71, 72-73, 74-75) */
+.mns-series-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mns-single-line-box {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #818cf8;
+  border-radius: var(--radius-sm, 6px);
+  padding: 10px 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Instant Right/Wrong Option Selection Styles */
+.option-item.locked {
+  cursor: default !important;
+  pointer-events: none;
+}
+
+.option-item.state-correct {
+  background: rgba(16, 185, 129, 0.15) !important;
+  border-color: #10b981 !important;
+  color: #10b981 !important;
+}
+
+.option-item.state-correct .opt-prefix {
+  background: #10b981 !important;
+  color: #ffffff !important;
+  border-color: #10b981 !important;
+}
+
+.option-item.state-wrong {
+  background: rgba(239, 68, 68, 0.15) !important;
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+.option-item.state-wrong .opt-prefix {
+  background: #ef4444 !important;
+  color: #ffffff !important;
+  border-color: #ef4444 !important;
+}
+
+/* MNS PALETTE STYLES */
+.mns-palette-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.mns-btn-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.mns-q-btn {
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary, #1e1e2d);
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.mns-q-btn:hover {
+  border-color: #6366f1;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+}
+
+.mns-q-btn.current {
+  border-color: #818cf8 !important;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.5), 0 0 12px rgba(129, 140, 248, 0.4) !important;
+  font-weight: 700;
+  background: rgba(99, 102, 241, 0.25) !important;
+}
+
+/* Status variants */
+.mns-q-btn.correct {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: #10b981;
+  color: #34d399;
+}
+
+.mns-q-btn.wrong {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+.mns-q-btn.skipped {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+.mns-q-btn.not-attempted {
+  color: var(--text-muted);
+}
+
+/* Icon inside palette buttons – suppress overflow on small buttons */
+.mns-q-btn,
+.wns-q-btn {
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+
+.mns-q-icon {
+  margin-left: 2px;
+  font-size: 0.65rem;
+  flex-shrink: 0;
+}
+
+/* On skipped buttons, don't show the – icon (colour is enough) */
+.mns-q-btn.skipped .mns-q-icon,
+.wns-q-btn.skipped .mns-q-icon {
+  display: none;
+}
+
+.mns-q-star {
+  position: absolute;
+  top: 1px;
+  right: 3px;
+  color: #fbbf24;
+  font-size: 0.68rem;
+}
+
+
+/* ==========================================================================
+   Wrong Number Series (WNS) – extends MNS palette styles
+   ========================================================================== */
+
+/* WNS button: same look as mns-q-btn, alias class  */
+.wns-q-btn {
+  /* inherits all .mns-q-btn rules; just extends the selector */
+}
+
+/* WNS Statements block (63-67) */
+.wns-statements-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #818cf8;
+  border-radius: var(--radius-sm, 6px);
+  padding: 12px 16px;
+}
+
+.wns-stmt-line {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  padding: 3px 0;
+  border-bottom: 1px dashed rgba(129,140,248,0.15);
+}
+.wns-stmt-line:last-child { border-bottom: none; }
+
+/* Inline series label for two-series / three-series */
+.wns-series-label-inline {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #818cf8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+.mns-single-line-box {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Algebraic / surd tokens in series */
+.mns-series-token.algebraic {
+  background: rgba(99,102,241,0.12);
+  border-color: rgba(99,102,241,0.3);
+  color: #a5b4fc;
+}
+
+/* Skipped buttons: use colour only, no extra –icon text that overflows */
+.mns-q-btn.skipped,
+.wns-q-btn.skipped {
+  background: rgba(245,158,11,0.18);
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+/* Override: icon in skipped buttons hidden on tiny buttons (≤48px) */
+@media (max-width: 600px) {
+  .mns-q-icon, .wns-q-icon {
+    display: none;
+  }
+}
+
+
+/* ==========================================================================
+   Seating Arrangement Styles
+   ========================================================================== */
+
+.seating-q-btn {
+  /* Inherits from .mns-q-btn */
+}
+
+.seating-q-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.seating-dir-heading {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #6366f1;
+  border-radius: var(--radius-sm, 6px);
+  padding: 10px 14px;
+}
+
+.seating-dir-heading strong {
+  color: #818cf8;
+  font-weight: 700;
+}
+
+.seating-id-chip {
+  background: rgba(99, 102, 241, 0.2);
+  color: #a5b4fc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  white-space: nowrap;
+}
+
+/* Information / Passage Card */
+.seating-info-card {
+  background: var(--bg-surface, rgba(30, 30, 45, 0.6));
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md, 8px);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.seating-info-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  user-select: none;
+}
+
+.seating-info-header:hover {
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.seating-passage-chip {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.seating-toggle-btn {
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.seating-toggle-btn:hover {
+  color: var(--text-primary);
+  border-color: #6366f1;
+}
+
+.seating-info-body {
+  padding: 16px 20px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.seating-info-body.collapsed {
+  display: none;
+}
+
+.seating-passage-para {
+  margin: 0 0 10px 0;
+}
+.seating-passage-para:last-child {
+  margin-bottom: 0;
+}
+
+.seating-passage-para strong {
+  color: #fbbf24;
+  font-weight: 700;
+}
+
+/* Question ask box */
+.seating-ask-box {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(168, 85, 247, 0.04));
+  border: 1.5px solid rgba(99, 102, 241, 0.3);
+  border-left: 4px solid #6366f1;
+  border-radius: var(--radius-sm, 6px);
+  padding: 14px 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.55;
+}
+
+/* Statements list */
+.seating-statements-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #818cf8;
+  border-radius: var(--radius-sm, 6px);
+  padding: 12px 16px;
+}
+
+.seating-stmt-line {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  padding: 4px 0;
+  border-bottom: 1px dashed rgba(129, 140, 248, 0.15);
+}
+.seating-stmt-line:last-child {
+  border-bottom: none;
+}

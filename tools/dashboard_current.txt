@@ -1,0 +1,174 @@
+function renderDashboard() {
+    const topicDiags = Analytics.computeTopicDiagnostics(attemptsCache, C.subjects);
+    const overall = Analytics.computeOverallStats(attemptsCache, topicDiags);
+
+    let html = `
+      <div class="flex-between mb-4">
+        <div>
+          <h1>Preparation Dashboard</h1>
+          <p class="subtitle">Bank PO &amp; Clerk Exam Mastery &middot; Real-time Question Speed &amp; Accuracy Diagnostics</p>
+        </div>
+        <div>
+          <a href="#/history" class="btn alt">📊 Attempt History (${attemptsCache.length})</a>
+        </div>
+      </div>
+
+      <!-- High-Level Metrics -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-title">Tests Completed</div>
+          <div class="metric-val">${overall.totalTests}</div>
+          <div class="metric-sub">${overall.totalQs} total questions taken</div>
+        </div>
+        <div class="metric-card ${overall.overallAccuracy >= 80 ? 'success' : overall.overallAccuracy >= 60 ? 'warning' : 'danger'}">
+          <div class="metric-title">Overall Accuracy</div>
+          <div class="metric-val">${overall.overallAccuracy}%</div>
+          <div class="metric-sub">${overall.totalCorrect} correct &middot; ${overall.totalIncorrect} incorrect</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Avg Solving Speed</div>
+          <div class="metric-val">${overall.avgSolvingTime}s</div>
+          <div class="metric-sub">Target benchmark: ~35-40s</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Best Score</div>
+          <div class="metric-val">${overall.bestScorePercent}%</div>
+          <div class="metric-sub">Highest single test accuracy</div>
+        </div>
+      </div>
+
+      <!-- Daily Revision Summary Card -->
+      ${window.DailyRevision ? window.DailyRevision.getDashboardCardHTML() : ''}
+
+      <!-- Subject Curriculum Selection Cards (Level 1) — moved to top -->
+      <div class="mb-4">
+        <h2>Subject Curriculum</h2>
+        <p class="subtitle">Select a subject below to explore its chapters, question books, and test modules.</p>
+        
+        <div class="subject-select-grid">
+          <!-- Arithmetic Subject Card (Primary Focus) -->
+          <a href="#/subject/arithmetic" class="subject-select-card" id="card-subj-arithmetic">
+            <div>
+              <div class="subject-select-header">
+                <div class="subject-select-icon">🧮</div>
+                <span class="badge badge-success">23 Chapters · Active</span>
+              </div>
+              <h3 class="subject-select-title">Arithmetic</h3>
+              <p class="subject-select-desc">
+                Comprehensive quantitative syllabus: Basic Mathematics, Percentages, Profit and Loss, Simple &amp; Compound Interest, Speed &amp; Distance, Time &amp; Work, Permutations, and Probability.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+                <span class="badge badge-muted" style="font-size:0.75rem;">1. Basic Mathematics</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">2. Percentages</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">3. Profit and Loss</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">4. Simple Interest</span>
+                <span class="badge badge-primary" style="font-size:0.75rem;">+ 19 more</span>
+              </div>
+            </div>
+            <div class="subject-select-footer">
+              <span>Explore 23 Chapters Syllabus</span>
+              <span>&rarr;</span>
+            </div>
+          </a>
+
+          <!-- Reasoning Subject Card (Active) -->
+          <a href="#/subject/reasoning" class="subject-select-card" id="card-subj-reasoning">
+            <div>
+              <div class="subject-select-header">
+                <div class="subject-select-icon" style="background:rgba(124, 58, 237, 0.1); color:#7c3aed;">🧠</div>
+                <span class="badge badge-success">19 Chapters · Active</span>
+              </div>
+              <h3 class="subject-select-title">Reasoning Ability</h3>
+              <p class="subject-select-desc">
+                Comprehensive logical and analytical syllabus: Number Series, Alphabets, Coding-Decoding, Inequalities, Syllogisms, Seating Arrangements, and Critical Reasoning.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+                <span class="badge badge-muted" style="font-size:0.75rem;">1. Missing Number Series</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">2. Wrong Number Series</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">3. Problems on Alphabets</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">4. Coding and Decoding</span>
+                <span class="badge badge-primary" style="font-size:0.75rem;">+ 15 more</span>
+              </div>
+            </div>
+            <div class="subject-select-footer">
+              <span>Explore 19 Chapters Syllabus</span>
+              <span>&rarr;</span>
+            </div>
+          </a>
+
+          <!-- Simplification & Approximation Card -->
+          <a href="#/topic/arithmetic/approximation" class="subject-select-card" id="card-subj-simp-approx" style="border-color: rgba(8, 145, 178, 0.4); background: linear-gradient(180deg, rgba(8, 145, 178, 0.05) 0%, var(--bg-surface) 100%);">
+            <div>
+              <div class="subject-select-header">
+                <div class="subject-select-icon" style="background:rgba(8, 145, 178, 0.12); color:#0891b2;">⚡</div>
+                <span class="badge" style="background:rgba(8, 145, 178, 0.15); color:#0891b2; border:1px solid rgba(8, 145, 178, 0.3);">1,000 Questions · 10 Sets</span>
+              </div>
+              <h3 class="subject-select-title">Simplification &amp; Approximation</h3>
+              <p class="subject-select-desc">
+                Core quantitative speed &amp; mental math mastery: 500 Simplification and 500 Approximation questions with complete answer keys, organized into 10 practice sets.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+                <span class="badge badge-muted" style="font-size:0.75rem;">Simplification (500 Qs)</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">Approximation (500 Qs)</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">5 Simp Sets</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">5 Approx Sets</span>
+                <span class="badge badge-primary" style="font-size:0.75rem; background:#0891b2;">⚡ Speed Drills</span>
+              </div>
+            </div>
+            <div class="subject-select-footer" style="color:#0891b2;">
+              <span>Explore Question Banks &amp; Test Sets</span>
+              <span>&rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Topic Speed & Accuracy Diagnosis — collapsible, moved below curriculum -->
+      <div class="card mb-4" id="diag-card">
+        <div class="card-header" id="diag-toggle" style="cursor:pointer; user-select:none;">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span id="diag-chevron" style="font-size:1.1rem; transition:transform 0.25s;">▶</span>
+            <h3 style="margin:0;">⚡ Topic Speed &amp; Accuracy Diagnosis</h3>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="text-muted text-sm">Click to expand</span>
+            <span class="text-muted text-sm">Categorized according to banking exam benchmarks</span>
+          </div>
+        </div>
+        <div id="diag-body" style="display:none; padding-top:12px;">
+          <div id="chart-topic-comparison"></div>
+        </div>
+      </div>
+    `;
+
+    app.innerHTML = html;
+
+    // Collapsible Topic Diagnosis — chart renders lazily on first expand
+    const diagToggle  = document.getElementById('diag-toggle');
+    const diagBody    = document.getElementById('diag-body');
+    const diagChevron = document.getElementById('diag-chevron');
+    let chartRendered = false;
+
+    diagToggle.onclick = () => {
+      const isOpen = diagBody.style.display !== 'none';
+      if (isOpen) {
+        diagBody.style.display = 'none';
+        diagChevron.style.transform = 'rotate(0deg)';
+        diagToggle.querySelector('.text-muted.text-sm').textContent = 'Click to expand';
+      } else {
+        diagBody.style.display = 'block';
+        diagChevron.style.transform = 'rotate(90deg)';
+        diagToggle.querySelector('.text-muted.text-sm').textContent = 'Click to collapse';
+        if (!chartRendered) {
+          const activeDiagnostics = topicDiags.filter(d => d.testsAttempted > 0);
+          Charts.renderTopicComparison('chart-topic-comparison', activeDiagnostics.length ? activeDiagnostics : topicDiags);
+          chartRendered = true;
+        }
+      }
+    };
+  }
+
+  // --------------------------------------------------------------------------
+  // PAGE: SUBJECT SYLLABUS (Level 2: Arithmetic Section)
+  // --------------------------------------------------------------------------
+  
