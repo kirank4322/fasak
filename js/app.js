@@ -1063,6 +1063,13 @@
       return renderMockTestsPage();
     }
 
+    if (page === 'model-tests') {
+      if (window.BankPrepModelTests && typeof window.BankPrepModelTests.render === 'function') {
+        return window.BankPrepModelTests.render(app);
+      }
+      return;
+    }
+
     if (page === 'tests') {
       const sub = h[1] || '';
       const sub2 = h[2] || '';
@@ -1694,6 +1701,27 @@
             </div>
             <div class="subject-select-footer" style="color:#6366f1;">
               <span>Open Mock Tests</span>
+              <span>&rarr;</span>
+            </div>
+          </a>
+
+          <!-- MODEL TESTS CARD (100+ TESTS) -->
+          <a href="#/model-tests" class="subject-select-card" id="card-top-model-tests"
+             style="border-color:rgba(16,185,129,0.4); background:linear-gradient(180deg,rgba(16,185,129,0.06) 0%,var(--bg-surface) 100%);">
+            <div>
+              <div class="subject-select-header">
+                <div class="subject-select-icon" style="background:rgba(16,185,129,0.12);color:#10b981;font-size:1.6rem;">🎯</div>
+                <span class="badge" style="background:rgba(16,185,129,0.18);color:#6ee7b7;border:1px solid rgba(16,185,129,0.35);">100+ Model Tests · Active</span>
+              </div>
+              <h3 class="subject-select-title" style="color:var(--text-primary);">Model Tests</h3>
+              <p class="subject-select-desc">Full length reasoning model tests with in-app test runner, version picker, timer &amp; instant review.</p>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+                <span class="badge badge-muted" style="font-size:0.75rem;">⇄ Sitting Arrangement · 5 Tests</span>
+                <span class="badge badge-muted" style="font-size:0.75rem;">∴ Analytical Reasoning · 96 Tests</span>
+              </div>
+            </div>
+            <div class="subject-select-footer" style="color:#10b981;">
+              <span>Open Model Tests</span>
               <span>&rarr;</span>
             </div>
           </a>
@@ -5764,22 +5792,84 @@ function buildPaletteCard(S, uiState, dirs, escFn, answeredCount, markedCount, n
   // --- Standard palette (all other tests) ---
   var paletteBodyHTML = '';
 
-  // Blood Relations / Syllogisms / Analytical Reasoning: grouped rows
-  if (S.t && (S.t.id === 'blood-relations-1' || S.t.id === 'syllogisms-1')) {
+  // Syllogisms: Direction-grouped palette
+  if (S.t && S.t.id === 'syllogisms-1') {
+    var sylGroups = [
+      { label: 'Direction (1-7)',   start: 1,  end: 7,  mode: 'perQuestion' },
+      { label: 'Direction (8-10)',  start: 8,  end: 10, mode: 'byLetter' },
+      { label: 'Direction (11-15)', start: 11, end: 15, mode: 'byLetter' },
+      { label: 'Direction (16-20)', start: 16, end: 20, mode: 'byLetter' },
+      { label: 'Direction (21-23)', start: 21, end: 23, mode: 'perQuestion' },
+      { label: 'Direction (24-26)', start: 24, end: 26, mode: 'byLetter' },
+      { label: 'Direction (27-28)', start: 27, end: 28, mode: 'byLetter' },
+      { label: 'Direction (29-30)', start: 29, end: 30, mode: 'byLetter' },
+      { label: 'Direction (31-32)', start: 31, end: 32, mode: 'byLetter' },
+      { label: 'Direction (33-36)', start: 33, end: 36, mode: 'byLetter' },
+      { label: 'Direction (37-40)', start: 37, end: 40, mode: 'byLetter' },
+      { label: 'Direction (41-42)', start: 41, end: 42, mode: 'byLetter' },
+      { label: 'Direction (43-45)', start: 43, end: 45, mode: 'byLetter' },
+      { label: 'Direction (46-55)', start: 46, end: 55, mode: 'byLetter' },
+      { label: 'Direction (56-58)', start: 56, end: 58, mode: 'byLetter' },
+      { label: 'Direction (59-60)', start: 59, end: 60, mode: 'byLetter' },
+      { label: 'Direction (61-63)', start: 61, end: 63, mode: 'byLetter' },
+      { label: 'Direction (64-65)', start: 64, end: 65, mode: 'byLetter' },
+      { label: 'Direction (66-70)', start: 66, end: 70, mode: 'byLetter' }
+    ];
+    var sylMap = {};
+    S.qs.forEach(function(item, idx) {
+      var m = String(item.n || '').match(/^(\d+)\(([A-D])\)/i);
+      if (m) {
+        sylMap[m[1] + m[2].toUpperCase()] = { item: item, idx: idx };
+      }
+    });
+    function renderSylBtn(qNum, letter) {
+      var entry = sylMap[qNum + letter];
+      if (!entry) return '';
+      var skpd = entry.item.sel == null && (entry.item.time || 0) > 0;
+      var cls = 'palette-btn'
+        + (entry.idx === S.cur ? ' current' : '')
+        + (entry.item.sel != null ? ' answered' : (skpd ? ' skipped' : ''))
+        + (entry.item.markedForReview ? ' marked' : '');
+      return '<button class="' + cls + '" data-idx="' + entry.idx + '" title="Question ' + escFn(entry.item.n) + '">' + qNum + letter + '</button>';
+    }
+    var sylHTML = '<div class="palette-di-container">';
+    sylGroups.forEach(function(grp) {
+      sylHTML += '<div style="margin-bottom:10px;">';
+      sylHTML += '<div style="font-size:0.75rem;font-weight:700;color:var(--text-muted);margin-bottom:4px;">' + grp.label + '</div>';
+      if (grp.mode === 'perQuestion') {
+        for (var q = grp.start; q <= grp.end; q++) {
+          sylHTML += '<div class="palette-set-row" style="grid-template-columns:repeat(4,1fr);">';
+          ['A', 'B', 'C', 'D'].forEach(function(ltr) {
+            sylHTML += renderSylBtn(q, ltr);
+          });
+          sylHTML += '</div>';
+        }
+      } else {
+        var colCount = grp.end - grp.start + 1;
+        sylHTML += '<div style="overflow-x:auto;">';
+        ['A', 'B', 'C', 'D'].forEach(function(ltr) {
+          sylHTML += '<div class="palette-set-row" style="grid-template-columns:repeat(' + colCount + ',minmax(34px,1fr));">';
+          for (var q2 = grp.start; q2 <= grp.end; q2++) {
+            sylHTML += renderSylBtn(q2, ltr);
+          }
+          sylHTML += '</div>';
+        });
+        sylHTML += '</div>';
+      }
+      sylHTML += '</div>';
+    });
+    sylHTML += '</div>';
+    paletteBodyHTML = sylHTML;
+  } else if (S.t && S.t.id === 'blood-relations-1') {
     var rows = [], curRow = [], curKey = null;
     S.qs.forEach(function(item, idx) {
       var key;
-      if (S.t.id === 'syllogisms-1') {
-        var sm = String(item.n || '').match(/^(\d+)\(/);
-        key = sm ? 'q:' + sm[1] : 'idx:' + Math.floor(idx / 4);
+      var sm2 = String(item.n || '').match(/^(\d+)\(([A-D])\)/);
+      if (sm2) {
+        var letter = sm2[2];
+        key = (letter === 'A') ? ('q:' + sm2[1]) : (curKey || 'q:' + sm2[1]);
       } else {
-        var sm2 = String(item.n || '').match(/^(\d+)\(([A-D])\)/);
-        if (sm2) {
-          var letter = sm2[2];
-          key = (letter === 'A') ? ('q:' + sm2[1]) : (curKey || 'q:' + sm2[1]);
-        } else {
-          key = 'idx:' + Math.floor(idx / 4);
-        }
+        key = 'idx:' + Math.floor(idx / 4);
       }
       if (curKey === null || curKey === key) {
         curRow.push({ item: item, idx: idx }); curKey = key;

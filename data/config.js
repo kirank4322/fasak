@@ -1042,6 +1042,17 @@ window.APP_CONFIG = {
       setName: 'Approximation Set 5 (Q401-Q500)'
     },
     {
+      id: 'alphabets-answers',
+      subject: 'reasoning',
+      topic: 'problems-on-alphabets',
+      name: 'Problems Based on Alphabets - Answers & Solutions',
+      source: '3. Problems based on alphabets.pdf',
+      htmlFile: 'Answers/alphabets-1_solutions.html',
+      count: 200,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
+    },
+    {
       id: 'alphabets-1',
       subject: 'reasoning',
       topic: 'problems-on-alphabets',
@@ -1052,6 +1063,17 @@ window.APP_CONFIG = {
       marking: { correct: 1, wrong: 0 }
     },
     {
+      id: 'coded-inequalities-answers',
+      subject: 'reasoning',
+      topic: 'coded-inequalities',
+      name: 'Coded Inequalities - Answers & Solutions',
+      source: '6. coded inequalities.pdf',
+      htmlFile: 'Answers/coded-inequalities-1_solutions.html',
+      count: 140,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
+    },
+    {
       id: 'coded-inequalities-1',
       subject: 'reasoning',
       topic: 'coded-inequalities',
@@ -1060,6 +1082,17 @@ window.APP_CONFIG = {
       file: 'data/reasoning/coded-inequalities-1.js',
       count: 140,
       marking: { correct: 1, wrong: 0 }
+    },
+    {
+      id: 'ranking-time-sequence-answers',
+      subject: 'reasoning',
+      topic: 'ranking-time-sequence',
+      name: 'Ranking and Time Sequence - Answers & Solutions',
+      source: '5. Ranking and time sequence.pdf',
+      htmlFile: 'Answers/ranking-time-sequence-1_solutions.html',
+      count: 180,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
     },
     {
       id: 'ranking-time-sequence-1',
@@ -1090,6 +1123,17 @@ window.APP_CONFIG = {
       file: 'data/reasoning/wrong-number-series-1.js',
       count: 300,
       marking: { correct: 1, wrong: 0 }
+    },
+    {
+      id: 'coding-decoding-answers',
+      subject: 'reasoning',
+      topic: 'coding-decoding',
+      name: 'Coding and Decoding - Answers & Solutions',
+      source: '4.Coding_and_Decoding_Full_Question_Per_Page.pdf',
+      htmlFile: 'Answers/coding-decoding-1_solutions.html',
+      count: 200,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
     },
     {
       id: 'coding-decoding-1',

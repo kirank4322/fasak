@@ -83,6 +83,20 @@ window.BankDrill = (function() {
       timerSec: 60,
       style: 'sheet',
       flashcardsHidden: false
+    },
+    alphabet: {
+      readingSection: 'all', // 'all' | 'forward' | 'opposite' | 'shifts' | 'ejoty'
+      readShiftLetter: 'E',
+      readShiftMode: 'pm1', // 'pm1' | 'pm2' | 'only_seq'
+      practiceMode: 'forward', // 'forward' | 'reverse' | 'opposite' | 'rank2letter' | 'shifts' | 'mixed'
+      shiftTarget: 'all', // 'all' | 'vowels' | 'consonants'
+      shiftRule: 'all', // 'all' | 'pm1' | 'pm2' | 'only_seq'
+      count: 26,
+      customCount: 26,
+      timerMode: 'off',
+      timerSec: 60,
+      style: 'sheet',
+      flashcardsHidden: false
     }
   };
 
@@ -107,6 +121,11 @@ window.BankDrill = (function() {
         }
         if (!parsed.percentages) {
           parsed.percentages = Object.assign({}, defaultSettings.percentages);
+        }
+        if (!parsed.alphabet) {
+          parsed.alphabet = Object.assign({}, defaultSettings.alphabet);
+        } else {
+          parsed.alphabet = Object.assign({}, defaultSettings.alphabet, parsed.alphabet);
         }
         return Object.assign({}, defaultSettings, parsed);
       }
@@ -391,6 +410,38 @@ window.BankDrill = (function() {
         { frac: '1/50', num: 1, den: 50, pct: 2, pctStr: '2%', dec: '0.02', mixed: '2%' }
       ]
     }
+  ];
+
+  // --------------------------------------------------------------------------
+  // ALPHABET CODING-DECODING DATASET (A=1 ... Z=26, Opposite Pairs, EJOTY)
+  // --------------------------------------------------------------------------
+  const ALPHABET_DATA = [
+    { letter: 'A', rank: 1,  revRank: 26, opp: 'Z', word: 'AZ (A to Z)', mnemonic: 'A to Z' },
+    { letter: 'B', rank: 2,  revRank: 25, opp: 'Y', word: 'BY (Boy / By)', mnemonic: 'Boy' },
+    { letter: 'C', rank: 3,  revRank: 24, opp: 'X', word: 'CX (Crux / Coca-Cola)', mnemonic: 'Crux' },
+    { letter: 'D', rank: 4,  revRank: 23, opp: 'W', word: 'DW (Dew / Door-Window)', mnemonic: 'Dew' },
+    { letter: 'E', rank: 5,  revRank: 22, opp: 'V', word: 'EV (Evening / EV vehicle)', mnemonic: 'Evening' },
+    { letter: 'F', rank: 6,  revRank: 21, opp: 'U', word: 'FU (For U / Full)', mnemonic: 'For U' },
+    { letter: 'G', rank: 7,  revRank: 20, opp: 'T', word: 'GT (GT Road)', mnemonic: 'GT Road' },
+    { letter: 'H', rank: 8,  revRank: 19, opp: 'S', word: 'HS (High School)', mnemonic: 'High School' },
+    { letter: 'I', rank: 9,  revRank: 18, opp: 'R', word: 'IR (Indian Railways)', mnemonic: 'Indian Railways' },
+    { letter: 'J', rank: 10, revRank: 17, opp: 'Q', word: 'JQ (Jungle Queen / Jack & Queen)', mnemonic: 'Jungle Queen' },
+    { letter: 'K', rank: 11, revRank: 16, opp: 'P', word: 'KP (Kurta Pyjama / Kolkata Police)', mnemonic: 'Kurta Pyjama' },
+    { letter: 'L', rank: 12, revRank: 15, opp: 'O', word: 'LO (Love / Light On)', mnemonic: 'Love' },
+    { letter: 'M', rank: 13, revRank: 14, opp: 'N', word: 'MN (Man / Moon)', mnemonic: 'Man' },
+    { letter: 'N', rank: 14, revRank: 13, opp: 'M', word: 'NM (Moon / Man)', mnemonic: 'Man' },
+    { letter: 'O', rank: 15, revRank: 12, opp: 'L', word: 'OL (Light On / Love)', mnemonic: 'Love' },
+    { letter: 'P', rank: 16, revRank: 11, opp: 'K', word: 'PK (P.K. Movie / Kurta Pyjama)', mnemonic: 'Kurta Pyjama' },
+    { letter: 'Q', rank: 17, revRank: 10, opp: 'J', word: 'QJ (Queen & Jack)', mnemonic: 'Jungle Queen' },
+    { letter: 'R', rank: 18, revRank: 9,  opp: 'I', word: 'RI (Railway Indian)', mnemonic: 'Indian Railways' },
+    { letter: 'S', rank: 19, revRank: 8,  opp: 'H', word: 'SH (School High)', mnemonic: 'High School' },
+    { letter: 'T', rank: 20, revRank: 7,  opp: 'G', word: 'TG (GT Road)', mnemonic: 'GT Road' },
+    { letter: 'U', rank: 21, revRank: 6,  opp: 'F', word: 'UF (Unfair / Full)', mnemonic: 'For U' },
+    { letter: 'V', rank: 22, revRank: 5,  opp: 'E', word: 'VE (Evening / Love)', mnemonic: 'Evening' },
+    { letter: 'W', rank: 23, revRank: 4,  opp: 'D', word: 'WD (Window-Door / Dew)', mnemonic: 'Dew' },
+    { letter: 'X', rank: 24, revRank: 3,  opp: 'C', word: 'XC (X-mas / Crux)', mnemonic: 'Crux' },
+    { letter: 'Y', rank: 25, revRank: 2,  opp: 'B', word: 'YB (Bye / Boy)', mnemonic: 'Boy' },
+    { letter: 'Z', rank: 26, revRank: 1,  opp: 'A', word: 'ZA (Zenith to A / A to Z)', mnemonic: 'A to Z' }
   ];
 
   function isAnswerCorrect(userRaw, q) {
@@ -824,6 +875,165 @@ window.BankDrill = (function() {
       };
     }
 
+    if (tab === 'alphabet') {
+      const mode = set.practiceMode || 'forward';
+      const shiftTarget = set.shiftTarget || 'all';
+      const shiftRule = set.shiftRule || 'all';
+      const count = Math.max(5, Math.min(100, +set.count || 26));
+      const VOWELS = ['A', 'E', 'I', 'O', 'U'];
+      const CONSONANTS = ALPHABET_DATA.filter(x => !VOWELS.includes(x.letter)).map(x => x.letter);
+
+      let pool = ALPHABET_DATA.slice();
+      if (mode === 'shifts') {
+        if (shiftTarget === 'vowels') pool = ALPHABET_DATA.filter(x => VOWELS.includes(x.letter));
+        else if (shiftTarget === 'consonants') pool = ALPHABET_DATA.filter(x => !VOWELS.includes(x.letter));
+      }
+      let poolShuffled = shuffle(pool);
+      let poolIdx = 0;
+
+      const subModes = ['forward', 'reverse', 'opposite', 'rank2letter', 'shifts'];
+
+      while (qs.length < count) {
+        if (poolIdx >= poolShuffled.length) {
+          poolShuffled = shuffle(pool);
+          poolIdx = 0;
+        }
+        const item = poolShuffled[poolIdx++];
+        const qid = `alpha_${qs.length}_${item.letter}`;
+        let effectiveMode = mode;
+        if (mode === 'mixed') {
+          effectiveMode = subModes[randInt(0, subModes.length - 1)];
+        }
+
+        if (effectiveMode === 'forward') {
+          // Letter -> Forward Position (A = 1, B = 2...)
+          qs.push({
+            id: qid,
+            prompt: `Rank of '${item.letter}' (A=1) =`,
+            ans: String(item.rank),
+            accepted: [String(item.rank)],
+            val: item.rank,
+            hint: `Forward position: ${item.letter} = ${item.rank}`
+          });
+        } else if (effectiveMode === 'reverse') {
+          // Letter -> Reverse Position (Z=1, A=26, or 27 - Rank)
+          qs.push({
+            id: qid,
+            prompt: `Reverse Rank of '${item.letter}' (Z=1) =`,
+            ans: String(item.revRank),
+            accepted: [String(item.revRank)],
+            val: item.revRank,
+            hint: `Reverse position: 27 − ${item.rank} = ${item.revRank}`
+          });
+        } else if (effectiveMode === 'opposite') {
+          // Letter -> Opposite Letter (A <-> Z, B <-> Y)
+          qs.push({
+            id: qid,
+            prompt: `Opposite letter of '${item.letter}' =`,
+            ans: item.opp,
+            accepted: [item.opp, item.opp.toLowerCase()],
+            val: item.opp,
+            hint: `${item.letter} ↔ ${item.opp} (${item.word})`
+          });
+        } else if (effectiveMode === 'rank2letter') {
+          // Forward Number -> Letter (1 = A, 2 = B...)
+          qs.push({
+            id: qid,
+            prompt: `Letter at Rank #${item.rank} =`,
+            ans: item.letter,
+            accepted: [item.letter, item.letter.toLowerCase()],
+            val: item.letter,
+            hint: `#${item.rank} = ${item.letter}`
+          });
+        } else if (effectiveMode === 'shifts') {
+          const ruleChoices = ['pm1', 'pm2', 'only_seq'];
+          const activeRule = (mode === 'shifts' && shiftRule !== 'all')
+            ? shiftRule
+            : ruleChoices[randInt(0, ruleChoices.length - 1)];
+
+          if (activeRule === 'only_seq') {
+            const isVowel = VOWELS.includes(item.letter);
+            const seqList = isVowel ? VOWELS : CONSONANTS;
+            const pos = seqList.indexOf(item.letter);
+            const isAdd = Math.random() < 0.5;
+            const nextPos = isAdd
+              ? (pos + 1) % seqList.length
+              : (pos - 1 + seqList.length) % seqList.length;
+            const targetLetter = seqList[nextPos];
+            const targetItem = ALPHABET_DATA.find(x => x.letter === targetLetter) || { letter: targetLetter, rank: 0 };
+            const targetRank = targetItem.rank;
+            const typeLabel = isVowel ? 'Vowel' : 'Consonant';
+            const dirLabel = isAdd ? `Next ${typeLabel} after` : `Prev ${typeLabel} before`;
+
+            const accepted = [
+              targetLetter,
+              targetLetter.toLowerCase(),
+              String(targetRank),
+              `${targetRank}(${targetLetter})`,
+              `${targetRank}(${targetLetter.toLowerCase()})`,
+              `${targetRank}${targetLetter}`,
+              `${targetRank}${targetLetter.toLowerCase()}`,
+              `${targetLetter}(${targetRank})`
+            ];
+
+            qs.push({
+              id: qid,
+              prompt: `${dirLabel} '${item.letter}' =`,
+              ans: targetLetter,
+              accepted: accepted,
+              val: targetLetter,
+              hint: `${typeLabel} sequence: ${item.letter} ${isAdd ? '→' : '←'} ${targetLetter} (#${targetRank})`
+            });
+          } else {
+            const step = (activeRule === 'pm1') ? 1 : 2;
+            const canAdd = item.rank + step <= 26;
+            const canSub = item.rank - step >= 1;
+            const isAdd = canAdd && canSub ? (Math.random() < 0.5) : canAdd;
+            const targetRank = isAdd ? item.rank + step : item.rank - step;
+            const targetItem = ALPHABET_DATA.find(x => x.rank === targetRank) || { letter: '?', rank: targetRank };
+            const targetLetter = targetItem.letter;
+            const opSym = isAdd ? '+' : '−';
+
+            const accepted = [
+              targetLetter,
+              targetLetter.toLowerCase(),
+              String(targetRank),
+              `${targetRank}(${targetLetter})`,
+              `${targetRank}(${targetLetter.toLowerCase()})`,
+              `${targetRank}${targetLetter}`,
+              `${targetRank}${targetLetter.toLowerCase()}`,
+              `${targetLetter}(${targetRank})`,
+              `${targetLetter} (${targetRank})`,
+              `${targetRank} (${targetLetter})`
+            ];
+
+            qs.push({
+              id: qid,
+              prompt: `${item.letter} ${opSym} ${step} =`,
+              ans: `${targetRank}(${targetLetter})`,
+              accepted: accepted,
+              val: `${targetRank}(${targetLetter})`,
+              hint: `${item.letter}(${item.rank}) ${opSym} ${step} = ${targetRank} (${targetLetter})`
+            });
+          }
+        }
+      }
+
+      let modeLabel = 'Forward Ranks (A=1)';
+      if (mode === 'reverse') modeLabel = 'Reverse Ranks (Z=1)';
+      else if (mode === 'opposite') modeLabel = 'Opposite Pairs (A↔Z)';
+      else if (mode === 'rank2letter') modeLabel = 'Rank to Letter (#➔A)';
+      else if (mode === 'shifts') modeLabel = 'Letter Shifts (A+3=4(D), E-2=3(C))';
+      else if (mode === 'mixed') modeLabel = 'Mixed Speed Challenge';
+
+      return {
+        tab: 'alphabet',
+        title: `Alphabet Coding Drill (${modeLabel})`,
+        questions: qs,
+        style: set.style || 'sheet'
+      };
+    }
+
     return null;
   }
 
@@ -840,7 +1050,7 @@ window.BankDrill = (function() {
     // Parse subroute if provided, e.g. #/drill/tables/reading
     if (hashParts && hashParts[1]) {
       const tabSlug = hashParts[1].toLowerCase();
-      if (['addition', 'subtraction', 'tables', 'division', 'percentages', 'squares', 'cubes'].includes(tabSlug)) {
+      if (['addition', 'subtraction', 'tables', 'division', 'percentages', 'squares', 'cubes', 'alphabet'].includes(tabSlug)) {
         state.settings.activeTab = tabSlug;
       }
       if (hashParts[2] && ['reading', 'practice'].includes(hashParts[2].toLowerCase())) {
@@ -917,6 +1127,9 @@ window.BankDrill = (function() {
         </button>
         <button class="drill-nav-tab ${currentTab === 'cubes' ? 'active' : ''}" data-tab="cubes">
           &#179; Cubes
+        </button>
+        <button class="drill-nav-tab ${currentTab === 'alphabet' ? 'active' : ''}" data-tab="alphabet">
+          🔤 Alphabet &amp; Coding
         </button>
       </div>
 
@@ -1768,6 +1981,153 @@ window.BankDrill = (function() {
       `;
     }
 
+    if (tab === 'alphabet') {
+      const pMode = set.practiceMode || 'forward';
+      const rModeLabel = pMode === 'forward' ? 'Forward Rank (A=1)' : (pMode === 'reverse' ? 'Reverse Rank (Z=1)' : (pMode === 'opposite' ? 'Opposite Pairs (A↔Z)' : (pMode === 'rank2letter' ? 'Rank to Letter (#➔A)' : (pMode === 'shifts' ? 'Letter Shifts (A+3=4(D))' : 'Mixed Speed Challenge'))));
+
+      return `
+        <div class="drill-setup-box">
+          <div class="flex-between mb-4">
+            <div>
+              <h2 style="margin:0 0 4px; font-size:1.35rem;">🔤 Alphabet Coding &amp; Decoding Practice Setup</h2>
+              <p class="text-muted text-sm" style="margin:0;">Master letter positions (A=1 to Z=26), reverse ranks (Z=1 to A=26), and opposite pairs (AZ, BY, EV, GT, MN) for rapid reasoning speed.</p>
+            </div>
+            <span class="badge badge-primary">Coding-Decoding Drill</span>
+          </div>
+
+          <!-- STEP 1: Practice Mode Selection -->
+          <div class="drill-step-card">
+            <div class="drill-step-header">
+              <div class="drill-step-title">
+                <span class="drill-step-badge">Step 1</span>
+                <span>🎯 Coding Practice Mode</span>
+              </div>
+              <span class="text-muted text-sm">Select notation drill pattern</span>
+            </div>
+
+            <div class="drill-pill-options">
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'forward' ? 'active' : ''}" data-val="forward">
+                Forward Rank <span class="text-xs text-muted">(e.g. G = 7, M = 13)</span>
+              </button>
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'reverse' ? 'active' : ''}" data-val="reverse">
+                Reverse Rank <span class="text-xs text-muted">(e.g. Z = 1, T = 7)</span>
+              </button>
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'opposite' ? 'active' : ''}" data-val="opposite">
+                Opposite Letter <span class="text-xs text-muted">(e.g. A ➔ Z, B ➔ Y, M ➔ N)</span>
+              </button>
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'rank2letter' ? 'active' : ''}" data-val="rank2letter">
+                Rank to Letter <span class="text-xs text-muted">(e.g. #19 = S, #25 = Y)</span>
+              </button>
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'shifts' ? 'active' : ''}" data-val="shifts">
+                ➕➖ Letter Shifts <span class="text-xs text-muted">(e.g. A+3=4(D), E-2=3(C))</span>
+              </button>
+              <button type="button" class="drill-pill-btn btn-alpha-mode ${pMode === 'mixed' ? 'active' : ''}" data-val="mixed">
+                🎲 Mixed Speed Challenge <span class="text-xs text-muted">(All 5 combined)</span>
+              </button>
+            </div>
+            ${pMode === 'shifts' ? `
+              <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--border-color); display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px;">
+                <div>
+                  <span class="drill-subrow-label">1. Letter Group (Vowels / Consonants)</span>
+                  <div class="drill-pill-options">
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-target ${(set.shiftTarget || 'all') === 'all' ? 'active' : ''}" data-val="all">All Letters</button>
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-target ${set.shiftTarget === 'vowels' ? 'active' : ''}" data-val="vowels">Vowels (A,E,I,O,U)</button>
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-target ${set.shiftTarget === 'consonants' ? 'active' : ''}" data-val="consonants">Consonants</button>
+                  </div>
+                </div>
+                <div>
+                  <span class="drill-subrow-label">2. Shift Type</span>
+                  <div class="drill-pill-options">
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-rule ${(set.shiftRule || 'all') === 'all' ? 'active' : ''}" data-val="all">All 3 Types</button>
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-rule ${set.shiftRule === 'pm1' ? 'active' : ''}" data-val="pm1">+1 / −1</button>
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-rule ${set.shiftRule === 'pm2' ? 'active' : ''}" data-val="pm2">+2 / −2</button>
+                    <button type="button" class="drill-pill-btn btn-alpha-shift-rule ${set.shiftRule === 'only_seq' ? 'active' : ''}" data-val="only_seq">Next / Prev (Vowel/Consonant Only)</button>
+                  </div>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+
+          <!-- STEP 2: Practice Style & Timer Controls -->
+          <div class="drill-step-card">
+            <div class="drill-step-header">
+              <div class="drill-step-title">
+                <span class="drill-step-badge">Step 2</span>
+                <span>⚙️ Practice Style &amp; Speed Timer</span>
+              </div>
+              <span class="text-muted text-sm">Configure layout and countdown constraints</span>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px;">
+              <div>
+                <span class="drill-subrow-label">Display Style</span>
+                <div class="drill-pill-options" style="margin-top:8px;">
+                  <button type="button" class="drill-pill-btn btn-alpha-style ${set.style === 'sheet' ? 'active' : ''}" data-val="sheet">
+                    📝 Full Sheet <span class="text-xs text-muted">(All on screen)</span>
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-style ${set.style === 'one' ? 'active' : ''}" data-val="one">
+                    ⚡ One-by-One <span class="text-xs text-muted">(Speed flashcard pace)</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <span class="drill-subrow-label">Speed Timer Mode</span>
+                <div class="drill-pill-options" style="margin-top:8px;">
+                  <button type="button" class="drill-pill-btn btn-alpha-timer ${set.timerMode === 'off' ? 'active' : ''}" data-val="off">
+                    ⏱️ Timer Off
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-timer ${set.timerMode === 'total' ? 'active' : ''}" data-val="total">
+                    ⏳ Total Time (60s)
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-timer ${set.timerMode === 'question' ? 'active' : ''}" data-val="question">
+                    ⚡ 5s / Question
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: Question Volume -->
+          <div class="drill-step-card">
+            <div class="drill-step-header">
+              <div class="drill-step-title">
+                <span class="drill-step-badge">Step 3</span>
+                <span>🔢 Number of Questions</span>
+              </div>
+              <span class="text-muted text-sm">Choose practice session length</span>
+            </div>
+
+            <div class="drill-pill-options" style="align-items:center;">
+              ${[13, 26, 52].map(n => `
+                <button type="button" class="drill-pill-btn btn-alpha-count ${set.count === n ? 'active' : ''}" data-val="${n}">
+                  ${n} Questions ${n === 26 ? '(Full Alphabet)' : (n === 52 ? '(2x Round)' : '(Half)')}
+                </button>
+              `).join('')}
+              <div style="display:inline-flex; align-items:center; gap:8px; margin-left:8px; padding-left:12px; border-left:1px solid var(--border-color);">
+                <span class="text-muted text-sm font-semibold">Custom:</span>
+                <input type="number" id="alpha-custom-count" min="5" max="100" value="${set.customCount || set.count || 26}"
+                  style="width:70px; height:38px; text-align:center; border:1px solid var(--border-color); border-radius:var(--radius-sm); font-weight:800; font-size:1.05rem;">
+                <span class="text-muted text-xs">Questions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Bar -->
+          <div class="drill-action-bar">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span class="badge badge-primary" style="font-size:0.9rem; padding:6px 14px;">
+                Ready: ${rModeLabel} &middot; ${set.count || 26} Questions &middot; ${set.style === 'one' ? 'One-by-One' : 'Full Sheet'}
+              </span>
+            </div>
+            <button class="btn" id="btn-start-drill" style="padding:12px 32px; font-size:1.1rem; font-weight:700;">
+              🚀 Start Alphabet Drill
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
     return '';
   }
 
@@ -1821,6 +2181,12 @@ window.BankDrill = (function() {
           const customCountEl = document.getElementById('pct-custom-count');
           if (customCountEl && document.querySelector('.btn-pct-count.active') == null) {
             set.count = Math.max(5, Math.min(100, +customCountEl.value || 20));
+            set.customCount = set.count;
+          }
+        } else if (tab === 'alphabet') {
+          const customCountEl = document.getElementById('alpha-custom-count');
+          if (customCountEl && document.querySelector('.btn-alpha-count.active') == null) {
+            set.count = Math.max(5, Math.min(100, +customCountEl.value || 26));
             set.customCount = set.count;
           }
         }
@@ -2152,6 +2518,61 @@ window.BankDrill = (function() {
         saveSettings();
       };
     });
+
+    // Alphabet Events
+    document.querySelectorAll('.btn-alpha-mode').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-mode').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.practiceMode = b.dataset.val;
+        saveSettings();
+        render();
+      };
+    });
+    document.querySelectorAll('.btn-alpha-shift-target').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-shift-target').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.shiftTarget = b.dataset.val;
+        saveSettings();
+        render();
+      };
+    });
+    document.querySelectorAll('.btn-alpha-shift-rule').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-shift-rule').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.shiftRule = b.dataset.val;
+        saveSettings();
+        render();
+      };
+    });
+    document.querySelectorAll('.btn-alpha-count').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-count').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.count = +b.dataset.val;
+        set.customCount = set.count;
+        render();
+      };
+    });
+    document.querySelectorAll('.btn-alpha-style').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-style').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.style = b.dataset.val;
+        saveSettings();
+        render();
+      };
+    });
+    document.querySelectorAll('.btn-alpha-timer').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.btn-alpha-timer').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        set.timerMode = b.dataset.val;
+        saveSettings();
+      };
+    });
   }
 
   // --------------------------------------------------------------------------
@@ -2269,7 +2690,7 @@ window.BankDrill = (function() {
               <div class="drill-sheet-row" data-qid="${esc(q.id)}">
                 <div class="drill-prompt-text">${esc(q.prompt)}</div>
                 <div class="drill-input-wrapper">
-                  <input type="text" inputmode="${session.tab === 'percentages' ? 'text' : 'numeric'}" autocomplete="off"
+                  <input type="text" inputmode="${session.tab === 'percentages' || session.tab === 'alphabet' ? 'text' : 'numeric'}" autocomplete="off"
                     class="drill-large-input sheet-input"
                     id="input-q-${idx}"
                     data-idx="${idx}"
@@ -2365,7 +2786,7 @@ window.BankDrill = (function() {
             ${esc(q.prompt)}
           </div>
           <div>
-            <input type="text" inputmode="${session.tab === 'percentages' ? 'text' : 'numeric'}" autocomplete="off"
+            <input type="text" inputmode="${session.tab === 'percentages' || session.tab === 'alphabet' ? 'text' : 'numeric'}" autocomplete="off"
               class="drill-one-input" id="drill-one-single-input"
               value="${esc(userVal)}" placeholder="" autofocus>
           </div>
@@ -3459,6 +3880,312 @@ window.BankDrill = (function() {
       `;
     }
 
+    if (tab === 'alphabet') {
+      const set = state.settings.alphabet;
+      const isHidden = !!set.flashcardsHidden;
+      const sec = set.readingSection || 'all';
+
+      const forwardHtml = (sec === 'all' || sec === 'forward') ? `
+            <div style="margin-bottom:28px;">
+              <div class="flex-between mb-2">
+                <h4 style="margin:0; font-size:1.1rem; color:var(--text-primary);">
+                  🔤 Complete 26-Letter Reference Grid (Forward &amp; Reverse Ranks)
+                </h4>
+                <span class="text-muted text-xs font-semibold">26 Letters (A-Z)</span>
+              </div>
+              <div class="drill-flashcard-grid" style="grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap:10px;">
+                ${ALPHABET_DATA.map(it => {
+                  const cardBody = isHidden ? '?' : (
+                    '<div style="display:flex; justify-content:space-around; align-items:center; font-size:0.85rem;">' +
+                      '<span title="Forward Rank (A=1)" style="color:var(--text-primary); font-weight:800;">#' + it.rank + '</span>' +
+                      '<span style="color:var(--text-muted); font-size:0.75rem;">&middot;</span>' +
+                      '<span title="Reverse Rank (Z=1)" style="color:var(--text-secondary); font-weight:600;">R:' + it.revRank + '</span>' +
+                    '</div>' +
+                    '<div style="margin-top:2px; font-size:0.76rem; color:var(--color-primary, #2563eb); font-weight:700;">' +
+                      it.letter + ' ↔ ' + it.opp +
+                    '</div>'
+                  );
+                  return `
+                    <div class="drill-flashcard drill-alpha-card ${isHidden ? 'hidden' : ''}" data-ans="Pos: ${it.rank} | Rev: ${it.revRank} | Opp: ${it.opp}" style="padding:12px 8px;">
+                      <div class="drill-flashcard-q" style="font-size:1.35rem; color:var(--brand-primary); font-weight:800;">
+                        ${it.letter}
+                      </div>
+                      <div class="drill-flashcard-ans" style="margin-top:4px; font-size:0.95rem; font-weight:700;">
+                        ${cardBody}
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          ` : '';
+
+      const oppositeHtml = (sec === 'all' || sec === 'opposite') ? `
+            <div style="margin-bottom:28px;">
+              <div class="flex-between mb-2">
+                <h4 style="margin:0; font-size:1.1rem; color:var(--text-primary);">
+                  🔄 13 Opposite Letter Pairs &amp; Memory Mnemonics (Sum = 27)
+                </h4>
+                <span class="badge badge-primary">Essential for Coding-Decoding</span>
+              </div>
+              <p class="text-muted text-xs mb-3">To find any opposite letter quickly: <b>Opposite Position = 27 − Current Rank</b></p>
+              
+              <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:12px;">
+                ${ALPHABET_DATA.slice(0, 13).map(it => {
+                  const oppItem = ALPHABET_DATA.find(x => x.letter === it.opp) || {};
+                  return `
+                    <div class="drill-flashcard ${isHidden ? 'hidden' : ''}" data-ans="${it.letter} ↔ ${it.opp} (${it.word})"
+                      style="display:flex; align-items:center; justify-content:space-between; padding:12px 14px; text-align:left;">
+                      <div>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                          <span style="font-size:1.25rem; font-weight:800; color:var(--brand-primary);">${it.letter}</span>
+                          <span style="font-size:0.8rem; font-weight:700; color:var(--text-muted);">(${it.rank})</span>
+                          <span style="font-weight:700; color:var(--text-secondary);">↔</span>
+                          <span style="font-size:1.25rem; font-weight:800; color:var(--brand-primary);">${it.opp}</span>
+                          <span style="font-size:0.8rem; font-weight:700; color:var(--text-muted);">(${oppItem.rank || 27 - it.rank})</span>
+                        </div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:2px;">
+                          Sum: ${it.rank} + ${oppItem.rank || 27 - it.rank} = <b>27</b>
+                        </div>
+                      </div>
+                      <div class="drill-flashcard-ans" style="margin-top:0; min-height:auto; font-size:0.85rem; font-weight:700; text-align:right;">
+                        ${isHidden ? '?' : ('<span style="background:var(--bg-secondary); padding:4px 8px; border-radius:var(--radius-sm); color:var(--text-primary); border:1px solid var(--border-color);">' + esc(it.word) + '</span>')}
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          ` : '';
+
+      const renderShiftGroup = (title, badgeText, items) => {
+        const cardsHtml = items.map(it => {
+          const cardContent = isHidden ? '?' : ('<span style="font-weight:800; color:var(--brand-primary); font-size:1.1rem;">' + esc(it.ansVal) + '</span>');
+          return (
+            '<div class="drill-flashcard ' + (isHidden ? 'hidden' : '') + '" data-ans="' + esc(it.expr + ' = ' + it.ansVal) + '" ' +
+              'style="display:flex; align-items:center; justify-content:space-between; padding:12px 14px; text-align:left;">' +
+              '<div>' +
+                '<div style="font-size:1.08rem; font-weight:800; color:var(--text-primary); font-family:monospace;">' + esc(it.expr) + ' = ?</div>' +
+                '<div style="font-size:0.78rem; color:var(--text-muted); margin-top:2px;">' + esc(it.rankExp) + ' &middot; <span style="color:var(--text-secondary);">' + esc(it.desc) + '</span></div>' +
+              '</div>' +
+              '<div class="drill-flashcard-ans" style="margin-top:0; min-height:auto; text-align:right;">' + cardContent + '</div>' +
+            '</div>'
+          );
+        }).join('');
+        return (
+          '<div style="margin-bottom:18px;">' +
+            '<div class="flex-between mb-2">' +
+              '<h5 style="margin:0; font-size:0.98rem; color:var(--text-primary);">' + title + '</h5>' +
+              '<span class="badge badge-muted">' + badgeText + '</span>' +
+            '</div>' +
+            '<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:10px;">' + cardsHtml + '</div>' +
+          '</div>'
+        );
+      };
+
+      const rShiftLetter = set.readShiftLetter || 'E';
+      const rShiftMode = set.readShiftMode || 'pm1';
+      const VOWELS_ARR = ['A', 'E', 'I', 'O', 'U'];
+      const CONSONANTS_ARR = ALPHABET_DATA.filter(x => !VOWELS_ARR.includes(x.letter)).map(x => x.letter);
+      const selItem = ALPHABET_DATA.find(x => x.letter === rShiftLetter) || ALPHABET_DATA[4];
+      const isSelVowel = VOWELS_ARR.includes(selItem.letter);
+
+      let leftLabel = '−1', rightLabel = '+1', leftVal = '—', rightVal = '—';
+      if (rShiftMode === 'pm1' || rShiftMode === 'pm2') {
+        const step = rShiftMode === 'pm1' ? 1 : 2;
+        leftLabel = '−' + step;
+        rightLabel = '+' + step;
+        const prevItem = ALPHABET_DATA.find(x => x.rank === selItem.rank - step);
+        const nextItem = ALPHABET_DATA.find(x => x.rank === selItem.rank + step);
+        leftVal = prevItem ? (prevItem.letter + ' (' + prevItem.rank + ')') : 'None';
+        rightVal = nextItem ? (nextItem.letter + ' (' + nextItem.rank + ')') : 'None';
+      } else {
+        const seqArr = isSelVowel ? VOWELS_ARR : CONSONANTS_ARR;
+        const typeTag = isSelVowel ? 'Vowel' : 'Consonant';
+        leftLabel = 'Prev ' + typeTag;
+        rightLabel = 'Next ' + typeTag;
+        const idxInSeq = seqArr.indexOf(selItem.letter);
+        const prevL = seqArr[(idxInSeq - 1 + seqArr.length) % seqArr.length];
+        const nextL = seqArr[(idxInSeq + 1) % seqArr.length];
+        const prevObj = ALPHABET_DATA.find(x => x.letter === prevL);
+        const nextObj = ALPHABET_DATA.find(x => x.letter === nextL);
+        leftVal = prevObj ? (prevObj.letter + ' (' + prevObj.rank + ')') : prevL;
+        rightVal = nextObj ? (nextObj.letter + ' (' + nextObj.rank + ')') : nextL;
+      }
+
+      const vowelBtnsHtml = VOWELS_ARR.map(ltr =>
+        '<button type="button" class="drill-pill-btn btn-alpha-read-shift-letter ' + (rShiftLetter === ltr ? 'active' : '') + '" data-letter="' + ltr + '" style="min-width:36px; padding:6px 10px; font-weight:800;">' + ltr + '</button>'
+      ).join('');
+      const consBtnsHtml = CONSONANTS_ARR.map(ltr =>
+        '<button type="button" class="drill-pill-btn btn-alpha-read-shift-letter ' + (rShiftLetter === ltr ? 'active' : '') + '" data-letter="' + ltr + '" style="min-width:36px; padding:6px 10px; font-weight:700;">' + ltr + '</button>'
+      ).join('');
+
+      const interactiveExplorerHtml =
+        '<div class="card mb-3" style="background:var(--bg-secondary); padding:16px; border:1px solid var(--border-color);">' +
+          '<div class="flex-between mb-2" style="flex-wrap:wrap; gap:8px;">' +
+            '<h4 style="margin:0; font-size:1.02rem; color:var(--brand-primary);">🎯 Interactive Letter Shift Explorer (Click Any Letter)</h4>' +
+            '<div class="drill-pill-options">' +
+              '<button type="button" class="drill-pill-btn btn-alpha-read-shift-mode ' + (rShiftMode === 'pm1' ? 'active' : '') + '" data-mode="pm1">+1 / −1</button>' +
+              '<button type="button" class="drill-pill-btn btn-alpha-read-shift-mode ' + (rShiftMode === 'pm2' ? 'active' : '') + '" data-mode="pm2">+2 / −2</button>' +
+              '<button type="button" class="drill-pill-btn btn-alpha-read-shift-mode ' + (rShiftMode === 'only_seq' ? 'active' : '') + '" data-mode="only_seq">Vowel / Consonant Only</button>' +
+            '</div>' +
+          '</div>' +
+          '<div style="margin-bottom:10px;">' +
+            '<div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); margin-bottom:4px;">VOWELS</div>' +
+            '<div style="display:flex; flex-wrap:wrap; gap:6px;">' + vowelBtnsHtml + '</div>' +
+          '</div>' +
+          '<div style="margin-bottom:14px;">' +
+            '<div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); margin-bottom:4px;">CONSONANTS</div>' +
+            '<div style="display:flex; flex-wrap:wrap; gap:6px;">' + consBtnsHtml + '</div>' +
+          '</div>' +
+          '<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; background:var(--bg-surface); padding:14px; border-radius:var(--radius-md); border:1px solid var(--border-color); text-align:center; align-items:center;">' +
+            '<div>' +
+              '<div style="font-size:0.78rem; font-weight:700; color:var(--text-muted);">' + leftLabel + '</div>' +
+              '<div style="font-size:1.35rem; font-weight:800; color:var(--text-primary); margin-top:4px;">' + leftVal + '</div>' +
+            '</div>' +
+            '<div style="border-left:1px solid var(--border-color); border-right:1px solid var(--border-color); padding:0 8px;">' +
+              '<div style="font-size:0.78rem; font-weight:700; color:var(--brand-primary);">Selected (' + (isSelVowel ? 'Vowel' : 'Consonant') + ')</div>' +
+              '<div style="font-size:1.6rem; font-weight:900; color:var(--brand-primary); margin-top:2px;">' + selItem.letter + ' (' + selItem.rank + ')</div>' +
+            '</div>' +
+            '<div>' +
+              '<div style="font-size:0.78rem; font-weight:700; color:var(--text-muted);">' + rightLabel + '</div>' +
+              '<div style="font-size:1.35rem; font-weight:800; color:var(--text-primary); margin-top:4px;">' + rightVal + '</div>' +
+            '</div>' +
+          '</div>' +
+        '</div>';
+
+      const shiftsHtml = (sec === 'all' || sec === 'shifts') ? `
+            <div style="margin-bottom:28px;">
+              <div class="flex-between mb-2">
+                <h4 style="margin:0; font-size:1.1rem; color:var(--text-primary);">
+                  ➕➖ Letter Shifts: Vowels &amp; Consonants (+1/−1, +2/−2, Sequence)
+                </h4>
+                <span class="badge badge-primary">Coding &amp; Series Mastery</span>
+              </div>
+              <p class="text-muted text-xs mb-3">Select a shift mode and click any letter below to see its left (−) and right (+) shift values.</p>
+              ${interactiveExplorerHtml}
+            </div>
+          ` : '';
+
+      const ejotyHtml = (sec === 'all' || sec === 'ejoty') ? `
+            <!-- Speed Tricks: EJOTY & CFILORUX -->
+            <div class="card mt-2" style="background:var(--bg-secondary); border-color:var(--border-color); padding:18px;">
+              <h4 style="margin:0 0 12px; font-size:1.05rem;">⚡ Universal Speed Hacks for Letter Numbering</h4>
+              <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; font-size:0.92rem;">
+                <div style="background:var(--bg-surface); padding:14px; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+                    <b style="color:var(--brand-primary); font-size:1rem;">1. EJOTY Rule (Multiples of 5)</b>
+                    <span class="badge badge-muted">Step +5</span>
+                  </div>
+                  <p style="margin:4px 0 8px; color:var(--text-secondary); font-size:0.88rem;">
+                    Memorize these 5 key anchor letters to quickly benchmark any neighboring letter:
+                  </p>
+                  <div style="display:flex; justify-content:space-between; background:var(--bg-secondary); padding:8px 12px; border-radius:var(--radius-sm); font-weight:800; font-family:monospace; font-size:1.1rem; color:var(--text-primary);">
+                    <span>E = 5</span>
+                    <span>J = 10</span>
+                    <span>O = 15</span>
+                    <span>T = 20</span>
+                    <span>Y = 25</span>
+                  </div>
+                  <div style="margin-top:8px; font-size:0.82rem; color:var(--text-muted);">
+                    <b>Shortcut:</b> Want rank of <b>G</b>? E is 5 &rarr; F is 6 &rarr; G is <b>7</b>. Want <b>S</b>? T is 20 &rarr; S is <b>19</b>.
+                  </div>
+                </div>
+
+                <div style="background:var(--bg-surface); padding:14px; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+                    <b style="color:var(--brand-primary); font-size:1rem;">2. C-F-I-L-O-R-U-X Rule (Multiples of 3)</b>
+                    <span class="badge badge-muted">Step +3</span>
+                  </div>
+                  <p style="margin:4px 0 8px; color:var(--text-secondary); font-size:0.88rem;">
+                    Medicine name trick "CFILORUX" anchors every 3rd letter:
+                  </p>
+                  <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px; background:var(--bg-secondary); padding:8px 10px; border-radius:var(--radius-sm); font-weight:800; font-family:monospace; font-size:0.95rem; color:var(--text-primary);">
+                    <span>C=3</span>
+                    <span>F=6</span>
+                    <span>I=9</span>
+                    <span>L=12</span>
+                    <span>O=15</span>
+                    <span>R=18</span>
+                    <span>U=21</span>
+                    <span>X=24</span>
+                  </div>
+                  <div style="margin-top:8px; font-size:0.82rem; color:var(--text-muted);">
+                    <b>Shortcut:</b> Want rank of <b>M</b>? L is 12 &rarr; M is <b>13</b>. Want <b>Q</b>? R is 18 &rarr; Q is <b>17</b>.
+                  </div>
+                </div>
+
+                <div style="background:var(--bg-surface); padding:14px; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+                    <b style="color:var(--brand-primary); font-size:1rem;">3. Visual Shape Association Tricks</b>
+                    <span class="badge badge-muted">Visual Mnemonics</span>
+                  </div>
+                  <ul style="margin:4px 0 0; padding-left:18px; color:var(--text-secondary); font-size:0.85rem; line-height:1.5;">
+                    <li><b>G = 7:</b> Capital 'G' contains digit 7 in its bottom curve.</li>
+                    <li><b>H = 8:</b> Joining top &amp; bottom lines of 'H' forms digit 8.</li>
+                    <li><b>I = 9:</b> Cursive 'i' looks like digit 9 (I know = 9).</li>
+                    <li><b>K = 11:</b> 'K' has 2 straight sticks (Kings XI Punjab).</li>
+                    <li><b>M = 13 &amp; W = 23:</b> Rotate 'M' clockwise &rarr; 3 &rarr; 13. Rotate 'W' &rarr; 23.</li>
+                    <li><b>T = 20:</b> T20 Cricket matches!</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          ` : '';
+
+      return `
+        <div class="card mb-4">
+          <div class="flex-between mb-3" style="flex-wrap:wrap; gap:12px;">
+            <div>
+              <h3>📖 Alphabet Coding-Decoding Notations &amp; Memory Shortcuts</h3>
+              <p class="text-muted text-sm">Comprehensive reference for letter positions (A=1 ... Z=26), reverse ranks (Z=1 ... A=26), opposite pairs, and shift arithmetic.</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <button class="btn alt sm" id="btn-toggle-alpha-flashcards">
+                ${isHidden ? '👁️ Show All Flashcards' : '🔒 Hide Answers (Flashcard Mode)'}
+              </button>
+            </div>
+          </div>
+
+          <!-- Section Filter Toolbar -->
+          <div style="background:var(--bg-secondary); padding:14px 16px; border-radius:var(--radius-md); margin-bottom:18px; border:1px solid var(--border-color);">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span style="font-weight:700; font-size:0.88rem; color:var(--text-primary);">View Section:</span>
+                <div class="drill-pill-options">
+                  <button type="button" class="drill-pill-btn btn-alpha-read-sec ${sec === 'all' ? 'active' : ''}" data-sec="all">
+                    🌟 All Cards &amp; Notations
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-read-sec ${sec === 'forward' ? 'active' : ''}" data-sec="forward">
+                    🔤 Forward Positions (A=1 to Z=26)
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-read-sec ${sec === 'opposite' ? 'active' : ''}" data-sec="opposite">
+                    🔄 Opposite Pairs (A↔Z ... M↔N)
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-read-sec ${sec === 'shifts' ? 'active' : ''}" data-sec="shifts">
+                    ➕➖ Letter Shift Notations (A+3=4(D), E-2=3(C))
+                  </button>
+                  <button type="button" class="drill-pill-btn btn-alpha-read-sec ${sec === 'ejoty' ? 'active' : ''}" data-sec="ejoty">
+                    ⚡ EJOTY &amp; CFILORUX Rules
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Summary Notification Bar -->
+          <p class="text-muted text-sm mb-3">
+            ${isHidden ? '💡 <b>Flashcard Mode Active:</b> Values are hidden. Click any card below to reveal its notation.' : '💡 <b>Banking Reasoning Rule:</b> The sum of any letter and its opposite letter is always <b>27</b> (e.g. A(1) + Z(26) = 27, G(7) + T(20) = 27).'}
+          </p>
+
+          ${forwardHtml}
+          ${oppositeHtml}
+          ${shiftsHtml}
+          ${ejotyHtml}
+        </div>
+      `;
+    }
+
     return '';
   }
 
@@ -3610,6 +4337,38 @@ window.BankDrill = (function() {
 
     if (target.id === 'btn-toggle-pct-flashcards') {
       state.settings.percentages.flashcardsHidden = !state.settings.percentages.flashcardsHidden;
+      saveSettings();
+      render();
+      return;
+    }
+
+    if (target.id === 'btn-toggle-alpha-flashcards') {
+      state.settings.alphabet.flashcardsHidden = !state.settings.alphabet.flashcardsHidden;
+      saveSettings();
+      render();
+      return;
+    }
+
+    // Alphabet reading section change
+    const alphaSecBtn = target.closest('.btn-alpha-read-sec');
+    if (alphaSecBtn) {
+      state.settings.alphabet.readingSection = alphaSecBtn.dataset.sec;
+      saveSettings();
+      render();
+      return;
+    }
+
+    const alphaReadShiftModeBtn = target.closest('.btn-alpha-read-shift-mode');
+    if (alphaReadShiftModeBtn) {
+      state.settings.alphabet.readShiftMode = alphaReadShiftModeBtn.dataset.mode;
+      saveSettings();
+      render();
+      return;
+    }
+
+    const alphaReadShiftLetterBtn = target.closest('.btn-alpha-read-shift-letter');
+    if (alphaReadShiftLetterBtn) {
+      state.settings.alphabet.readShiftLetter = alphaReadShiftLetterBtn.dataset.letter;
       saveSettings();
       render();
       return;
@@ -3872,7 +4631,19 @@ window.BankDrill = (function() {
     const singleInput = document.getElementById('drill-one-single-input');
     if (singleInput && state.activeSession) {
       const curQ = state.activeSession.questions[state.activeSession.currentIdx];
-      if (curQ) state.activeSession.answers[curQ.id] = singleInput.value.trim();
+      if (curQ) {
+        const val = singleInput.value.trim();
+        state.activeSession.answers[curQ.id] = val;
+
+        if (state.activeSession.tab === 'alphabet' && val.length > 0) {
+          const isSingleLetter = val.length === 1 && /^[a-zA-Z]$/.test(val);
+          const isNumericTarget = /^\d+$/.test(String(curQ.ans)) && /^\d+$/.test(val) && val.length >= String(curQ.ans).length;
+          if (isSingleLetter || isNumericTarget) {
+            const nextBtn = document.getElementById('btn-one-next');
+            if (nextBtn) setTimeout(() => nextBtn.click(), 40);
+          }
+        }
+      }
     }
   }
 
@@ -3909,7 +4680,7 @@ window.BankDrill = (function() {
           if (nextBtn) nextBtn.click();
         }
       } else if (singleInput && document.activeElement !== singleInput && !e.ctrlKey && !e.metaKey && !e.altKey) {
-        if (/^[0-9./%\-]$/.test(e.key)) {
+        if (/^[0-9./%\-a-zA-Z()]$/.test(e.key)) {
           singleInput.focus();
         }
       }
