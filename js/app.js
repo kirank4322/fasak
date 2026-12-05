@@ -3129,6 +3129,17 @@
           groupNum = parseInt(m[1], 10);
           subPart = (m[2] || m[3] || '').toUpperCase();
           displayN = q.n;
+        } else if (testConfig.id === 'blood-relations-1' || testConfig.id === 'directions-distances-1') {
+          const bm = String(q.q || '').match(/^\[(\d+)\(([A-Da-d])\)\]/);
+          if (bm) {
+            groupNum = parseInt(bm[1], 10);
+            subPart = bm[2].toUpperCase();
+            displayN = bm[1] + subPart;
+          } else {
+            const m2 = String(q.n || '').match(/^(\d+)/);
+            groupNum = m2 ? parseInt(m2[1], 10) : idx + 1;
+            displayN = q.n;
+          }
         } else {
           const m2 = String(q.n || '').match(/^(\d+)/);
           groupNum = m2 ? parseInt(m2[1], 10) : idx + 1;
@@ -3143,6 +3154,29 @@
           bankIndex: idx + 1
         });
       });
+
+      if ((testConfig.id === 'blood-relations-1' || testConfig.id === 'directions-distances-1') && !opts.sq) {
+        const dirs = testConfig.id === 'blood-relations-1' ? BLOOD_DIRECTIONS : DIRDIST_DIRECTIONS;
+        const ordered = [];
+        const byKey = {};
+        qs.forEach(q => { byKey[q.groupNum + '|' + q.subPart] = q; });
+        dirs.forEach(dir => {
+          if (dir.layout === 'byNumber') {
+            for (let num = dir.from; num <= dir.to; num++) {
+              dir.versions.forEach(ver => {
+                if (byKey[num + '|' + ver]) ordered.push(byKey[num + '|' + ver]);
+              });
+            }
+          } else {
+            dir.versions.forEach(ver => {
+              for (let num = dir.from; num <= dir.to; num++) {
+                if (byKey[num + '|' + ver]) ordered.push(byKey[num + '|' + ver]);
+              }
+            });
+          }
+        });
+        if (ordered.length === qs.length) qs = ordered;
+      }
 
       if (opts.only) {
         qs = qs.filter(q => opts.only.includes(q.id));
@@ -3599,6 +3633,66 @@ function loadAlphabetsPaletteUI() {
     if (d.statusFilter) alphabetsPaletteUI.statusFilter = d.statusFilter;
     if (d.openCards) alphabetsPaletteUI.openCards = d.openCards;
     if (d.passageCollapsed) alphabetsPaletteUI.passageCollapsed = d.passageCollapsed;
+  } catch(e){}
+}
+
+const BLOOD_ABCD = ["A","B","C","D"];
+const BLOOD_DIRECTIONS = [
+  {label:"Direction (1-3)",   from:1,  to:3,  versions:BLOOD_ABCD, type:"plain",  layout:"byNumber",  heading:null},
+  {label:"Direction (4-6)",   from:4,  to:6,  versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (7-9)",   from:7,  to:9,  versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (10-12)", from:10, to:12, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (13-15)", from:13, to:15, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (16-19)", from:16, to:19, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (20-23)", from:20, to:23, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (24-26)", from:24, to:26, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (27-29)", from:27, to:29, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (30-31)", from:30, to:31, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (32-33)", from:32, to:33, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (34-35)", from:34, to:35, versions:BLOOD_ABCD, type:"puzzle", layout:"byVersion", heading:null}
+];
+
+let bloodPaletteUI = { versionFilter: 'all', statusFilter: 'all', openCards: {}, passageCollapsed: {} };
+function saveBloodPaletteUI() { try { localStorage.setItem('bp_blood_palette_ui', JSON.stringify(bloodPaletteUI)); } catch(e){} }
+function loadBloodPaletteUI() {
+  try {
+    const d = JSON.parse(localStorage.getItem('bp_blood_palette_ui') || '{}');
+    if (d.versionFilter) bloodPaletteUI.versionFilter = d.versionFilter;
+    if (d.statusFilter) bloodPaletteUI.statusFilter = d.statusFilter;
+    if (d.openCards) bloodPaletteUI.openCards = d.openCards;
+    if (d.passageCollapsed) bloodPaletteUI.passageCollapsed = d.passageCollapsed;
+  } catch(e){}
+}
+
+const DIRDIST_ABCD = ["A","B","C","D"];
+const DIRDIST_DIRECTIONS = [
+  {label:"Direction (1-3)",   from:1,  to:3,  versions:DIRDIST_ABCD, type:"plain",  layout:"byNumber",  heading:null},
+  {label:"Direction (4-6)",   from:4,  to:6,  versions:DIRDIST_ABCD, type:"plain",  layout:"byNumber",  heading:null},
+  {label:"Direction (7-8)",   from:7,  to:8,  versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (9-10)",  from:9,  to:10, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (11-13)", from:11, to:13, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (14-16)", from:14, to:16, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (17-19)", from:17, to:19, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (20-23)", from:20, to:23, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (24-26)", from:24, to:26, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (27-29)", from:27, to:29, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (30-32)", from:30, to:32, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (33-35)", from:33, to:35, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (36-37)", from:36, to:37, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (38-41)", from:38, to:41, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (42-43)", from:42, to:43, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null},
+  {label:"Direction (44-45)", from:44, to:45, versions:DIRDIST_ABCD, type:"puzzle", layout:"byVersion", heading:null}
+];
+
+let dirDistPaletteUI = { versionFilter: 'all', statusFilter: 'all', openCards: {}, passageCollapsed: {} };
+function saveDirDistPaletteUI() { try { localStorage.setItem('bp_dirdist_palette_ui', JSON.stringify(dirDistPaletteUI)); } catch(e){} }
+function loadDirDistPaletteUI() {
+  try {
+    const d = JSON.parse(localStorage.getItem('bp_dirdist_palette_ui') || '{}');
+    if (d.versionFilter) dirDistPaletteUI.versionFilter = d.versionFilter;
+    if (d.statusFilter) dirDistPaletteUI.statusFilter = d.statusFilter;
+    if (d.openCards) dirDistPaletteUI.openCards = d.openCards;
+    if (d.passageCollapsed) dirDistPaletteUI.passageCollapsed = d.passageCollapsed;
   } catch(e){}
 }
 
@@ -5723,14 +5817,20 @@ function buildPaletteCard(S, uiState, dirs, escFn, answeredCount, markedCount, n
       + '</div>';
   }
 
-  // Alphabets chapter gets custom palette
-  if (S.t && S.t.id === 'alphabets-1') {
+  // Alphabets, Blood Relations & Directions/Distances chapters get custom palette
+  if (S.t && (S.t.id === 'alphabets-1' || S.t.id === 'blood-relations-1' || S.t.id === 'directions-distances-1')) {
+    const isBlood = S.t.id === 'blood-relations-1';
+    const isDirDist = S.t.id === 'directions-distances-1';
+    if (isBlood) loadBloodPaletteUI();
+    if (isDirDist) loadDirDistPaletteUI();
+    const uiObj = isBlood ? bloodPaletteUI : (isDirDist ? dirDistPaletteUI : alphabetsPaletteUI);
+    const dirList = isBlood ? BLOOD_DIRECTIONS : (isDirDist ? DIRDIST_DIRECTIONS : ALPHABETS_DIRECTIONS);
     return '<div class="palette-card">'
       + '<div class="flex-between mb-4">'
       + '<span style="font-weight:700;font-size:0.95rem;">Question Palette</span>'
       + '<span class="text-muted text-sm">' + answeredCount + '/' + n + ' Solved</span>'
       + '</div>'
-      + buildAlphabetsPalette(S, alphabetsPaletteUI, ALPHABETS_DIRECTIONS, escFn)
+      + buildAlphabetsPalette(S, uiObj, dirList, escFn)
       + '</div>';
   }
 
@@ -6865,8 +6965,13 @@ function renderTest() {
       if (curCIBtn && ciScroll) { setTimeout(() => curCIBtn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 50); }
     }
 
-    // ── Alphabets-specific palette events ──────────────────────────────────────
-    if (S.t && S.t.id === 'alphabets-1') {
+    // ── Alphabets, Blood Relations & Directions/Distances palette events ──────
+    if (S.t && (S.t.id === 'alphabets-1' || S.t.id === 'blood-relations-1' || S.t.id === 'directions-distances-1')) {
+      const isBlood = S.t.id === 'blood-relations-1';
+      const isDirDist = S.t.id === 'directions-distances-1';
+      const uiObj = isBlood ? bloodPaletteUI : (isDirDist ? dirDistPaletteUI : alphabetsPaletteUI);
+      const saveUI = isBlood ? saveBloodPaletteUI : (isDirDist ? saveDirDistPaletteUI : saveAlphabetsPaletteUI);
+      const dirList = isBlood ? BLOOD_DIRECTIONS : (isDirDist ? DIRDIST_DIRECTIONS : ALPHABETS_DIRECTIONS);
       const alphabetsScroll = app.querySelector('#alphabets-palette-scroll');
       if (alphabetsScroll) {
         alphabetsScroll.addEventListener('click', e => {
@@ -6877,9 +6982,9 @@ function renderTest() {
             const card = header.closest('[data-alphabets-dir-idx]');
             if (card) {
               const di = +card.dataset.alphabetsDirIdx;
-              alphabetsPaletteUI.openCards[di] = !alphabetsPaletteUI.openCards[di];
-              card.classList.toggle('open', !!alphabetsPaletteUI.openCards[di]);
-              saveAlphabetsPaletteUI();
+              uiObj.openCards[di] = !uiObj.openCards[di];
+              card.classList.toggle('open', !!uiObj.openCards[di]);
+              saveUI();
             }
           }
         });
@@ -6887,12 +6992,12 @@ function renderTest() {
       const alphabetsSF = app.querySelector('#alphabets-status-filters');
       if (alphabetsSF) alphabetsSF.addEventListener('click', e => {
         const btn = e.target.closest('[data-sf]');
-        if (btn) { alphabetsPaletteUI.statusFilter = btn.dataset.sf; saveAlphabetsPaletteUI(); renderTest(); }
+        if (btn) { uiObj.statusFilter = btn.dataset.sf; saveUI(); renderTest(); }
       });
       const alphabetsVF = app.querySelector('#alphabets-version-filters');
       if (alphabetsVF) alphabetsVF.addEventListener('click', e => {
         const btn = e.target.closest('[data-vf]');
-        if (btn) { alphabetsPaletteUI.versionFilter = btn.dataset.vf; saveAlphabetsPaletteUI(); renderTest(); }
+        if (btn) { uiObj.versionFilter = btn.dataset.vf; saveUI(); renderTest(); }
       });
       const alphabetsGoto = app.querySelector('#alphabets-goto-input');
       const alphabetsGotoMsg = app.querySelector('#alphabets-goto-msg');

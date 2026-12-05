@@ -1156,6 +1156,17 @@ window.APP_CONFIG = {
       marking: { correct: 1, wrong: 0 }
     },
     {
+      id: 'blood-relations-answers',
+      subject: 'reasoning',
+      topic: 'blood-relations',
+      name: 'Blood Relations - Answers & Solutions',
+      source: '8. Blood relations.pdf',
+      htmlFile: 'Answers/blood-relations-1_solutions.html',
+      count: 140,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
+    },
+    {
       id: 'blood-relations-1',
       subject: 'reasoning',
       topic: 'blood-relations',
@@ -1164,6 +1175,17 @@ window.APP_CONFIG = {
       file: 'data/reasoning/blood-relations-1.js',
       count: 140,
       marking: { correct: 1, wrong: 0 }
+    },
+    {
+      id: 'syllogisms-answers',
+      subject: 'reasoning',
+      topic: 'syllogisms',
+      name: 'Syllogisms - Answers & Solutions',
+      source: '9.syllogisms.pdf',
+      htmlFile: 'Answers/syllogisms-1_solutions.html',
+      count: 280,
+      marking: { correct: 1, wrong: 0 },
+      isAnswerViewer: true
     },
     {
       id: 'syllogisms-1',
